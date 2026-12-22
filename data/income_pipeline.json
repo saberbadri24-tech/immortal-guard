@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T19:28:03.600226+00:00",
+  "updatedAt": "2026-12-22T01:42:57.224447+00:00",
   "engine": "Income Pipeline v1",
-  "count": 1245,
+  "count": 1233,
   "counts": {
-    "LOW_SIGNAL": 82,
-    "EARN_REVIEW": 589,
-    "OPTIONAL_SPECULATIVE": 573,
+    "LOW_SIGNAL": 80,
+    "EARN_REVIEW": 583,
+    "OPTIONAL_SPECULATIVE": 569,
     "BLOCKED": 1
   },
   "priority": [
@@ -142,29 +142,6 @@
       "freshness": {
         "published": "Fri, 27 Feb 2026 00:00:00 GMT",
         "hasDeadline": true,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
-    },
-    {
-      "id": "lwpmnuffmncwsllvyw0zmvzxt1rjwhltlutnrtrtbwfuy1gxn05vrmvmz01lqxfpyjnivf9msk1gs0tqyldjtghkrs1aadnhcl8zzgzrum44mk15wee-oc-5",
-      "title": "Intel Scraps Paid Bug Bounty Program That Offered Up to $100,000, Shifts to Reward-Free Disclosure - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QaVNob19hcGtHM2Qzdkg2VGhrREZVWUwyLWpMNUFFMncwSllVYW0zMVZxT1RJWHltLUtnRTRTbWFuY1gxN05vRmVmZ01lQXFPYjNIVF9mSk1GS0tQYldJTGhKRS1aaDNHcl8zZGZrUm44Mk15WEE",
-      "domain": "news.google.com",
-      "stage": "EARN_REVIEW",
-      "earningType": "direct_or_application_based",
-      "explicitRewardUsd": 100000.0,
-      "payoutEvidence": "EXPLICIT_REWARD",
-      "netScore": 99.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Fri, 18 Sep 2026 07:00:00 GMT",
-        "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
       },
@@ -348,29 +325,6 @@
       "eligibilitySignals": 2,
       "freshness": {
         "published": "Mon, 05 Oct 2026 07:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
-    },
-    {
-      "id": "5a1rzntdxqllqwlpmx29hmgzhrnllenj1twz3cwkwowvit29yn0v1etdkq2n2ndetbni1uhd0mw9nc3rydwq3zghlmufkeut6sthpdwy4mmv6ytczcw-oc-5",
-      "title": "STRK Price Unaffected By $5 Million Starknet Grant Program - CCN.com",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV3ZrLUdkYTR0VE9Wdzg0Z2lRTkpqNGN1cEFON1dZeFNqVUZPLTVhSHNmUDViQ3M3clF5a1RZNTdxQllQWlpMX29HMGZHRnlLenJ1TWZ3cWkwOWViT29yN0V1eTdkQ2N2NDEtbnI1UHd0MW9Nc3RydWQ3ZGhlMUFKeUt6SThpdWY4MmV6YTczcw",
-      "domain": "news.google.com",
-      "stage": "EARN_REVIEW",
-      "earningType": "direct_or_application_based",
-      "explicitRewardUsd": 5000000.0,
-      "payoutEvidence": "EXPLICIT_REWARD",
-      "netScore": 97.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Tue, 07 May 2024 07:00:00 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -1069,6 +1023,29 @@
       "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
     },
     {
+      "id": "lwpmnuffmncwsllvyw0zmvzxt1rjwhltlutnrtrtbwfuy1gxn05vrmvmz01lqxfpyjnivf9msk1gs0tqyldjtghkrs1aadnhcl8zzgzrum44mk15wee-oc-5",
+      "title": "Intel Scraps Paid Bug Bounty Program That Offered Up to $100,000, Shifts to Reward-Free Disclosure - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QaVNob19hcGtHM2Qzdkg2VGhrREZVWUwyLWpMNUFFMncwSllVYW0zMVZxT1RJWHltLUtnRTRTbWFuY1gxN05vRmVmZ01lQXFPYjNIVF9mSk1GS0tQYldJTGhKRS1aaDNHcl8zZGZrUm44Mk15WEE",
+      "domain": "news.google.com",
+      "stage": "EARN_REVIEW",
+      "earningType": "direct_or_application_based",
+      "explicitRewardUsd": 100000.0,
+      "payoutEvidence": "EXPLICIT_REWARD",
+      "netScore": 93.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Sat, 19 Sep 2026 07:00:00 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
+    },
+    {
       "id": "e1mdkptr2kzaufmmnpeqjvyquw3m0j6vgnjrhbpnzzpdhpdzy1idkpkukppdf90y29puwnntm5zwu0xq2n1q2vyqljnrtjozxbqvmxcymxhqkjkqvdm-oc-5",
       "title": "Yuga Labs Launches Bug Bounty Program With Up To $50,000 Rewards - Binance",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MdkpTR2kzaUFMMnpEQjVyQUw3M0J6VGNJRHBpNzZpdHpDZy1IdkpKUkppdF90Y29PUWNnTm5zWU0xQ2N1Q2VYQlJnRTJOZXBqVmxCYmxhQkJKQVdM",
@@ -1256,6 +1233,29 @@
       "id": "1fsblhwzgfjntawrkhrznjgn2r2qnctv01mwwfznlbzbwl5amjnvndeyjdlszhmoes2nhnuelpczmjfehfbq0vpmzbrbgxirzi3mepomhl0x0dqcwkw-oc-5",
       "title": "NFTMozaic Secures Web3 Foundation Grant to Unite and Elevate Polkadot's NFT Ecosystem - Decrypt",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVl9oTDZYbVdiSDVDblFZajZuSUxUY08tVEw1cVZyN0Jzc3BNY18yZU9xdXFnMUI1Q2g3SU9EdUdCZDhGYmc2WVF2cE9pN3NlVFBkQVhNdEZlX1FSblhwZGFjNTAwRkhrZnJGN2R2QnctV01MWWFZNlBZbWl5amJnVndEYjdlSzhmOEs2NHNuelpCZmJfeHFBQ0VpMzBRbGxiRzI3MEpoMHl0X0dQcWkw",
+      "domain": "news.google.com",
+      "stage": "EARN_REVIEW",
+      "earningType": "direct_or_application_based",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 93.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Wed, 18 Dec 2024 08:00:00 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
+    },
+    {
+      "id": "xjvqmplc1zkr21lajfiutg4rjjvvvf3txn5uxoyqmryrkoydmzhu2dkml9lq3zyednzoe96wldedf9fs2jtmg8zlxhvovjwrjzpexpjyk9nehd6cepn-oc-5",
+      "title": "NFTMozaic secures Web3 Foundation grant to unite and elevate Polkadot’s NFT ecosystem - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc1Q4MHdNZGQ5d2JIVHpCNlFyTk9fRzBhTG9waTJQTWR1UEZKQ3Npb3dOc2xkUVJWYUF4ZWlGeUcyV3ROLWlyS3VaSUljOGNNd3J1MlJTVjVZOUhldXJvQmplc1ZKR21LajFIUTg4RjJvVVF3TXN5UXoyQmRYRkoydmZhU2dkMl9lQ3ZYeDNzOE96WldEdF9fS2JtMG8zLXhvOVJWRjZpeXpJYk9NeHd6cEpn",
       "domain": "news.google.com",
       "stage": "EARN_REVIEW",
       "earningType": "direct_or_application_based",
@@ -3116,6 +3116,29 @@
       "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
     },
     {
+      "id": "ymv6vzdhdwhnngvsuzvtrlfxtng1cfjtwvzlzzmytznyyxbpnwncn2zfddnadxjtyjnqbuhfbvayx2vomfdsn2tuzwfmvnfuakhhrdd4mf9xy25ivee-oc-5",
+      "title": "Google Shuts Down Bug Bounty Program Due To Bots - WBZ NewsRadio 1030",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOHlXb3lJRVR3SkQzb3BOczBDXzZqVUstVXFZVldNcEs4dHJHcnVOeWZYbnlzS2g2emdsUmNTYjhGdEtkY0xaWlhTMEVKYmV6VzdhdWhNNGVSUzVtRlFxTng1cFJTWVZLZzMyTzNyYXBPNWNCN2ZFdDNadXJTYjNQbUhFbVAyX2VOMFdSN2tUZWFMVnFUakhhRDd4MF9XY25iVEE",
+      "domain": "news.google.com",
+      "stage": "EARN_REVIEW",
+      "earningType": "direct_or_application_based",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 90.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Mon, 05 Oct 2026 07:00:00 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
+    },
+    {
       "id": "ughyauzovehkvmfuvdlqmdjsy3pln1e5nuczd053txndelzxbjv1b0pttvbtwu9dseptmtbivelgszhznzhfdu1kq1g0zmxfcuvfbufgm01kotb6dwc-oc-5",
       "title": "Google Shuts Down Bug Bounty Program Due To Bots - iHeart",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWC1uMTFHLXlsNWt2OF9BMmRlbExRSi01NEpFMFM4NmpaVmxMSlVFSEdYc0QwcE52bG5jdTU3ZFdMR0dVLS1MV3VMdk5BMTBhWTIwZVBqNzUtTGNEUVhTcEVzZE5MNERKVXpzbjFnR0V0WHFianoyejBYYk0yallVaTJqcENIa3JaRFRTTWZEY1dlalNHaXfSAZ4BQVVfeXFMTk84dnNBT3dkekllb3h0MlhXaW90dkRaUFFTVTNPOExHdEhVaGxoSS15cGlOWVhvRF9YTUtfbVh1MFJmT0tOVDVfUGhyaUZoVEhKVmFUVDlqMDJSY3pLN1E5NUczd053TXNDelZxbjV1b0ptTVBTWU9DSEpTMTBIVElGSzhZNzhfdU1kQ1g0ZmxfcUVfbUFGM01kOTB6dWc",
@@ -3231,29 +3254,6 @@
       "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
     },
     {
-      "id": "xugvjcezzzlhjew9ybk4tnlb2nwr3undfawkyz1bqcurcmlnldxjmbthdshdjum1yvxrdtjh6bxnaqlbjnldnswp6wf9ybtg4d2fishj2lwtim1pzqq-oc-5",
-      "title": "GitHub revamps bug bounty program and emphasizes quality - Techzine Global",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZE9jSTZaT0pkeWNDUUhIamY2eW5oNVlweUwtWWozUnJ6aWpFQ3B5Mm9VOEo2T0lTa0QwQ1dZYVFJYmxLSkktLWpOUmlDYV9xUGVjcEZzZlhjeW9ybk4tNlB2NWR3UndfaWkyZ1BQcURCMlNLdXJmbThDSHdjUm1YVXRDTjh6bXNaQlBJNldNSWp6WF9ybTg4d2FiSHJ2LWtiM1pZQQ",
-      "domain": "news.google.com",
-      "stage": "EARN_REVIEW",
-      "earningType": "direct_or_application_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 90.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Fri, 24 Jul 2026 07:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
-    },
-    {
       "id": "vx3lxtfa3tfdunev1ntfhy3j2q3jmylgwsehvwm5zzjjhsni5c2hlvg95vdlqwvott1rsv09ozlffnvpkbkjgx3btzxrinkpymv9gs1z2b1hidjvioa-oc-5",
       "title": "Nord Security’s bug bounty program: the results - NordVPN",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA3TFduNEV1NTFHY3J2Q3JmYlgwSEhvWm5zZjJHSnI5c2hLVG95VDlqWVotT1RSV09oZlFfNVpKbkJGX3BtZXRiNkpYMV9GS1Z2b1hidjVIOA",
@@ -3269,6 +3269,52 @@
       "eligibilitySignals": 2,
       "freshness": {
         "published": "Fri, 24 Dec 2021 08:00:00 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
+    },
+    {
+      "id": "ztjjjehhfai1jbxmwcjjyvgnxvxzpegren2frx0lzcxfzlvzxcuxhewzfql9nqv90z29uedvnvfhcu2j3amcyadltq19dx3pgae5ywurvovg5z25jzw-oc-5",
+      "title": "California officials take step toward seizing land for trail to protect $27.5 million grant - The Cool Down",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ0tpeXJibWhTUkxndGFXWlNlelJTM3ZqVUEtVXZhalo2RGNZTjJjeHhFai1JbXMwcjJyVGNxVXZPeGREN2FRX0lZcXFzLVZXcUxHeWZFQl9nQV90Z29UeDVnVFhCU2J3amcyaDltQ19DX3pGaE5YWURVOVg5Z25jZw",
+      "domain": "news.google.com",
+      "stage": "EARN_REVIEW",
+      "earningType": "direct_or_application_based",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 90.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Fri, 18 Dec 2026 20:14:00 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
+    },
+    {
+      "id": "xafrkbgtochbjltfgalpmn0pbuhz1t2y1emvtchnkn0hottd3auljvuz1y3hvwfq0whfvqmxbtdravgdyvfyzsvbwa0p0qurfd0rbbvnustuyakutma-oc-5",
+      "title": "GitHub Bug Bounty Program Now With Swag - i-programmer.info",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd0M5NkdfS2o0ZG5jNHZQT0ZJT2l1TThBQnI1QVk5bENiZm93RnlXaFRkbGtocHBJLTFGalpmN0pBUHZ1T2Y1emVtcHNkN0hOTTd3aUljVUZ1Y3hVWFQ0WHFvQmxBTDRaVGdYVFYzSVBwa0p0QURFd0RBbVNUSTUyakUtMA",
+      "domain": "news.google.com",
+      "stage": "EARN_REVIEW",
+      "earningType": "direct_or_application_based",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 90.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Fri, 18 Aug 2023 07:00:00 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -3544,7 +3590,7 @@
       "costSignals": 0,
       "eligibilitySignals": 2,
       "freshness": {
-        "published": "Sun, 13 Dec 2026 16:03:01 GMT",
+        "published": "Sun, 13 Dec 2026 16:08:26 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -3615,29 +3661,6 @@
       "freshness": {
         "published": "Wed, 07 Jan 2026 08:00:00 GMT",
         "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
-    },
-    {
-      "id": "1dglptnmtz3bqbmpvbkprx285wnhnuxdmuvdmoujlsndhukdnz1jatf9uvtqywusys2s3uvnyektinlhpdhrizhvjeu03cf9ca3hmbgtqounkvvnsyw-oc-5",
-      "title": "Solana closes bug bounty for Alpenglow upgrade with 300 submissions - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KTEMtTDh4TGx2UW1oQy1IZnM1dGlPTnMtZ3BqbmpvbkpRX285WnhnUXdMUVdMOUJlSndhUkdnZ1JaTF9uVTQyWUsyS2s3UVNYektINlhpdHRIZHVJeU03cF9Ca3hmbGtqOUNKVVNsYw",
-      "domain": "news.google.com",
-      "stage": "EARN_REVIEW",
-      "earningType": "direct_or_application_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 87.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Wed, 26 Aug 2026 07:00:00 GMT",
-        "hasDeadline": true,
         "hasEligibility": true,
         "hasCostSignal": false
       },
@@ -3783,29 +3806,6 @@
       "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
     },
     {
-      "id": "th2t0xgrv9nyuzfdez1zmhhn19rdgfxx1bprmk5sxhpy1plq0lhtuezag5pb2pmrmzoyndpu2nbwklvqnvfanltmdjlrmttc3nrvwlgoho3smz0sgz3-oc-5",
-      "title": "LayerZero Labs Launches $15M Bug Bounty; Largest in the World - Dark Reading",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOFhQX29KUHBSd3VTeXk1YUI5ZEhQWkphREZYb0ZYRFRJYUVDTHVreEh2Y3J5T1NJSTd5Rm9GajVINzY5TG83NG5FamZpdkFGaE9QZnM4a25ueExacTh2T0xGRV9nYUZFdEZ1ZmhhN19rdGFxX1BPRmk5SXhpY1plQ0lhTUEzaG5Pb2pMRmZoYndPU2NBWklvQnVfanltMDJlRmtTc3NRVWlGOHo3SmZ0SGZ3",
-      "domain": "news.google.com",
-      "stage": "EARN_REVIEW",
-      "earningType": "direct_or_application_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 87.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Thu, 18 May 2023 07:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
-    },
-    {
       "id": "wm1nuvbwn3jfetrccjv3zerqshh4bupgswt5ymzxzhvxuklgqvvpvkvpm3v5bg1it1vxzm56r1dudwjsvhdsd081yvzkvkhsnhjfnxbleeozcxa0lue-oc-5",
       "title": "LayerZero, Immunefi Offer Bug Bounty With $15M Max Payout - Blockworks",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUWm1nUVBwN3JFeTRCcjV3ZERQSHh4bUpGSWt5YmZxZHVxUklGQVVPVkVPM3V5bG1IT1VxZm56R1dUdWJSVHdSd081YVZKVkhSNHJfNXBLeEozcXA0LUE",
@@ -3898,6 +3898,29 @@
       "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
     },
     {
+      "id": "wy4yll3dmdpudjgogjowhnmb3jevy1qy2d4ckq4uxr4ruhivtrwvthemnfiautkelfeqljsr0vgvjl3mfdzdujpclzqvtl2wl9xb3ixotfaevpnx1rn-oc-5",
+      "title": "BTCPay Server Offers a 3 Bitcoin Bounty for Recovery of Stolen Funds After Wallet Exploit - Bitcoin Magazine",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBiYnJFVi1iM3BtdHJqVHRQSkpZeG1CWlQweWY4Yll3dmdpUDJGOGJOWHNMb3JEVy1qY2d4ckQ4UXR4RUhiVTRWVThEMnFIaUtKelFEQlJSR0VGVjl3MFdZdUJPclZQVTl2Wl9xb3IxOTFaeVpNX1Rn",
+      "domain": "news.google.com",
+      "stage": "EARN_REVIEW",
+      "earningType": "direct_or_application_based",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 87.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Mon, 10 Aug 2026 07:00:00 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
+    },
+    {
       "id": "ewnyqvktenzwy2s3qng2aex1m2pfvuhwrdjemwpyzhp0uvl6d25xze9ratdzn3pxd3nfdxzumfiymjbebw1zvnjxmjmyohdcdwpnvgtmc01qa2tirmc-oc-5",
       "title": "Google Suspends Open-Source Bug Bounty Due to AI Vulnerability Reports - Infosecurity Magazine",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GMmg5V1RUSnp1X1NTSWxmYkVQOC03d1BhSUloOVkwd2dSeWNYQVktenZwY2s3Qng2aEx1M2pFVUhwRDJEMWpyZHp0UVl6d25XZE9RaTdzN3pxd3NfdXZuMFIyMjBEbW1ZVnJxMjMyOHdCdWpNVGtMc01Qa2tIRmc",
@@ -3924,6 +3947,29 @@
       "id": "sg5vzwptwnpzcmdadnrsn1podwixswdmtnqyv2tnlwlarmdpbfrbyzi0tei4nhg1bmetztbxdg9wotvfv21nthf0bhpya1u0ytrrmu1wrhbpzjk2x1k-oc-5",
       "title": "Google Tightens Open-Source Bug Bounty Rules After Surge in AI-Generated Vulnerability Reports - GBHackers News",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JZ0JfenZYR2lCQ2ZmV1B5T0JjNnlSd2Z6SU9BaHUyc2NsV2gyV3E4RFoxV3hoWnRicjNrS20tODhPRURENzRPNjZMREUybUp2REtSNGVEdmdkeXVBRVlWYzBjdDhaemdWV0hFUXA3TjJlb29xa1HSAXtBVV95cUxOdzlSYTQ3WmZKUk1VNWdYa25ERGZ1ZVdWNkVEbnNfSG5VZWpTWnpzcmdadnRSN1podWIxSWdMTnQyV2tNLWlaRmdpbFRBYzI0TEI4NHg1bmEtZTBXdG9wOTVfV21NTHF0bHpya1U0YTRrMU1WRHBPZjk2X1k",
+      "domain": "news.google.com",
+      "stage": "EARN_REVIEW",
+      "earningType": "direct_or_application_based",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 87.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Mon, 05 Oct 2026 07:00:00 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
+    },
+    {
+      "id": "ev9tzxhlr0fbq1dny1zcuevkvudsti1uvnvux1rhvtd1oxhgrtznuxbbs05hr250r2vsltbps2lnchf2ym1wvujuoxgzrtzqqvg5qmrmzv9kcxvicdq-oc-5",
+      "title": "Google Tightens Open-Source Bug Bounty Rules After Surge in AI-Generated Vulnerability Reports - Cyber Press",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jMnF3U2pJSHdTaF9mYkVndGJxR0xWUF9VS3lfbWV4ZUdBQUNXZ2NWQlBFSlVHUk4tblZ1VF9UR1U3dTl4RkU2Z1FwQUtOR0dudEdlUi0waUtpTXBxdmJtcFVCVDl4M0U2UEFYOUJkZmVfZHF1YnA00gF3QVVfeXFMTmMycXdTaklId1NoX2ZiRWd0YnFHTFZQX1VLeV9tZXhlR0FBQ1dnY1ZCUEVKVUdSTi1uVnVUX1RHVTd1OXhGRTZnUXBBS05HR250R2VSLTBpS2lNcHF2Ym1wVUJUOXgzRTZQQVg5QmRmZV9kcXVicDQ",
       "domain": "news.google.com",
       "stage": "EARN_REVIEW",
       "earningType": "direct_or_application_based",
@@ -4841,29 +4887,6 @@
       "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
     },
     {
-      "id": "wddhnyu1jztlmamjoaxjvdlqwbzlfmhficdvnevdsn1rpuk5kmk9ibkzmy2pzy1zltwdyr2xscwvsculhtnlkbkfhqtjrczhtmgdpt2nhvxdsntdkdw-oc-5",
-      "title": "OpenAI Teams Up With Cathedral to Find Security Flaws, Raises Critical Bug Bounty Rewards - Gadgets 360",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN0JLN3JMQVppQTNXSjdHbkdlYk8xZ2Q5RW5WS3c5VXd6dWNUZm16dXZvRk96RmFNSlZwQmtlU2tycmhHT2NVcXB0akktbWZsMWNNMkdYUko1VF9FVjkxalE0cFBvLVlxaS1mdHMxWXNEbER0VzJ5UHAwMWJMMTJETmRLTm5JNEF6bGRlOXlCMi1UcWRKQnpUMnBnM3Q3STZzQWtvV3ltVUhnNFBNUXF2c9IBtgFBVV95cUxQc2pqTUFOWlhYRUZjUDhEOHdYNHVLbC00S096X3p6bXlmSXdGa2FjUUF1ckxVUE9sM1A2dVZnanFRdTg1bUIzRTJwUGsyRmlwV1V0ekxFcktocVladk00ZkFWdDhNYU1JZTlmamJOaXJVdlQwbzlFMHFIcDVNeVdSN1RpUk5KMk9ibkZMY2pzY1ZLTWdyR2xscWVScUlHTnlkbkFHQTJRczhTMGdpT2NhVXdSNTdKdw",
-      "domain": "news.google.com",
-      "stage": "EARN_REVIEW",
-      "earningType": "direct_or_application_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 83.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Tue, 03 Nov 2026 08:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
-    },
-    {
       "id": "kwmrvtk1ed09tni02curmcxoxaln6ngdev0h6mwxfbwftvtl3wmm4ne14n0nzwvnia19iwnpgsg4twm1nauy4quqwajfnwndrs0w5s1nbnuxvz2k1sg-oc-5",
       "title": "Hacker Used AI Stealer for Bug Bounty Rewards - ForkLog",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tT3pqN1NoRmZJZDZTQTFXdkgzNFRYd194emtkWmRVTk1Ed09tNi02cURMcXoxalN6NGdEV0h6MWxfbWFTVTl3WmM4NE14N0NZWVNia19iWnpGSG4tWm1NaUY4QUQwajFnWndrS0w5S1NBNUxvZ2k1Sg",
@@ -5002,29 +5025,6 @@
       "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
     },
     {
-      "id": "yzhfjwxlxlwktafffagzidwpcyuphqutgstdrr1blavhmtuj5selfcxlvai1rac1ft1zcvhvtdexjwuw4ymxsnxyzekrfevpdqmm2zhfkqxvpd2yzoq-oc-5",
-      "title": "Intel reportedly ends bug bounty rewards for security researchers - VideoCardz.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObHVSOFg0Zk1tUEdNOFFnZXZKV2xmRkNIQmxtV3FzcmxTZS1jR0FmbjRSNGdiYjd2alFncXFRX1Q3T2EyZHFJWXlXLWktaFFfaGZIdWpCYUphQUtGSTdRR1BlaVhMTUJ5SElFcXlvai1raC1FT1ZCVHVtdExjWUw4YmxsNXYzekRfeVpDQmM2ZHFKQXVpd2YzOQ",
-      "domain": "news.google.com",
-      "stage": "EARN_REVIEW",
-      "earningType": "direct_or_application_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 83.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Sat, 19 Sep 2026 07:00:00 GMT",
-        "hasDeadline": true,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
-    },
-    {
       "id": "m5ncln5zldvejlbd2rvnnhnulywefrhanhinxj3vljds0fqbdlhumvuts0tczbfz2pvx0e0uhbmsul0bgxyn2uzblbprxh1mdexn1vvevlibi01akm0-oc-5",
       "title": "New Blume Library grant funds open source theology textbook - St. Mary's University | San Antonio, Texas",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iQm5nclN5ZldVejlBd2RvNnhnUlYweFRHanhINXJ3VlJDS0FqbDlhUmVUTS0tczBFZ2pVX0E0UHBMSUl0bGxyN2UzblBpRXh1MDExN1VveVlibi01akM0",
@@ -5109,6 +5109,29 @@
       "eligibilitySignals": 2,
       "freshness": {
         "published": "Mon, 02 Nov 2026 08:00:00 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
+    },
+    {
+      "id": "e1bag9uqwn2r1y1x0vqdhl4m25ruwq3v3uyd0hywepgugliykpkm1y4cedmulgtwdvnazh1wwd3zljvytryvkl0m1f0cuf5tecxdfp1ntz1ce9ine5y-oc-5",
+      "title": "Ancient8 secures Optimism grant to empower builders and transform onchain gaming - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX3lmSDVhaWhMZC1hRm1RZ3RDeGhUTUFBZTctVzR5R25Mek9ibkM3bTlWalo3Q2VxMmhBenBfaS1aZVVEMnZiNmxTV1h1b0lCTTlaMjJERE1BaG9UQWN2R1Y1X0VQdHl4M25rUWQ3V3Uyd0hYWEpGUGlIYkpkM1Y4cEdmUlgtWDVnazh1WWd3ZlJVYTRYVkl0M1F0cUF5TEcxdFp1NTZ1cE9INE5y",
+      "domain": "news.google.com",
+      "stage": "EARN_REVIEW",
+      "earningType": "direct_or_application_based",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 83.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Mon, 02 Dec 2024 08:00:00 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -5508,6 +5531,29 @@
       "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
     },
     {
+      "id": "vlgqxhwnxh3q05reut0v3nvme4zbkdfwnhkouzgwwvyrvnwtewwctvlvmnsos1xnnqyq01zsvlnvwjydzi1atjamxlecla4z3hpthdfdljiwg9hcldf-oc-5",
+      "title": "Titans players buying into hype around Grant as $5m deal looms - Nine.com.au",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOU3lHVkFLZVJIVDgzNHRxX2xRYXNyLXB3NlhxdmRWVTdHV3pzZF9PUmVfeFNLWFUwaHpxckRLV3dmcHJ6NTVtVl9iSFNnWjZjOGQtZ2F2eW9QQjZwR0FWSWJoVk5KNTI5QUtjYTN2amNoRnk2ODJGNmJjeElVZVlGQXhwNXh3Q05reUt0V3NvME4zbkdfWnhKOUZGWWVyRVNwTEwwcTVLVmNSOS1xNnQyQ01ZSVlNVWJYdzI1aTJaMXlEclA4Z3hpTHdfdlJiWG9hcldF",
+      "domain": "news.google.com",
+      "stage": "EARN_REVIEW",
+      "earningType": "direct_or_application_based",
+      "explicitRewardUsd": 5000000.0,
+      "payoutEvidence": "EXPLICIT_REWARD",
+      "netScore": 80.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Fri, 18 Dec 2026 22:10:51 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
+    },
+    {
       "id": "zt2hzthh0nkzsnwo2wgrlmlfsc2xpujdfwew3ajvsslffvtvuovftdvzhynfnoerbxzf2ug0xodutwxmtamf5euzyx0hydzu5ze1qadlteefqthi2ma-oc-5",
       "title": "$4.1M federal grant to boost Oregon student basic needs aid - KEZI",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUzBpalpkYlZFV2w3Rmx2SVpkUmVEYnFhdWU1SnVKMUNKWmVBYjVTY1NIQXBReTZENjRQaGVNbUtwWmdYNkFEUFVDZmtwR184aTB6YjlpWHZZaXEwSW9yeVltemFBanlJUVpBU0ZMMmNEelphZnl4aFdvb2FyTkpQNkFZT2hzTHh0NkZSNWo2WGRlMlFsc2xPUjdFWEw3ajVSSlFFVTVUOVFtdVZhYnFnOERBXzF2UG0xODUtWXMtamF5eUZyX0hydzU5ZE1qaDlteEFQTHI2MA",
@@ -5638,6 +5684,29 @@
       "eligibilitySignals": 2,
       "freshness": {
         "published": "Mon, 19 Oct 2026 07:00:00 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
+    },
+    {
+      "id": "rjc2vfzknuprs0m5sm44tusynmexr3htbmtdddzqsxprawy3rk5kdtvxrjdxadfpd05fc1fpwk9smwc3owh3vvbtwhbfagi2be9ncfllaudhtzz6see-oc-5",
+      "title": "Douglas County wins $1.7M federal grant to ease Old Highway 99 rail delays - KPIC",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTzNMd2h5M2xwekZkYjZRU0s2b1pLQzJSQ2ZsV3V5RXdqQy1VaGNjeFlyYnJBOElxaXc3M0lIdlNVXzVrM1pUM1NYYU01Rjc2VFZkNUprS0M5Sm44TUsyNmExR3htbmtDdDZqSXpraWY3Rk5kdTVxRjdxaDFpd05fc1FPWk9sMWc3OWh3VVBTWHBFaGI2bE9NcFlLaUdhTzZ6SEE",
+      "domain": "news.google.com",
+      "stage": "EARN_REVIEW",
+      "earningType": "direct_or_application_based",
+      "explicitRewardUsd": 1700000.0,
+      "payoutEvidence": "EXPLICIT_REWARD",
+      "netScore": 80.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Tue, 24 Nov 2026 08:00:00 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -6750,29 +6819,6 @@
       "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
     },
     {
-      "id": "wuthobdzgcwdot3dqeezumw8twuiwau9uds1udvnozgxcy28zchzpthnhmtnxvwrpzerurvpor1lzqudkcnvvs3bcbl9jbmdemfjqofzrm3dywvrozw-oc-5",
-      "title": "LCRA, Bluebonnet Electric Co-op award $24,500 grant to South Lee County VFD - LCRA - Energy, Water, Community - LCRA - Lower Colorado River Authority",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONHpCOUgxMy1jTjNFa21LTDhTNE9kZnBDSzZXcmVPaTA5Ui1LME9FVEdyRTR3eW00b19KQ2F4SkZpQ2JZQ01FZm0zVHhIX1NFN01NUXFtVUhaN2JKX28wUThObDZGcWdoT3dQeEZuMW8tWUIwaU9udS1UdVNOZGxCY28zcHZpTHNHMTNXVWRpZERuRVpOR1lzQUdkcnVvS3BCbl9jbmdEMFJQOFZrM3dYWVRoZw",
-      "domain": "news.google.com",
-      "stage": "EARN_REVIEW",
-      "earningType": "direct_or_application_based",
-      "explicitRewardUsd": 24500.0,
-      "payoutEvidence": "EXPLICIT_REWARD",
-      "netScore": 80.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Fri, 30 May 2025 07:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
-    },
-    {
       "id": "ztxjtu2num1ztx3rgunpktuw4btb4eljnmthhr2trbkfqt0e1edvqr0o0bwxouwpwnhnhwvjltktjchvpvhnjoxh5rtlzqwy2qmjwvunledhkdhfpqq-oc-5",
       "title": "LCRA, Bluebonnet Electric Co-op award $24,400 grant to Bastrop County First Responders - LCRA - Lower Colorado River Authority",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQckZxTXV1S3l2emtTeE1CZ2dFYWRpSlhReHpkdFpBYkx6ZW5XclhVbVJfQzkwRFotSFN2QmF3ZWdYdFZud3lZN3N6d3FKOFA0YVhWeGxhV3c1MXJlMkFvTHZKRktwMkp4TngwZVZZTXJTU2NUM1ZTX3RGUnpKTUw4bTB4elJNMThhR2tRbkFQT0E1eDVqR0o0bWxOUWpwNHNhWVJLTktjcHVpVHNjOXh5RTlzQWY2QmJWVUNLeDhKdHFPQQ",
@@ -6842,29 +6888,6 @@
       "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
     },
     {
-      "id": "0u2nlu19htnnfr2rnddvtde9zttews1jkyl9gunfswxrxdtdjzhh6q3l2wwhpltvyagv3stdxvy1kzk9oz25tvhe5lugwqmixnkpzdfnkmwvxejjuma-oc-5",
-      "title": "LCRA, Bandera Electric Co-op award $20,236 grant to Castle Lake Ranch VFD - LCRA - Energy, Water, Community - Lower Colorado River Authority",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdVEyMVFGODhldDF0R3RrSG5BQmNsYVR0c2l0OUQzTHVjTl9JWWV3eUoyWko5czJqS0JaMThpVUxKOTlvSF81VDVzbHVhM0JOWlNxdERDcDkxQTN0U2NLU19hTnNfR2RNdDVtdE9zTTEwS1JKYl9GUnFSWXRXdTdjZHh6Q3l2WWhpLTVyaGV3STdxVy1kZk9OZ25tVHE5LUgwQmIxNkpZdFNKMWVxejJUMA",
-      "domain": "news.google.com",
-      "stage": "EARN_REVIEW",
-      "earningType": "direct_or_application_based",
-      "explicitRewardUsd": 20236.0,
-      "payoutEvidence": "EXPLICIT_REWARD",
-      "netScore": 80.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Tue, 25 Nov 2025 08:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
-    },
-    {
       "id": "lajnsc2t3bwuybxjpqw5img9jy3f2cmg0yti2sdrlyjzsrutudkjmvww2yvj0rflmatrxd3c3cu42sejsvvdfwwo3x1p0vhfsdnheykflzdnrohq5qq-oc-5",
       "title": "Google quadruples Chrome bug bounty base pay, offers up to $20,000 for sandbox escapes - Help Net Security",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZkdRbEZkT0s4eTd1VGREMlNLaEZoQi05UF94WkJuTXZsMC0zTEo4QlZmSXhfZ3pyZjZ6QXZOTzExUG5CQ3BLajNSc2t3bWUybXJpQW5IMG9jY3F2cmg0YTI2SDRlYjZSRUtUdkJMVWw2YVJ0RFlMaTRXd3c3cU42SEJsVVdfWWo3X1p0VHFsdnhEYkFlZDNrOHQ5QQ",
@@ -6880,29 +6903,6 @@
       "eligibilitySignals": 2,
       "freshness": {
         "published": "Wed, 14 Oct 2026 07:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
-    },
-    {
-      "id": "yyvv4d2rwourssmlzz1r4y2zhx1fyt2gwudblwvoxwg9ovkxlzjhjz1vxtjbumkzvt3zsazitz3prr2nqvxuzm21irlqwaly3cgnqmmjlmtdvvhfssq-oc-5",
-      "title": "HackerOne awards $20,000 bug bounty for private data access vulnerability on its own platform - ZDNET",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTFBjRlhNSkNqaXdwNlN1dnNGY2EwSjMtV0xuYVJpakpmV0lCRzJPcGg1TUhKbFJfem1BMW5nM0I3N0ZjMWZiWmt1am54U1RsZnRPNlR1UFlwQW43cEFad1pYZExSbE5ma1VyYVV4d2RWOURsSmlZZ1R4Y2ZhX1FYT2gwUDBLWVoxWG9OVkxLZjhJZ1VXTjBUMkZvT3ZsazItZ3prR2NQVXUzM21iRlQwalY3cGNQMmJLMTdvVHFSSQ",
-      "domain": "news.google.com",
-      "stage": "EARN_REVIEW",
-      "earningType": "direct_or_application_based",
-      "explicitRewardUsd": 20000.0,
-      "payoutEvidence": "EXPLICIT_REWARD",
-      "netScore": 80.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Thu, 05 Dec 2019 08:00:00 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -7041,29 +7041,6 @@
       "eligibilitySignals": 2,
       "freshness": {
         "published": "Wed, 19 Nov 2025 08:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
-    },
-    {
-      "id": "ocgfrtenqy2ngeldzsgfus0iyu294zfmxtus2auhrnghoym50ctizvgfuy3jznjvgvtrzumnnn0puuzv3uk1uevzqau5dwhzvmmhpx0vytknurmhywq-oc-5",
-      "title": "LCRA, Hamilton County Electric Co-op award $10,716 grant to American Legion Post 487 - LCRA - Lower Colorado River Authority",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQVJOOXAyV3o4bWVtUFBINVAxNEVObjE0Sy1xN0NVaWtDaGFjU3NSS2Jsd0d6b2twZEVhUjZva3hFMUFZZUZJNm1ycXRsM0ZWS0RsbmE4a3ZaQ2c4RFc4ekRqY0I1d3VibFdOcGFrTENQY2NGeldzSGFUS0IyU294ZFMxTUs2aUhrNGhoYm50cTIzVGFUY3JzNjVGVTRZUmNNN0pUUzV3Uk1ueVZqaU5DWHZVMmhPX0VyTkNURmhYWQ",
-      "domain": "news.google.com",
-      "stage": "EARN_REVIEW",
-      "earningType": "direct_or_application_based",
-      "explicitRewardUsd": 10716.0,
-      "payoutEvidence": "EXPLICIT_REWARD",
-      "netScore": 80.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Thu, 16 May 2024 07:00:00 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -7417,6 +7394,29 @@
       "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
     },
     {
+      "id": "1dglptnmtz3bqbmpvbkprx285wnhnuxdmuvdmoujlsndhukdnz1jatf9uvtqywusys2s3uvnyektinlhpdhrizhvjeu03cf9ca3hmbgtqounkvvnsyw-oc-5",
+      "title": "Solana closes bug bounty for Alpenglow upgrade with 300 submissions - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KTEMtTDh4TGx2UW1oQy1IZnM1dGlPTnMtZ3BqbmpvbkpRX285WnhnUXdMUVdMOUJlSndhUkdnZ1JaTF9uVTQyWUsyS2s3UVNYektINlhpdHRIZHVJeU03cF9Ca3hmbGtqOUNKVVNsYw",
+      "domain": "news.google.com",
+      "stage": "EARN_REVIEW",
+      "earningType": "direct_or_application_based",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 80.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Wed, 26 Aug 2026 07:00:00 GMT",
+        "hasDeadline": true,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
+    },
+    {
       "id": "m2d1zwe1sldmym93r1dgqkuwcvd0ckjzqwnwrurcvdh6nnlbyjlmznbssvhnvzewq0pwwwt5rha2rlbhr2ltdnf1rfnyv0touvfgb1pfzhhwufpkwe0-oc-5",
       "title": "Opinion: B.C.’s education savings grant offered families support where it matters most - Vancouver Sun",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS0ZrTVVNTnoyVDl4RzFSM1JCRWVfaXdMUGpvOExPbW1RQ19rZFFoSG9xc2NXT1dSR3lyc1lWVVduS2MwMFZNN3VvOVlBdnE4ajljN3FSNTdhVVYwY1IyUm1veE1mWFJRckIyNlVPM2d1ZWE1SldMYm93R1dGQkUwcVd0ckJzQWNwRURCVDh6NnlBYjlMZnBSSVhNVzEwQ0pwWWt5RHA2RlBhR2ltdnF1RFNYV0tOUVFGb1pfZHhwUFpkWE0",
@@ -7578,6 +7578,29 @@
       "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
     },
     {
+      "id": "it21vd3e5alfimtfpqxnbvthkrwvxofbpdwfsqnrweu5rmwq1rddhmupda1zztxpdcnjuwdzvbdbebtr1tzdoodvsbkdvaufnu01rqwpwcxlqr0nnuq-oc-5",
+      "title": "Grant savings of R13bn will be used in fight against gender-based violence - Business Day",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObnJHNGIzYVpuazB3aDk1M1RDcGxMclg2SGRNMXRORjNGWGl1WGZTSlpuUWh1T09kU3BrZE8tcVNWbTNLQm8xcVFXOUpoLXViQ21YWTRGblJTMlpmV0c1VktjVVFTWkJ5U0MyWl9IT21vd3E5alFiMTFpQXNBVThkRWVXOFBPdWFSQnRweU5rMWQ1RDdHMUpDa1ZZTXpDcnJuWDZvbDBEbTR1TzdoODVsbkdVaUFnU01RQWpwcXlqR0NnUQ",
+      "domain": "news.google.com",
+      "stage": "EARN_REVIEW",
+      "earningType": "direct_or_application_based",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 80.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Wed, 21 Oct 2026 07:00:00 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
+    },
+    {
       "id": "5r2cxekxpyxe0bvjpbw1eltnvr0thmtzfsfldstfbb0vgxzfaohnxedrnzddsuu1mq0vcnhcwdw1bcktxmwxvrxiyexfjejlinthdrxm5v2l6ourjzw-oc-5",
       "title": "Meet Jeremy Grant | Owner/The Fun Ton Grip & Lighting - SHOUTOUT LA",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5vRHZtWVBpdDVnSTQzTVdCYi1TbW53Ti1yclRvdTJTeVM5R2cxekxPYXE0bVJPbW1ELTNvR0thMTZfSFlDSTFBb0VGXzFaOHNxeDRnZDdSUU1MQ0VCNHcwdW1BcktxMWxVRXIyeXFjejliNThDRXM5V2l6OURJZw",
@@ -7673,29 +7696,6 @@
       "id": "5bgfiyumxsenfuxbua0nxdvnhsgh2luzbbkytb2g3uxk2zexluuhivufmdg85rxi0nwf2v29uds14sjnhn0ncv25sctv5tdzlltnrbho2rhlyoxzvrq-oc-5",
       "title": "‘Gimmicks and hoodwinking’: India on Pakistan raising Masood Azhar bounty - Scroll.in",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZWs2OTR4S3Bhc3ljUUU3eEFGMVUteklwd2Naa3Y1Q0JhZm10V1ZTem1kd1ZjT0gteE1aQnl1Q0tnNnVqRFB5VmZkU0RJR2Z4eXV6dTlGZ05SYjM4Rl9mbV9BdXp1RFFiU3V0b3FJN2JCNXpjdzUyX1RCLVM2anlyemR1djRTc1V5M2ttWlU5NFg5aG9KZnBSak5jU2dGRGNUcUhHUm1R0gGrAUFVX3lxTE03Y2hKNDV1TV9hX3BOcTNORXhUanRhSURDR2RSVmpLOU9OTjg1ZWdGVEZXR0YwcDVkU01OamZGUm5BNHVyejR4blBhM2VXQUY3bDZiZkw5bGFiYUMxSENFUXBUa0NxdVNhSGh2LUZBbkYtb2g3UXk2ZExLUUhiVUFmdG85RXI0NWF2V29udS14SjNhN0NCV25scTV5TDZLLTNrbHo2RHlYOXZvRQ",
-      "domain": "news.google.com",
-      "stage": "EARN_REVIEW",
-      "earningType": "direct_or_application_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 80.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Wed, 16 Sep 2026 07:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
-    },
-    {
-      "id": "3fot2rkrdnjoet4udzkz2dyws13wg1rnxbtlutzsvzyogdytnppoglwc1ditwx3evldwu0wts1atvfxnvlhu1rybknnlu1yxze4rfbtn2fcy1bxelvn-oc-5",
-      "title": "Copperwood Mine foes sue to block $50M grant for project near Lake Superior - Civic Media",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVl9ldGpZTHRnNl93allsUm9sOFN5ZTdseWc3eXZGLWNWcUR3Tm1XQVVNNWlDTXZWZTJYM1kwNWNWa2V6emtlTDdMSkJ2NUdsRlF0R19vOGhKMENXS3FOT2RKRDNjOEt4UDZKZ2dYWS13WG1RNXBtLUtZSVZyOGdyTnppOGlwc1dITWx3eVlDWU0wTS1aTVFxNVlhU1RybkNNLU1yXzE4RFBTN2FCY1BXelVn",
       "domain": "news.google.com",
       "stage": "EARN_REVIEW",
       "earningType": "direct_or_application_based",
@@ -8236,7 +8236,7 @@
       "costSignals": 0,
       "eligibilitySignals": 2,
       "freshness": {
-        "published": "Wed, 02 Dec 2026 08:00:00 GMT",
+        "published": "Wed, 02 Dec 2026 15:01:00 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -8590,6 +8590,29 @@
       "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
     },
     {
+      "id": "dvl5shpctejdnktdwtq1txe3eja0qjbqahatwudwumhevmhgm2pfblrovjqwqmeyr3lvtlc1zg1lumlcc1d2cdviuerasmo1dl93n3vfctyzvxm2wg8-oc-5",
+      "title": "2 Years Later, Hugh Grant’s Near-Perfect Masterpiece Is Leaving Hulu - IMDb",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xeGtERVZnNnpodVl5SHpCTEJDNktDWTQ1TXE3ejA0QjBQaHAtWUdWUmhEVmhGM2pFblRoVjQwQmEyR3lvTlc1ZG1LUmlCc1d2cDViUERaSmo1dl93N3VfcTYzVXM2WG8",
+      "domain": "news.google.com",
+      "stage": "EARN_REVIEW",
+      "earningType": "direct_or_application_based",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 80.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Tue, 24 Nov 2026 08:00:00 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
+    },
+    {
       "id": "0i2ourfek1rs3fir1pmau1ln0x4lxrydtbgwm5jagrkvxnisjhorge3ctyys09ty2flbghrmwdpyvjzuhlzvjb1dfhqs2duee9fc1n4vxbindn5wwd3-oc-5",
       "title": "Mladen Popović awarded ERC Advanced Grant to trace the origins of the Dead Sea Scrolls - Rijksuniversiteit Groningen",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdmpZM2JqRnJRSG5xTU8xVzFsM0tmb2J5QXZNMEFDbmM2eXAwdGlYMEVRdjZ0am85bVNqdUJfaWNIY0g4Wm5NWGdJQkpFZUFlZDZEcktiSTM1b1RpbGZTUExaU19GeGM3ZzBmS290SUlqRm5TU21kREUzZjhWSUxqQ0l5RnVlS3FnMmRVay1aWEh0bUtocmhpNlpVRUc0ZF80MDZnM0I2OURFek1rS3FIR1pMaU1LN0x4LXRydTBGWm5jaGRkVXNISjhORGE3cTYyS09tY2FLbGhRMWdpYVJZUHlZVjB1dFhqS2dUeE9Fc1N4VXBINDN5WWd3",
@@ -8820,9 +8843,9 @@
       "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
     },
     {
-      "id": "oytdhrwtlz09iwvrzm0xwuflkaxataefldw8tz19zvunsvk5jeglqderjrmxvz3hknge0rtflwlnhu1zitxverm05wc1vcwi2ahe3y3fgofzxumdvrq-oc-5",
-      "title": "UPDATE: Evacuation expected to last 7 hours near Grant County intersection after tanker accident - WDTV 5",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOFhHdWJ2alY4cEpZdGR3WUxxSnB2VEVNYmxSelpkczhHV0tKMnMxRnVoMmt3ZlBXOUJkYlo2c0p6cjdjRnhoWlhGSmxlaW5rcVotdkw1dV84OURqUWJpWmFrMndYUmx1ZTFLaGROclk2bll6NDBoYTdhRWtLZ09iWVRZM0xWUFlKaXAtaEFLdW8tZ19zVUNSVk5JeGlQdERJRmxvZ3hKNGE0RTFlWlNhU1ZiTXVERm05WC1VcWI2aHE3Y3FGOFZxUmdvRQ",
+      "id": "sofrjverecdnqtndmzwfed3fhs29ubuppem5zduvntjl5ekj4zws1vuvicvazmtrgmkn0chnxu24zmlg3wf9fdmc2a3dvqjbhtepnefbxwedmtg9suq-oc-5",
+      "title": "Hawaii Sea Grant Releases North Shore Beach and Dune Management Plan - eco magazine",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa0FtNE1KY3pyQ1RUQTR4WTZSOFNVY083OTVCaXA1VDdURnB6UmZsSHF1bnFUUWwtekd0bWE1T0NZaUVJT0FIUzJsMjl0d28wRnVGRkRsOFRjVEREcDNQTndMZWFEd3FHS29UbUppem5zdUVnTjl5ekJ4ZWs1VUVicVAzMTRGMkN0cHNXU24zMlg3WF9fdmc2a3dvQjBhTEpneFBXWEdmTG9sUQ",
       "domain": "news.google.com",
       "stage": "EARN_REVIEW",
       "earningType": "direct_or_application_based",
@@ -8834,7 +8857,7 @@
       "costSignals": 0,
       "eligibilitySignals": 2,
       "freshness": {
-        "published": "Tue, 15 Dec 2026 22:09:00 GMT",
+        "published": "Tue, 15 Dec 2026 21:24:58 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -9050,9 +9073,9 @@
       "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
     },
     {
-      "id": "ukpqrlc5ekhzynvus2hnbefld2h3dmpztxn6bexpyxjqau5oqudqv1pfm1cxmmzedufnyuo3ulo4dmnydc1ns1rftdi1bvriz2lds2pnaddoq0rqwfm-oc-5",
-      "title": "Bicyclist killed in crash near Grant, Swan - KOLD",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oYmVuQXMzdUhyZVFMQnlEWWVHX3J3QTQxQVFxTHhxUkpQRlc5ekhZYnVuS2hnbEFLd2h3dmpzTXN6bExpYXJQaU5OQUdQV1pFM1cxMmZEdUFnYUo3Ulo4dmNYdC1NS1RfTDI1bVRIZ2lDS2pnaDdOQ0RqWFM",
+      "id": "sjlxrgfysxv3s1a1cljlqmpjchlymexhb1v2yme0ufnvugxostnxbfnrak50mnu4net2exdaeehzbexwrlllef9rn3rhbdviahp1tvbbrdq0qxlwunq-oc-5",
+      "title": "Tucson Police Shooting Near Grant and Stone Marks 15th in Southern Arizona This Year - Hoodline",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ0dCdF92a2Zfb3ZXX2R1UFY4TElsUHBxazdKd3o2U3hoeVp6c0pJSDV5NGptZ2lzb294clo5R0NLdDJQUDVqZ2lqdGdudXo3dmxMUFAzTFlfMGJFVVR0SjlXRGFySXV3S1A1clJLQmpJcHlYMExhb1V2YmE0UFNVUGxOSTNXbFNrak50MnU4NEt2eXdaeEhZbExWRllLeF9RN3RhbDVIaHp1TVBBRDQ0QXlWUnQ",
       "domain": "news.google.com",
       "stage": "EARN_REVIEW",
       "earningType": "direct_or_application_based",
@@ -9064,30 +9087,7 @@
       "costSignals": 0,
       "eligibilitySignals": 2,
       "freshness": {
-        "published": "Tue, 08 Sep 2026 07:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
-    },
-    {
-      "id": "xdwximkxoodlwbelxdfj6mzewd0vgrgm1ru10am9cne4wwvddqljqnefqcmxuy2k5btdhcwn1umjbbmwtuupclw41uezscuwtnlo3rfo2y2vzwhlnqq-oc-5",
-      "title": "Authorities respond to officer-involved shooting near Grant, Stone in Tucson - fox10tv.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeXVfUmp4VXE0M2dEVUlrOVhGWWpDcDJIWERwMERqbDA2VXh2d0U3MllVdzJQVUw1MFNwejg4MDVFd0V6a29VYlU1d2JCdklsMXR3TkNrX1VtN0dmcnMxdWxIMkxOODlWbElXdFJ6MzEwd0VGRGM1RU10am9CNE4wWVdDQlJQNEFqcmxuY2k5bTdHcWN1UmJBbmwtUUpCLW41UEZScUwtNlo3RFo2Y2VZWHlnQQ",
-      "domain": "news.google.com",
-      "stage": "EARN_REVIEW",
-      "earningType": "direct_or_application_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 80.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Tue, 08 Dec 2026 05:17:00 GMT",
+        "published": "Tue, 08 Dec 2026 08:00:00 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -9602,6 +9602,29 @@
       "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
     },
     {
+      "id": "xzodzresjbhetfaclfzmjc5qnjounbob1g5rmozwnbfunfhy1rpa0xxrgpwadgwee9ibddpzlpcrg1nztfhuha3vk01dfq5n3vhd1pta0dmry16q3ji-oc-5",
+      "title": "MacDill Air Force Base school lands DOD grant to rebuild, expand - Florida Politics",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb2lNZzZqRlk1eG5uWFJmeVNudHFwNHR2Wm9SU0lxYzVNU05WUThsUTNHazdHZ0g4a2FGTUZLMmkzdVhHRnVyUVpfb0dGd3J0aGRxMmNPZXZOdzRESjBheTFaclFZMjc5QnJoUnBob1g5RmozWnBFUnFhY1RPa0xxRGpWaDgweE9ibDdpZlpCRG1NZTFHUHA3Vk01dFQ5N3Vhd1pTa0dmRy16Q3Ji",
+      "domain": "news.google.com",
+      "stage": "EARN_REVIEW",
+      "earningType": "direct_or_application_based",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 80.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Thu, 23 Jan 2025 08:00:00 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
+    },
+    {
       "id": "rjmxdxoxalbgsgl1vgo5ms0tnlp0c214etg2vmttue1aqjfxyllunu1feku2bk5urnzfszfaczdkwgj0qxq4zmnxthlscmpitzfvderputnwdfdkdms-oc-5",
       "title": "Leading Web3 Bug Bounty Platform Immunefi Raises $24M Series A led by Framework Ventures - GlobeNewswire",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSTN6M0hWUEdlV0gwMEptc0NmZ3FOMGp4M01TT0JJcHNPQ1NCNTE1UDgwZEJka2J1WFlpcW5NM3pGZ2s2eldBTFgyS0haOTg4eUtVNnJUSzU2aWpVY2EyVjBkVDA3aTY2aXNaS3lVampkZlpublUwdS1PNEJtMGJNdjFWUGVVS2dMRGExWVZhd3RBWnhIbFZRVFFzRjMxdXoxalBGSGl1VGo5MS0tNlp0c214eTg2VmttUE1aQjFXYllUNU1FekU2bk5uRnZfSzFaczdKWGJ0QXQ4ZmNXTHlscmpiTzFvdERpUTNWdFdkdms",
@@ -9733,29 +9756,6 @@
       "freshness": {
         "published": "Thu, 19 Feb 2026 08:00:00 GMT",
         "hasDeadline": true,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
-    },
-    {
-      "id": "vu1rdgnennflzzjisjduvmpcnlflmnlmdvr6x0xpewpyahdstgxuvgw0z3jdnznwce1fbjfurjljn2x2ohvvtmj5chfmy2gydwhfuhbrede4n3vvtee-oc-5",
-      "title": "Copperwood Mine foes sue to block $50M grant for project near Lake Superior - Michigan Public",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcmhXVGRFN3pNS3lBV0xtR3pPRGtEOGZRNUlQN0pXa044Y2E2eFlVZzVnN3RpQ1BpM19QeXlydWtWMXcwMFVRODlKV2RDakpKWjlHVlIyQUFvd3VfNW1hX1g5RUZQWVM5X01RRk5Walg2dEFhVi1wcm5BVDNXVU1rdGNENnFLZzJiSjdUVmpCNlFLMnlmdVR6X0xPeWpyaHdsTGxUVGw0Z3JDNzNWcE1FbjFURjlJN2x2OHVVTmJ5cHFmY2gydWhfUHBReDE4N3VvTEE",
-      "domain": "news.google.com",
-      "stage": "EARN_REVIEW",
-      "earningType": "direct_or_application_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 80.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Thu, 17 Sep 2026 07:00:00 GMT",
-        "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
       },
@@ -10180,29 +10180,6 @@
       "id": "cww1ckzinhvsuhbjnlhsqzbmyurkztk2n2hkctn0tkfaq2xwrwj1mxzfsumxtmt0rghpq1noqmn5b2m4rhpvuw1ucnrstheyblpub1dnuvzmvdrfa1k-oc-5",
       "title": "Minnesota utility regulators grant permit for controversial pipeline to reroute near sacred site - MPR News",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUmpvWEI1UGljcGRNbFBEVVJERDVMOHVUbWRZZnNISERqajhTUXJBZExQQUR0UHhpNDVSdXE1Y0hoV0pVN3BxVFNzZER5RGh6S0IzSUp5UEVZQkdzVWlvWWl4aHNDTDQxckZMcGJYT3F0MU5RN0VMYURQcWw1ckZiNHVsUHBjNlhSQzBmYURKZTk2N2hKcTN0TkFaQ2xwRWJ1MXZfSUMxTmt0RGhpQ1NoQmN5b2M4RHpVUW1ucnRSTHEyblpub1dNUVZMVDRFa1k",
-      "domain": "news.google.com",
-      "stage": "EARN_REVIEW",
-      "earningType": "direct_or_application_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 80.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Thu, 05 Nov 2026 08:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
-    },
-    {
-      "id": "3ezmwv2ugprc3dqx2u4btzkb21onefkd2xnntg3tmfuwg5zzmfyq2rdenhtee8yn0zct1nvovnlaklsyzbqb0zodnduaff6owjzcktwqvz1znywvgxj-oc-5",
-      "title": "Grant County Firefighter Struck By Hit-&-Run Driver At Accident Scene Near Mattawa - NewsRadio 560 KPQ",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE81M3EzMWV2UGpRc3dQX2U4bTZkb21oNEFkd2xNNTg3TmFUWG5ZZmFyQ2RDenhteE8yN0ZCT1NvOVNlaklSYzBqb0ZOdndUaFF6OWJzcktWQVZ1ZnYwVGxJ",
       "domain": "news.google.com",
       "stage": "EARN_REVIEW",
       "earningType": "direct_or_application_based",
@@ -10890,29 +10867,6 @@
       "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
     },
     {
-      "id": "tytmw5seupluxzjcw1tcjdzber5vnvtcufqew95tl9smxzhyuy4uzrin3pywtrwmuxnsxffm201denfslnlz0jcsgrvq3mzvjj2qmtjwdnuu3byeutq-oc-5",
-      "title": "Tucson Fire battles blaze near Grant, Stone - KOLD",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZnhSNzlmU0RiT2NhQnJaTkgzSy0zWUI0ODVuU3U5QnBDNEliWm4wb1BmSTYtMW5seUpLUXZjcW1tcjdZbER5VnVtcUFqeW95Tl9SMXZHYUY4UzRiN3pyWTRWMUxNSXFFM201dENfSlNlZ0JCSGRvQ3MzVjJ2QmtjWDNuU3ByeUtQ",
-      "domain": "news.google.com",
-      "stage": "EARN_REVIEW",
-      "earningType": "direct_or_application_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 80.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Mon, 31 Aug 2026 07:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
-    },
-    {
       "id": "m04lulnrtrtrkncn0e4dvrmwvhouc1jrmjjs1bwbhiwnzk1b19fnzg5tgfwb0jfcej5c2vms094ovjhzhbryznbyje0mfn6zxnmmxkznufovtdteedj-oc-5",
       "title": "Fayette Electric Co-op Community Grant Supports Student Workforce Readiness - The Fayette County Record",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX0hjeER5Qm54d25zc21uLXowYmNFbGI2NkszOFktbzc3bl9vNzJkOXdWTmo3Qk43a2ZGbnIwSmRibXVRUzk0RkZrcEJaXzVlcTVFVHUyWjJzZ2hleVZ1dWNJQXpHYm04LUlnRTRtRkNCN0E4dVRmWVhOUC1JRmJjS1BWbHIwNzk1b19FNzg5TGFwb0JfcEJ5c2VMS094OVJHZHBrYzNBYjE0MFN6ZXNMMXkzNUFoVTdteEdJ",
@@ -11097,6 +11051,29 @@
       "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
     },
     {
+      "id": "tbhfkykhlaldtvhvittntt2oytjlzrgl1s1hox2jzwmhfa2w1udllteuxdgxfmc1qtdfmbm9oa3pumgfrderzbm1wrdrla1qydgpwz0fktww1ze1yvq-oc-5",
+      "title": "Amy Grant living on 'bonus time' after two near-death experiences - Female First",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTE52bW9JYkFJSVMyVUMxY1p0RVJhNkhjY0hVdGVsNEF0NTU3SzgybTBEZ1BqdnFvUmpldWhJOXBSMExXQkVwb3JCdTJaRzQ1b2x0MWM5UDhIeEwwWnltbHFkYkhLaldtVHVITTNTT2oyTjlZRGl1S1hOX2JzWmhFa2w1UDllTEUxdGxfMC1QTDFMbm9oa3pUMGFRdERZbm1WRDRla1QydGpwZ0FkTWw1ZE1YVQ",
+      "domain": "news.google.com",
+      "stage": "EARN_REVIEW",
+      "earningType": "direct_or_application_based",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 80.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Mon, 21 Dec 2026 23:18:34 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
+    },
+    {
       "id": "s3hrufa5ytroytfjbgtbmxpsvlkyahbnounnzhi0ckk2q2iycfgyqjcxtlhox3vvundvzvbsr0lly3burhfnctvpefpmeunfa2viogzidejtd3dht1q-oc-5",
       "title": "Man Critically Wounded in East Side Indianapolis Shooting Near Grant Avenue - Hoodline",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc2Nka05Zd0NiQmU2UEtPRjREZWhlNXpUQ1U0ZDNiajdhV0JpRFI5S2M3MFhZNWlHOGhFMkpGTHF4OEFucnRubjY0REkwTk1qRHpmS3hRUFA5YTRoYTFjbGtBMXpSVlkyaHBNOUNnZHI0ckk2Q2IycFgyQjcxTlhoX3VvUndVZVBSR0lLY3BuRHFncTVpeFpmeUNfa2VIOGZidEJtd3dhT1Q",
@@ -11111,7 +11088,7 @@
       "costSignals": 0,
       "eligibilitySignals": 2,
       "freshness": {
-        "published": "Mon, 21 Dec 2026 15:56:15 GMT",
+        "published": "Mon, 21 Dec 2026 15:56:56 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -11511,6 +11488,52 @@
       "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
     },
     {
+      "id": "ejsd3zztfhjx28yt2w1xzzsy3juvvfkrhnsewfkrnnxq0fpajztcjm0r1f1wfrqag14qm8tmupwz3nonwy1lvyxa3l5udvpmmjvaktbdjzkm0zjlutr-oc-5",
+      "title": "Authorities respond to officer-involved shooting near Grant, Stone in Tucson - KPTV",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSEYtdnQ5UHl3aERQdmhaNDRjdlVROTFQQ05ya29kQUx1U2ZwY2gza3dTWkprUmRucUVYazd3MHBJTkhRU1lnVEdHVGU5TG5UNDRyQy1zRW1yaEJSd3ZzTFhJX28yT2w1XzZsY3JUVVFKRHNseWFkRnNxQ0FpajZTcjM0R1F1WFRqaG14Qm8tMUpWZ3NONWY1LVYxa3l5UDVpMmJVaktBdjZKM0ZJLUtR",
+      "domain": "news.google.com",
+      "stage": "EARN_REVIEW",
+      "earningType": "direct_or_application_based",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 80.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Mon, 07 Dec 2026 08:00:00 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
+    },
+    {
+      "id": "r1zksvdpynewcxjgvvpwtmzhcfhftdcxd05setjqundwd3jvdw5kzduwuxb6rdn1wwvpqmg2vtcwaetoakdtag02amt1d2qzru1swejlzxdite9ntku-oc-5",
+      "title": "Authorities respond to officer-involved shooting near Grant, Stone in Tucson - fox8live.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObmdILXhtajZmVVFyWHFaY2RtUDRWREktVW5WSHdRcmdtYW44OHQ4MHRBZVY3VjB6VkRDM1VUaF9HSlJUeVA2QVJFdGNsY2JvYW5uTTNfVVE1R2loTHdpR1ZkSVdPYnEwcXJGVVpWTmZHcFhFTDcxd05seTJqUndwd3JvdW5KZDUwUXB6RDN1WWVPQmg2VTcwaEtoakdtaG02amt1d2QzRU1SWEJLZXdITE9nTkU",
+      "domain": "news.google.com",
+      "stage": "EARN_REVIEW",
+      "earningType": "direct_or_application_based",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 80.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Mon, 07 Dec 2026 08:00:00 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
+    },
+    {
       "id": "tjwrxnnbddyn0dzrulrlthydtz0cnjtvfuyahjit1nkn013cjzkszhxznjrzgvct05pnfjxslfwzzbvve9ardm1lvnmuwfodgpvdtkxckpryvr5t3jz-oc-5",
       "title": "Authorities respond to officer-involved shooting near Grant, Stone in Tucson - WSAZ",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR3FoVVYyNmNQTFdZUE1ub3QwdW5fMTVLclk1cXlFaWIzZFJBUU9ScktqRjgzamR0UzltaUxVV0QzQ09ENVkzWEhSeUxzZVVwY1E2QlRhTU9XbTJwRXNNbDdyN0dzRUlRLThYdTZ0cnJTVFUyaHJiT1NkN013cjZkSzhXZnJrZGVCT05pNFJxSlFWZzBVVE9aRDM1LVNmUWFodGpVdTkxckpRYVR5T3JZ",
@@ -11603,9 +11626,9 @@
       "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
     },
     {
-      "id": "kphwe83wkq1tgfqsuo2q1vyteo3avzlcy1htjjvc05ztgpyr0prrthref9vmvrdn0tjvxg3x3n1ou9mtkrbyu9tbzmwt0jkqxrpz2xatmrocnlvrfpz-oc-5",
-      "title": "Authorities respond to officer-involved shooting near Grant, Stone in Tucson - KOLD",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWG91NEZXTkI5RkJxd29nRXdXTGRRM3RBZXVEejlKSDFGeFBmX0xadVZqMG5fLS1ZNlcwZkZRMDcwdEM1bWFNemd2V2syckJyWTJuQ2Rsc0dtZkpHWE83WkQ1TGFqSUo2Q1VyTEo3aVZLcy1HTjJvc05ZTGpyR0prRThReF9VMVRDN0tjVXg3X3N1OU9mTkRBYU9tbzMwT0JkQXRPZ2xaTmRocnlvRFpz",
+      "id": "mjfrujvbmddudlfrmznoa1l1wgrudfn2u2ptq1l4dxfidthgv3dcyvl3medwtwlzrwfouvjmwge0mkrjazatuflzotexts1alxpyn2jueu5tunjlefe-oc-5",
+      "title": "Authorities respond to officer-involved shooting near Grant, Stone in Tucson - WCTV",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLWVMcUVzSEZ5QmFWU3JoTmxTQy1HckV0Zlg0RGJLZEZyUDFISFlBS19JN3hmYU01bjlQcDRTMlZIZDZNU0txMDlpaWhESXEwWnJPTmxPbHVhMjFRUjVBMDdUdlFRMzNOa1l1WGRudFN2U2pTQ1l4dXFidThGV3dCYVl3MEdWTWlzRWFOUVJmWGE0MkRJazAtUFlzOTExTS1aLXpYN2JUeU5TUnJleFE",
       "domain": "news.google.com",
       "stage": "EARN_REVIEW",
       "earningType": "direct_or_application_based",
@@ -11626,9 +11649,9 @@
       "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
     },
     {
-      "id": "mjfrujvbmddudlfrmznoa1l1wgrudfn2u2ptq1l4dxfidthgv3dcyvl3medwtwlzrwfouvjmwge0mkrjazatuflzotexts1alxpyn2jueu5tunjlefe-oc-5",
-      "title": "Authorities respond to officer-involved shooting near Grant, Stone in Tucson - WCTV",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLWVMcUVzSEZ5QmFWU3JoTmxTQy1HckV0Zlg0RGJLZEZyUDFISFlBS19JN3hmYU01bjlQcDRTMlZIZDZNU0txMDlpaWhESXEwWnJPTmxPbHVhMjFRUjVBMDdUdlFRMzNOa1l1WGRudFN2U2pTQ1l4dXFidThGV3dCYVl3MEdWTWlzRWFOUVJmWGE0MkRJazAtUFlzOTExTS1aLXpYN2JUeU5TUnJleFE",
+      "id": "kphwe83wkq1tgfqsuo2q1vyteo3avzlcy1htjjvc05ztgpyr0prrthref9vmvrdn0tjvxg3x3n1ou9mtkrbyu9tbzmwt0jkqxrpz2xatmrocnlvrfpz-oc-5",
+      "title": "Authorities respond to officer-involved shooting near Grant, Stone in Tucson - KOLD",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWG91NEZXTkI5RkJxd29nRXdXTGRRM3RBZXVEejlKSDFGeFBmX0xadVZqMG5fLS1ZNlcwZkZRMDcwdEM1bWFNemd2V2syckJyWTJuQ2Rsc0dtZkpHWE83WkQ1TGFqSUo2Q1VyTEo3aVZLcy1HTjJvc05ZTGpyR0prRThReF9VMVRDN0tjVXg3X3N1OU9mTkRBYU9tbzMwT0JkQXRPZ2xaTmRocnlvRFpz",
       "domain": "news.google.com",
       "stage": "EARN_REVIEW",
       "earningType": "direct_or_application_based",
@@ -11741,29 +11764,6 @@
       "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
     },
     {
-      "id": "ev9tzxhlr0fbq1dny1zcuevkvudsti1uvnvux1rhvtd1oxhgrtznuxbbs05hr250r2vsltbps2lnchf2ym1wvujuoxgzrtzqqvg5qmrmzv9kcxvicdq-oc-5",
-      "title": "Google Tightens Open-Source Bug Bounty Rules After Surge in AI-Generated Vulnerability Reports - Cyber Press",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jMnF3U2pJSHdTaF9mYkVndGJxR0xWUF9VS3lfbWV4ZUdBQUNXZ2NWQlBFSlVHUk4tblZ1VF9UR1U3dTl4RkU2Z1FwQUtOR0dudEdlUi0waUtpTXBxdmJtcFVCVDl4M0U2UEFYOUJkZmVfZHF1YnA00gF3QVVfeXFMTmMycXdTaklId1NoX2ZiRWd0YnFHTFZQX1VLeV9tZXhlR0FBQ1dnY1ZCUEVKVUdSTi1uVnVUX1RHVTd1OXhGRTZnUXBBS05HR250R2VSLTBpS2lNcHF2Ym1wVUJUOXgzRTZQQVg5QmRmZV9kcXVicDQ",
-      "domain": "news.google.com",
-      "stage": "EARN_REVIEW",
-      "earningType": "direct_or_application_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 80.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Mon, 05 Oct 2026 07:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
-    },
-    {
       "id": "4yzljrfjmr0ppcksxtk1dvdl3odiwtexgd05tavjssmldedvyq0rbmel0oenjrmdrrktfyvm2z3pkq19jnkrwsll0aeq4yujzyzqyadjrbhytzl9tdw-oc-5",
       "title": "East Wenatchee man employed at Grant PUD dies in Okanogan County avalanche - Source ONE News",
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPR1Vzc1IwejNEOTQwOGhsOVh0elNYWk5HZW9adTIzanlrNTVQUjhUd1BnY1F3RWNyVmpyRy1ZUHJQdzlmMG1HNGhic19GSFNFdndfUkVvQUxnQV9yQ1pzcTlYRW9YcHdLUHU1OXFEOTNiZ2Zsb3RxQ0VWVGZhX2NfVHczNGc3ZFFnMFhZaFJIM05rZ3M4emZ6X3FPWUZMWUp5UC0zd0NxajI4YzljRFJmR0pPcksxTk1DVDl3ODIwTExGd05TaVJSSmlDeDVYQ0RBMEl0OENjRmdrRktFYVM2Z3pKQ19JNkRWSll0aEQ4YUJZYzQyaDJrbHYtZl9tdw",
@@ -11825,29 +11825,6 @@
       "eligibilitySignals": 2,
       "freshness": {
         "published": "Mon, 03 Apr 2023 07:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
-    },
-    {
-      "id": "vazshvglxhrvs1yd19ovefcm0d0ztrzchbvekxcx2w0cznhlxjldfz5ou8ydgywqwewdkrkemm3snu2tvrjuudpq3c3dwzwtfnmndrlodndd19zqu5h-oc-5",
-      "title": "€1.5 million NWO grant for open science platform for orbital calculations - TU Delft",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSEFtUE1nUWNEa3ZxUUFOQ2pXNzdnT2Nud0N0bHJ1bTVLRmVqODZSdmtyc1o2OHNxdkxmeXUtdWhJMjBJbzhlQ1dMUUY3Q0RRNjJGX0ZCaVAzSHVGLXhRVS1yd19oVEFCM0d0ZTRZcHBvekxCX2w0czNhLXJldFZ5OU8ydGYwQWEwdkRkemM3SnU2TVRjUUdPQ3c3dWZwTFNmNDRlODNDd19ZQU5h",
-      "domain": "news.google.com",
-      "stage": "EARN_REVIEW",
-      "earningType": "direct_or_application_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 80.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Mon, 02 Feb 2026 08:00:00 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -12500,29 +12477,6 @@
       "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
     },
     {
-      "id": "vhinefnttnwann5rurjq244q0hfs0etd3bwztlwq2jbyxviuxvsdfltxzrca0hfntl0zvq3rk1xlvdzvlzothhasjrlrermcdfsbnjlretyvui0b2rv-oc-5",
-      "title": "A Sample grant Proposals On“ AI-Based Early Warning Systems for Climate-Vulnerable Communities” - fundsforNGOs",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOR3JTbW9GclE5alpBdUJlYUc4NmdSTGxETC1FajJNM1FybENacWVVa096clprVEVuZ0hBdDJhbjc3by1ia1ZTOFJyc3RLQ2h1a1V4TmxOSUxUclAzUmdveEExTVNLUGZjaUlnWXVQREotajM5QVV4WUNPaVd6WVhINEFNTTNWanN5RURjQ244Q0hFS0Etd3BWZTlWQ2JBYXVIUXVSdFlTXzRCa0hfNTl0ZVQ3Rk1XLVdzVlZOTHhaSjRlRERmcDFSbnJlREtyVUI0b2RV",
-      "domain": "news.google.com",
-      "stage": "EARN_REVIEW",
-      "earningType": "direct_or_application_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 80.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Fri, 11 Sep 2026 04:45:30 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
-    },
-    {
       "id": "xqtjxajl0vs1rczrucmnfohfmnllodfrvnwnjrvo2efv5ohn4dgdqc1nwdxnmbuxjqnnuywuttzziytdbdxnvoxjkwlk4rhhzvelkrzjjotvfndizba-oc-5",
       "title": "Hylo Offers 10% Bounty to Recover Funds From Exploit - The Defiant",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbk9XQTdHQWhUZ0JYZzVRMW9lTzM0aGdXLVhGVkx3bTBhR0FRTERxeS0wdUpUMXgxQTJXajl0VS1RczRucmNfOHFMNllodFRVNWNjRVo2eFV5OHN4dGdQc1NWdXNmbUxjQnNUYWUtTzZIYTdBdXNvOXJKWlk4RHhzVElKRzJjOTVFNDIzbA",
@@ -12630,29 +12584,6 @@
       "eligibilitySignals": 2,
       "freshness": {
         "published": "Fri, 07 Jan 2022 08:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
-    },
-    {
-      "id": "brnb3mw41wwdpzmd1rkn6b2rpcmq5cdk2tzjlou0yrujpqmxex1bly3excmtdr1phtzkzalr5ltjqmefxqtzdblnhsxfoz2fnevzaalfqx3fiwfg0qg-oc-5",
-      "title": "Dairyland Power Co-op grant looks to create more jobs - WXOW",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNkZ0R3NSdlRlMHplTThBX1pkUnViVHFUVExsTm9QNjFRZGFoQThnRUJUVHczX0hQckVleWdpUjM1a2l3cExFdFMtTGw5a3dCcEJSaHkxQ08yYTUwUVU2dlJOOVFxOFlSNFREbkpZS0tDRkJBRnB3MW41WWdpZmd1RkN6b2RpcmQ5cDk2TzJlOU0yRUJpQmxEX1BlY3ExcmtDR1phTzkzalR5LTJQMEFxQTZDblNhSXFoZ2FneVZaalFqX3FiWFg0Qg",
-      "domain": "news.google.com",
-      "stage": "EARN_REVIEW",
-      "earningType": "direct_or_application_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 80.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Fri, 06 Sep 2024 07:00:00 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -13144,29 +13075,6 @@
       "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
     },
     {
-      "id": "jjnandhs2n2b3jueuh0offyt1jezk0xsmuwu3lzz205du1emkteefl0awzqdknwtgngufn4y3h2ow5nejbnmfp6r1ext0z0qlvwsunvb0h5btrjvkd4-oc-5",
-      "title": "Tucson Fire battles fire at abandoned gas station near Grant, Stone - KOLD",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR0dHWGFCNmFkcy1XQm5PalVLMzR0TGZGb2FPZjRnWmRYTW5TMTZjOEFGSVVwV0FGVGFfSGdpYmF3OEx3UVViRHNGaE1saHJLVlhOVHlyX2UybksxV3I4VzZ1bUxyT3hsUTBvSU9CVEhDWGRJeDhTNUYxQkFaMEFHd9IBlAFBVV95cUxOUDJudGk2SW5jZHNPalVVam9Jb2hWTUtEVE9mMnp6Q1JPRGUwRF8yNFhVbVJaZ3VZbXd1VEdjdjJnandHS2N2b3JueUh0OFFYT1JEZk0xSmUwU3lzZ205dU1EMktEeFl0aWZQdkNwTGNGUFN4Y3h2OW5NejBnMFp6R1ExT0Z0QlVWSUNvb0h5bTRjVkd4",
-      "domain": "news.google.com",
-      "stage": "EARN_REVIEW",
-      "earningType": "direct_or_application_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 75.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 1,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Mon, 31 Aug 2026 07:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": true
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
-    },
-    {
       "id": "bgriwlzuvfnhdwy4mevkbvdibutndtrfngyxt3izvkz4dm9vyuxlb2d1snljoeu3ctdrre14zxitodzlcexpt1zqn01ouvqtmghankhzx3hyqm9ymle-oc-5",
       "title": "Block announces winner in TBD Hackathon at Africa Bitcoin conference, highlighting innovation in payments across Africa - TheCable",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeTJlZWZud0N1ZnF3cVJUbHAyZGNYckVlbXVNZkFaZHNHYUdad2hUX0V6clNkM3FXU0V5S1NDaDUzSXNzdFNyM1U2d3N3QlNEM1NZVW40QjMtZ08yVjNaT0x2TGJ2RlNJQUNjeTRUQ2l0WnZwNmVCWC1qeEk5MDFjYmpVUDZkbGRiWlZUVFNHdWY4MEVKbVdibUtndTRFNGYxT3IzVkZ4dm9vYUxLb2d1SnlJOEU3cTdrRE14ZXItODZLcExpT1ZqN01OUVQtMGhaNkhzX3hyQm9YMlE",
@@ -13213,29 +13121,6 @@
       "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
     },
     {
-      "id": "rmvrc2flyvrwck5vaxplumdjquvbbjhvodiwvlzdzupzr1vctulbymtfu3dqngmym1voqnllchlyx3n1oezivxhqetlulupumxjjttzkx1lfzlmwofo-oc-5",
-      "title": "Wildfire at Bruno Gulch Campground near Grant now 100% contained - Denver7",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZGJBbDZWM2czYjVBbUdwTDY2ZzlKWmxQUFdDWmpzc21kXzltazJfN2xiMmV0U1lzWjdZOHZkSFozdGFRdkE5S0tUX1ZDNmJyc1RpSGNTcHFrV3c2eGV4RmVrc2FlYVRwck5vaXplUmdJQUVBbjhVODIwVlZDZUpzR1VCTUlBYmtfU3dQNGMyM1VOQnllcHlYX3N1OEZiVXhqeTlULUpUMXJJTTZKX1lFZlMwOFo",
-      "domain": "news.google.com",
-      "stage": "EARN_REVIEW",
-      "earningType": "direct_or_application_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 72.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Wed, 24 Jun 2026 07:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
-    },
-    {
       "id": "xjpmgtmvwvfr2niz0fxrwtyzmzsntjoewx6m3vyeezuof9kdza1rlv4tedwu3lzvkpvvu96ejlbaujvy0t2mko2oee1rjbsvwntunnpcwtsmgdsc1hn-oc-5",
       "title": "ZEC news: Zcash’s quantum-resistant payment upgrade goes live on official testnet - CoinDesk",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQandLM1NyVEx5Ql8wQVNTRDJTWUFiT0djdEFjOEY4WjhnTGF0SEtScDk1SlZkZDY1RURuVm5aS2l3ZlZqbFVQSlN4THEwYWlXUk54aWtEd05KUUZ1UXJpMGtmVWVfR2NIZ0FXRWtYZmZSNTJoeWx6M3VyeEZUOF9kdzA1RlV4TEdwU3lzVkpvVU96ejlBaUJVY0t2Mko2OEE1RjBsVWNTUnNPcWtsMGdSc1hn",
@@ -13251,29 +13136,6 @@
       "eligibilitySignals": 2,
       "freshness": {
         "published": "Fri, 11 Dec 2026 08:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
-    },
-    {
-      "id": "5rlhnqxnpzuu0um85dm02c0piuwhjs2rib2xyb05ink04wxuyc1cwewxpzlmxcwnkdc03b0ptv2hhykr6dmplrmrmdwvvsjzxnvlxqxd6mjbxa1fmuq-oc-5",
-      "title": "Agents in Action Hackathon: Meet the Winners Powering the Future of Autonomous Payments - Coinbase",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORUZoT3o2NDJFNS1XNlNjZlhtT1NZOHAxWTBuU3JlTW5fb2JIT1h4emh2YmZFM3JkUGk5RlhNQXNpZUU0Um85dm02c0pIUWhjS2RIb2xyb05INk04WXUyc1cweWxpZlMxcWNKdC03b0ptV2hhYkR6dmplRmRmdWVvSjZXNVlXQXd6MjBxa1FmUQ",
-      "domain": "news.google.com",
-      "stage": "EARN_REVIEW",
-      "earningType": "direct_or_application_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 70.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Wed, 02 Jul 2025 07:00:00 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -13374,9 +13236,9 @@
       "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
     },
     {
-      "id": "s1vam1jcji0zwnivtmzefjktlb5enn1b2zxzi1ndfdlrknhzel3vvvwym1tywpusmzkcwx3r0hbcln5cjvev2vnavzote5vymx2qli0ytflugxornl3-oc-5",
-      "title": "Solana Mobile adds $16,442 in prizes to Long Tail hackathon - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40cGl0bW03MnpJWTBmcVJ1aTA0d243MnZuRS1vam1JcjI0ZWNiVTMzeFJKTlB5enN1b2ZxZi1ndFdlRkNHZEl3VVVWYm1tYWpUSmZkcWx3R0hBclN5cjVEV2VNaVZOTE5vYmx2QlI0YTFlUGxORnl3",
+      "id": "kfvx3lxte9lamlgwm1jx2uyaufalxlicjdwcvkxv2mttln2y2x6u1via01qzwyxzk5acvfpx1oxekp0sflbdzntzwtycepnq2hpy0e0d1hrshg1xzlr-oc-5",
+      "title": "Solana Mobile adds $16,442 in prizes to Long Tail hackathon - Cryptonews.net",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lamlGWm1jX2UyaUFaLXlIcjdwcVkxV2MtTlN2Y2x6U1Via01QZWYxZk5acVFpX1oxekp0SFlBdzNtZWtYcEpNQ2hpY0E0d1hrSHg1XzlR",
       "domain": "news.google.com",
       "stage": "EARN_REVIEW",
       "earningType": "unknown",
@@ -13388,7 +13250,30 @@
       "costSignals": 0,
       "eligibilitySignals": 2,
       "freshness": {
-        "published": "Fri, 04 Dec 2026 08:00:00 GMT",
+        "published": "Fri, 04 Dec 2026 18:50:11 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
+    },
+    {
+      "id": "5rlhnqxnpzuu0um85dm02c0piuwhjs2rib2xyb05ink04wxuyc1cwewxpzlmxcwnkdc03b0ptv2hhykr6dmplrmrmdwvvsjzxnvlxqxd6mjbxa1fmuq-oc-5",
+      "title": "Agents in Action Hackathon: Meet the Winners Powering the Future of Autonomous Payments - Coinbase",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORUZoT3o2NDJFNS1XNlNjZlhtT1NZOHAxWTBuU3JlTW5fb2JIT1h4emh2YmZFM3JkUGk5RlhNQXNpZUU0Um85dm02c0pIUWhjS2RIb2xyb05INk04WXUyc1cweWxpZlMxcWNKdC03b0ptV2hhYkR6dmplRmRmdWVvSjZXNVlXQXd6MjBxa1FmUQ",
+      "domain": "news.google.com",
+      "stage": "EARN_REVIEW",
+      "earningType": "direct_or_application_based",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 63.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Wed, 02 Jul 2025 07:00:00 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -13507,29 +13392,6 @@
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
-    },
-    {
-      "id": "fzzs0xaadh5uezgwuvkn0xswenqvgdbq0hcmuiwmup3nkvidlvdwxdquu5mztbkmm15z1lkdkfxqzbjbe5dsf9iren5otzozdvvrxh1cgluyzjzs25l-oc-5",
-      "title": "OpenAI Model Paid Ethereum Testnet Fees From a Wallet It Was Not Given - unchainedcrypto.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVE94LXZfME1LdXVIdHFQR1NKV19rb3FYNG9nVGN4cElfRVV3aGktSHNpWmstYi1scndRRE1UamJZZlZwbjNKQlRESFZZS0xaaDh5UEZGWUVKN0xSWENQVGdBQ0hCMUIwMUp3NkVidlVDWXdqUU5mZTBkMm15Z1lkdkFxQzBJbE5DSF9iREN5OTZOZDVvRXh1cGlUYzJZS25L",
-      "domain": "news.google.com",
-      "stage": "EARN_REVIEW",
-      "earningType": "direct_or_application_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 55.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 1,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Fri, 16 Oct 2026 07:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": true
       },
       "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
       "nextAction": "OPEN_OFFICIAL_SOURCE_AND_COMPLETE_OWNER_ACTION"
@@ -13836,29 +13698,6 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
-      "id": "ymtylvmyru5utlzhnddsz203wja2y0zqsvu0af8zvxpftvfua0r0smm3d3jfmhzerg5yoxvyqmhowgzrbhhmmevicg9nmgx4otbvm2y3rlrsyi1bsg4-oc-5",
-      "title": "Starknet Foundation Rewards Early Contributors with STRK Tokens before Trading Unlock - Cryptonews",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa01MN0oydV9uaWRBUVBFakJYTzRxRmdBdlNETENuazBianB6a0hEN3B6V2RjaTNuQ3poRHJZWTIzOG9SSFQ0REdyRmVncUlwb2tPOWhiTDE2QmF2cXNLYmtYLVMyRU5UTlZhNDdsZ203WjA2Y0ZQSVU0aF8zVXpFTVFua0R0SmM3d3JfMHZERG5yOXVyQmhOWGZRbHhMMEVIcG9nMGx4OTBvM2Y3RlRsYi1BSG4",
-      "domain": "news.google.com",
-      "stage": "OPTIONAL_SPECULATIVE",
-      "earningType": "speculative_or_token_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 93.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Tue, 31 Oct 2023 07:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "NO_FINANCIAL_ACTION"
-    },
-    {
       "id": "qm1fzhv6wnv1stnksvdlrtg2d1rtvndsudnbt0xfz3zou1hjwutgx05xdhk4mefrdjrhdzfermplueg1cfnxa0pgqjzkowxvwvhwcgfhr2fgvwktr0c-oc-5",
       "title": "1inch Launches Aqua Protocol and Rewards Program - ForkLog",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KRjBySnl5bUVwZ0RieXRvTDVVVTgyMFhoOTZwZzdIQm1FZHV6WnV1STNKSVdLRTg2d1RtVndSUDNBT0xfZ3ZoU1hJWUtGX05xdHk4MEFRdjRhdzFERmpLUEg1cFNXa0pGQjZkOWxVWVhWcGFhR2FGVWktR0c",
@@ -14043,29 +13882,6 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
-      "id": "vz5v0oyd1lsrvdmsvizmm5ey3hmnlu0bxbqoxjeews0ufhcmfbuzlltvhpvwhh4dm9onmv6ek1nsthkujjacedjany5akn5nvfptu1zmwstng8yoxff-oc-5",
-      "title": "StarkNet Foundation Announces STRK Airdrop, Over 1.3M Wallets Eligible - CoinMarketCap",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcG9sNDBPWm4ybkhLT3JBUFdLVEF4MjMtZDBFZWJDNFFzcDBoVGJORmhCSzhxV0NpTUNvSWtnVjZ1OHZCTTN3QnBCYVRjLVNvek9qanFCdGV1TVZ5V0oyd1lsRVdmSVIzMm5EY3hMNlU0bXBqOXJEeWs0UFhCMFBuZllTVHpvWHh4dm9ONmV6ek1NSThkUjJacEdJanY5akN5NVFPTU1zMWstNG8yOXFF",
-      "domain": "news.google.com",
-      "stage": "OPTIONAL_SPECULATIVE",
-      "earningType": "speculative_or_token_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 91.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 3,
-      "freshness": {
-        "published": "Thu, 15 Feb 2024 08:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "NO_FINANCIAL_ACTION"
-    },
-    {
       "id": "xte9szg1wczrcnkt3bc1mb2dhegznc2qyuxy5c0z3mwpqv0jkeufiunzes1dpnehnr1qwzxd5nvvgugpmz2j6n2tqyxbuzdvkv2jfq2hkqlb0mhk4dw-oc-5",
       "title": "Brave Rewards 3.0 Partner Program: April Update - Brave",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sZG1WczRCNkt3bC1mb2dheGZnc2QyUXY5c0Z3MWpqV0JkeUFiUnZES1dPNEhnR1QwZXd5NVVGUGpMZ2J6N2tqYXBuZDVkV2JFQ2hKQlB0MHk4dw",
@@ -14127,29 +13943,6 @@
       "eligibilitySignals": 2,
       "freshness": {
         "published": "Tue, 01 Dec 2026 08:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "NO_FINANCIAL_ACTION"
-    },
-    {
-      "id": "jzzsgd0wwizt1vdrjlzcge5nu15zuq3nezoelfxmlowwnpwnwmtqxbqttbsnhfxavvktzdozmxutzvmtxhhnmndak5cv3pbv0pfsvk4sgtkcvuwvkjn-oc-5",
-      "title": "BlockFi Announces Early 2021 Launch for Bitcoin Rewards Credit Card - CoinDesk",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNGw2bmpFdEVnd0ZxdUg1dE8yakFWR0k3R2pQZWQ4VExkY0dKeF93cXFBcHcwejJweWphZjlzakUxdElsUmFaUlpRb3h4UVJXeWx4T3p2bG03N0JaSjZZSGd0WWIzT1VDRjlzcGE5NU15ZUQ3NEZoelFxMlowWnpwNWMtQXBQTTBSNHFxaVVkTzdOZmxuTzVmTXhHNmNDak5CV3pBV0pFSVk4SGtkcVUwVkJn",
-      "domain": "news.google.com",
-      "stage": "OPTIONAL_SPECULATIVE",
-      "earningType": "speculative_or_token_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 90.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Tue, 01 Dec 2020 08:00:00 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -15055,29 +14848,6 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
-      "id": "agdietrxstlhs05godl3eeg2r3e5zxcybhvoswjyaujndhlidhnvae1bq3fmytv4tmxtt3mxx2llv1pmt2dtnm0ylv9hynyztxhknnf4ngdfzjz1ums-oc-5",
-      "title": "Introducing BTC Rewards for the Crypto.com Visa Signature® Credit Card - Crypto.com",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TUkwzOXEyajFZSVZDTTRFUllfaGdIeTRXSTlHS05GODl3eEg2R3E5ZXcybHVOSWJYaUJndHlidHNVaE1BQ3FMYTV4TmxtT3MxX2lLV1pmT2dTNm0yLV9hYnYzTXhkNnF4NGdFZjZ1Ums",
-      "domain": "news.google.com",
-      "stage": "OPTIONAL_SPECULATIVE",
-      "earningType": "speculative_or_token_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 84.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Tue, 19 May 2026 07:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "NO_FINANCIAL_ACTION"
-    },
-    {
       "id": "avjwdl9rnk9yndlvcwfpc0pdzzj6dkpyqnlqzgntatfrv1bxwnrque1aulbcrwzpbkh3wtnxa0n2vuw3s1psslbcdwrnqwfxohhfbtnnbnr6rwjyvws-oc-5",
       "title": "10 signs an airdrop is a scam — and how to stay safe - TradingView",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbHdJcmp2eVZyeWYzbUNabXR1TVN4bEExM2pOLVFxYXZtMnRnbnJ4UVBJQ09qR0FIUEx6WWdfZE9JazgyNzgxc3dSMURMVGw3SUZBbFZCOWNYa01IbE9jaVJwdl9rNk9yNDlVcWFPc0pDZzJ6dkpyQnlQZGNtaTFrV1BxWnRQUE1aUlBCRWZpbkh3WTNXa0N2VUw3S1psSlBCdWRNQWFXOHhFbTNNbnR6RWJyVWs",
@@ -15446,29 +15216,6 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
-      "id": "bfpjudatwvrpc3znwlngagzzcwxszuztu0tsn0dqz00tbwnraxvyzm5lq1rymxnfzwdlufpjbdlwrtb6u2s3vxporvzomtfhdffmexuzbhbmcuvaoe0-oc-5",
-      "title": "KAITO Powers the InfoFi Ecosystem with Governance Staking and Community Rewards - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KQ3RpM1ZhYlJtNTB1MXhUU2dqT1NMSjhZbUZ3cHpOd2xsbFpjUDAtWVRPc3ZNWlNGaGZzcWxsZUZtU0tsN0dqZ00tbWNraXVyZm5LQ1RyMXNfZWdlUFpJbDlWRTB6U2s3VXpoRVZOMTFhdFFMeXUzbHBmcUVaOE0",
-      "domain": "news.google.com",
-      "stage": "OPTIONAL_SPECULATIVE",
-      "earningType": "speculative_or_token_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 83.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Thu, 20 Feb 2025 08:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "NO_FINANCIAL_ACTION"
-    },
-    {
       "id": "fowehpinkjhtmdxdkrbt29tadnjqmz4dfd0rle4tfbkqmdqd0rzrfm3vmezukfyn1hczhnncejvzhfvqvi3bknpzgfnclo1mxfvt2tiuvy3nwdoakdr-oc-5",
       "title": "Complete guide to Tabi Chain testnet task airdrop! - Binance",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vZGRVSFoweHpINkJHTmdXdkRBT29taDNjQmZ4dFd0RlE4TFBkQmdqd0RZRFM3VmEzUkFyN1hCZHNNcEJvZHFvQVI3bkNPZGFNclo1MXFvT2tiUVY3NWdoakdR",
@@ -15584,6 +15331,29 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
+      "id": "mlfubk9iovjzavjryuvox0foa2i2ukndyllxctjcykq1ctzomtdjzhbpb2rvyu1cell2nwfmvziwsdd0yk5qexbvzfvass0ymkfzyks0txrxoundc1e-oc-5",
+      "title": "Hayes-Led Flop Labs to Launch FLOP Token, With Testnet and Airdrop Both Set for November 24 - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OcndrMG9vSlVlS2E1SF9qWWRkM0QtSDN0MlFubk9IOVJzaVJRYUVOX0FOa2I2UkNDYllxcTJCYkQ1cTZoMTdJZHBpb2RvYU1Cell2NWFMVzIwSDd0Yk5QeXBvZFVaSS0yMkFzYks0TXRxOUNDc1E",
+      "domain": "news.google.com",
+      "stage": "OPTIONAL_SPECULATIVE",
+      "earningType": "speculative_or_token_based",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 83.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Sat, 14 Nov 2026 05:08:46 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "NO_FINANCIAL_ACTION"
+    },
+    {
       "id": "mnrmyzltbhl4mg9fd1vfotbtcw1vvkq3mnbydm4tbvpodk5meghknddky2h0aedgx3ldbxrxrjhbs3zlv01hvev5tzfgzg5scfiwvg10sdndsldpdgc-oc-5",
       "title": "Staking Fundamentals: Earning Rewards by Securing a Network - Morgan Stanley",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX21rbmxRZjZveUdtSi1Ra2xNc1hyQ0hRQWFoc3lNUXBNMHNHWExNRzRzN2kta3hVMnIyZkRlbnNrMnRmYzlTbHl4MG9fd1VFOTBTcW1VVkQ3MnBYdm4tbVpOdk5meGhkNDdkY2h0aEdGX3lDbXRXRjhBS3ZLV01hVEV5TzFGZG5scFIwVG10SDNDSldpdGc",
@@ -15645,29 +15415,6 @@
       "eligibilitySignals": 2,
       "freshness": {
         "published": "Mon, 24 Nov 2025 08:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "NO_FINANCIAL_ACTION"
-    },
-    {
-      "id": "fbvnkjrcv9ornc4dhnnsvjvawzkt2tzbtbqn01enkf5wkdizwrpvhhmdvzsc0jgyth5lwx1ywljovd1vjuzrhdtwef6ykc3ennudjvgqmzlrnnjm3zw-oc-5",
-      "title": "EVAA Protocol Automates Yield Farming on BNB Chain with Governance Token and Staking Rewards - OneBullEx",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPejZqQm1BTDgwdFB3RHVIbkVLbk4zay1xbWpVb1hVZU9lT1NDNUJfS0o2MFBVNkJRcV9oRnc4dHNnSVJvaWZkT2tZbTBqN01ENkF5WkdIZWRpVHhMdVZsc0JGYTh5LWx1YWlJOVd1VjUzRHdTWEF6Ykc3enNUdjVGQmZlRnNJM3Zw",
-      "domain": "news.google.com",
-      "stage": "OPTIONAL_SPECULATIVE",
-      "earningType": "speculative_or_token_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 83.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Mon, 16 Nov 2026 08:00:00 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -15791,29 +15538,6 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
-      "id": "mlfubk9iovjzavjryuvox0foa2i2ukndyllxctjcykq1ctzomtdjzhbpb2rvyu1cell2nwfmvziwsdd0yk5qexbvzfvass0ymkfzyks0txrxoundc1e-oc-5",
-      "title": "Hayes-Led Flop Labs to Launch FLOP Token, With Testnet and Airdrop Both Set for November 24 - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OcndrMG9vSlVlS2E1SF9qWWRkM0QtSDN0MlFubk9IOVJzaVJRYUVOX0FOa2I2UkNDYllxcTJCYkQ1cTZoMTdJZHBpb2RvYU1Cell2NWFMVzIwSDd0Yk5QeXBvZFVaSS0yMkFzYks0TXRxOUNDc1E",
-      "domain": "news.google.com",
-      "stage": "OPTIONAL_SPECULATIVE",
-      "earningType": "speculative_or_token_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 83.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Fri, 13 Nov 2026 08:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "NO_FINANCIAL_ACTION"
-    },
-    {
       "id": "x3lxtfb0u3fya2jkz2jnawlkntvrutjrbvjnsdlrvtdonnr0uzm1ehn1whuza0vhlvf3a3bingtmyznyt0h3ak9cqlpxvtlktvy2vevxawszwwxhwe0-oc-5",
       "title": "Scammers Hijack Aptos Network Twitter to Promote Fake APT Airdrop - Binance",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0U3Fya2JKZ2JnaWlKNTVrUTJrbVJnSDlRVTdoNnR0UzM1eHN1WHUza0VHLVF3a3BiNGtMYzNyT0h3ak9CQlpXVTlkTVY2VEVxaWszWWxHWE0",
@@ -15929,29 +15653,6 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
-      "id": "kh2yxlis2ddmmhuskhssw1bnxfrqkduywpiuwq4z1vob2zrrm5cttfrauj1vevwmgrramhmndhstmpfvgnjvwp6ntjwc1ryutnkuxi1vudrd0dwrddr-oc-5",
-      "title": "Celebrate Binance’s Ninth Anniversary With Over $4.5M Worth of Rewards - Binance",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81NHpoWW1yVk1fQzQwc09TUkh2YXliS2dDMmhuSkhsSW1BNXFRQkdUYWpIUWQ4Z1Vob2ZrRm5CTTFraUJ1VEVWMGRRamhMNDhsTmpfVGNjVWp6NTJWc1RYUTNkUXI1VUdrd0dwRDdR",
-      "domain": "news.google.com",
-      "stage": "OPTIONAL_SPECULATIVE",
-      "earningType": "speculative_or_token_based",
-      "explicitRewardUsd": 4500000.0,
-      "payoutEvidence": "EXPLICIT_REWARD",
-      "netScore": 80.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Tue, 07 Jul 2026 07:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "NO_FINANCIAL_ACTION"
-    },
-    {
       "id": "k5uaudrnzvvsjhdbe5zvljhn1e0owviwu9axy0teuhdt2lyy21cthbonuncczdpztrpbv9nuurhdlfhqnvlbexabzvrmfdkwetvn0ozlvzxandhc1rr-oc-5",
       "title": "Audius Is Giving Away $3 Million in Crypto Rewards to Artists and Fans - edm.com",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMTI5aXA3NlhmZFpxM3Z3bzZsWExPcmwwSXVSeUxHUTdYOVVyT1VVR3VXdmlCYk5uaUdrNzVvSjhDbE5ZVlJhN1E0OWVIWU9aXy0teUhDT2lyY21CTHBoNUNCczdpZTRpbV9nUURHdlFHQnVLbExabzVRMFdKWEtvN0ozLVZxandHc1RR",
@@ -15990,6 +15691,29 @@
       "eligibilitySignals": 2,
       "freshness": {
         "published": "Sat, 15 Aug 2026 07:00:00 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "NO_FINANCIAL_ACTION"
+    },
+    {
+      "id": "zhbddfdqmdywrm9wa2j3mzbwwhbiunpinxozmwd4zgpfcnrywdrpvdn0ztjwqmtettvpzwfqagi3rvg4zlhjvurhmegzrlhwuuetuwxkwul2zuf3vum-oc-5",
+      "title": "Tron Price Prediction: DeFi Summer Opens on Sunday With $2 Million in Rewards - CryptoTicker.io",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa0o3ZFNqbElvcnZTVE4yLWdnOC11OHVZYVNYdU55SnRFeFJIM2JiZHBDdFdQMDYwRm9Wa2J3MzBWWHBIUnpINXozMWd4ZGpFcnRYWDRpVDN0ZTJWQmtETTVpZWFQaGI3RVg4ZlhJVURhMEgzRlhWUUEtUWxkWUl2ZUF3VUM",
+      "domain": "news.google.com",
+      "stage": "OPTIONAL_SPECULATIVE",
+      "earningType": "speculative_or_token_based",
+      "explicitRewardUsd": 2000000.0,
+      "payoutEvidence": "EXPLICIT_REWARD",
+      "netScore": 80.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Sat, 03 Oct 2026 07:00:00 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -16343,6 +16067,29 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
+      "id": "lrmemlgelndovjvum0ycs1umw1jazu4sluzew9ummvtvermyxnznzjkqxhnmlnftmxisuffxzdmqll4djjos0nkanz1nlhaegzhttlrnfpmzfg0vwrn-oc-5",
+      "title": "Bitcoin Mining Hijack Pays Attacker $15,700 Through Delayed Pool Rewards - Blockonomi",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWmZ2cnBDWUpLelEweWhSWXZZLTJRZWlCa2dlQzB1dFc0THpOZC1zRUR5ajU0NEQtZF9wNE1XRGs5YzVITlRMemlGelNDOVJvUm0ycS1uMW1jazU4SlUzeW9UMmVtVERMYXNzNzJKQXhNMlNfTmxISUFFXzdMQll4djJoS0NkanZ1NlhaeGZhTTlRNFpMZFg0VWRn",
+      "domain": "news.google.com",
+      "stage": "OPTIONAL_SPECULATIVE",
+      "earningType": "speculative_or_token_based",
+      "explicitRewardUsd": 15700.0,
+      "payoutEvidence": "EXPLICIT_REWARD",
+      "netScore": 80.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Mon, 16 Nov 2026 10:25:38 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "NO_FINANCIAL_ACTION"
+    },
+    {
       "id": "c1fzmmtcec0t2naqw43ufpovwz3ckpdec1du3hqnm5gqvlqyy13sgn1dhpim2lpnfc2zxeznkrldezzv1htwk1aue5myne3cuvpehvcagd0afzsx3vn-oc-5",
       "title": "Soneium Initiates Spotlight Campaign Featuring $10,000 Reward Pool Across 10 Projects - eGamers.io",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaEtaNkVPQjI1dFdmWm1hNHprcXlRZl9zenFmbEZrNFd6OFJTWVgtMkdkMUJPTlAtU0I5NkVhMEdMakFyYlNoR1lDS0tHU19iRC1fZmMtcEc0T2NaQW43UFpoVWZ3ckpDeC1DU3hqNm5GQVlQYy13SGN1dHpiM2lpNFc2ZXEzNkRLdEZzV1hTWk1aUE5MYnE3cUVPeHVCaGd0aFZSX3Vn",
@@ -16550,29 +16297,6 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
-      "id": "mbfviquw3v1jkuktmaxzzqkf3s1n3c3frbuw4vmnystrscujzrvn0thi0v0lubxhlawzsztv1ou1xmkdfcfzwwkxqz0n5tfldcxbfa3vfzdllcfjjuw-oc-5",
-      "title": "News Explorer — Fold Debuts Bitcoin Rewards Credit Card After Securing $150M Credit Facility - Decrypt",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTTZmRUxFQVYtaHJ6QWhqLXNBS09vS1VGY3N0d051bS1fbnRtLWdZSnZFZW45UWVqSUh3N3ZLMTU4QnNyTkhITjh0SWlkX3ZsNmN6blFjVldDZFR4SnRjdHoxSEpubEFjUHZNajg5XzNPb05MbFViQUw3V1JkUktmaXZZQkF3S1N3c3FRbUw4VmNYSTRScUJZRVN0THI0V0lubXhLaWZSZTV1OU1xMkdFcFZwWkxqZ0N5TFlDcXBfa3VfZDllcFJjUw",
-      "domain": "news.google.com",
-      "stage": "OPTIONAL_SPECULATIVE",
-      "earningType": "speculative_or_token_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 80.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Wed, 27 May 2026 19:03:09 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "NO_FINANCIAL_ACTION"
-    },
-    {
       "id": "pcdhjohdsm3n0vnrorvz4ak5qv1ziehatdm5fee9qqzzls1bmedaxnhrws1pgee10znbncxj0med0ouc1zwkxrdnwsuzwvvd0zdzvqmnosnlnz2pkuw-oc-5",
       "title": "Symbiotic launches token-based rewards across eight networks - Blockworks",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5Q1pPcDhJOHdSM3N0VnRoRVZ4ak5qV1ZieHAtdm5FeE9qQzZlS1BMeDAxNHRWS1pGeE10ZnBNcXJ0MEd0OUc1ZWkxRDNwSUZWVVd0ZDZVQmNOSnlnZ2pkUw",
@@ -16711,9 +16435,55 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
+      "id": "0qlbregtxvkxkajy3rkngrwmxn05ndlb0dmp4ohj0nlnrvepjykjvudmxb0hvbtb0cufxmthwmvjnt0s5oui4vzdvatjts3lnm3a3djrletgtmnm4qq-oc-5",
+      "title": "Tax Court Upholds Income Tax on Cryptocurrency Rewards - Legis1",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBXY014MkdJQmZpaWNMOWtQTWJxdkFNVWxlMWt4NUtTNS10QlBReGtxVkxKajY3RkNGRWMxN05NdlB0dmp4OHJ0NlNRVEpJYkJVUDMxb0hvbTB0cUFxMThwMVJnT0s5OUI4VzdVaTJtS3lNM3A3djRleTgtMnM4QQ",
+      "domain": "news.google.com",
+      "stage": "OPTIONAL_SPECULATIVE",
+      "earningType": "speculative_or_token_based",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 80.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Wed, 23 Sep 2026 07:00:00 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "NO_FINANCIAL_ACTION"
+    },
+    {
       "id": "lttr3wgjmytmwbnzadkformdintzpvvc4m1jhaxvhefj2rndfu0hvy3k3ednjaujusjhtcuvrrwtbvf8wu2rwejfvzl9da1ras1c5cxvnmjfraknxma-oc-5",
       "title": "Coinbase's Bitcoin-Focused Amex Card With Up to 4% BTC Rewards: What You Need to Know - CoinDesk",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNDJNcUQ2ZDZkNzhyS3NXX3d0eENTMkJaX3NRSG5yQ3daSkd5NXdNT29TeDF0QUFUdnctV25NblhnNHJTeEx1TkVlOEJ2bzk4dExDQlkySmZLOEhWOWg5NjZYODZZSDFBY2xLTTR3WGJMYTMwbnZadkFoRmdiNTZpVVc4M1JHaXVHeFJ2RndFU0hVY3k3eDNJaUJuSjhtcUVRRWtBVF8wU2RWejFvZl9Da1RaS1c5cXVNMjFrakNxMA",
+      "domain": "news.google.com",
+      "stage": "OPTIONAL_SPECULATIVE",
+      "earningType": "speculative_or_token_based",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 80.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Wed, 22 Oct 2025 07:00:00 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "NO_FINANCIAL_ACTION"
+    },
+    {
+      "id": "vfzytxd6vfpjbm1lanrsumzztuxks2zfmevslvgzow4xtk9bn1zkq0f0ae9amln4z2j0sjjxv3vwluxmetlpac1izvfbudnavjnidejhmjr1blh6dms-oc-5",
+      "title": "Coinbase and American Express Launch Premium Bitcoin Rewards Card with 4% Crypto Back - genfinity.io",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zVE9IUTlOOWNOU0tTNkY5V2pQZmZsRi03VlkzcFQzRlE5VFZyTXd6VFpJbm1LanRSUmZzTUxKS2ZFMEVSLVgzOW4xTk9BN1ZkQ0F0aE9aMlN4Z2J0SjJXV3VWLUxmeTlPaC1iZVFBUDNaVjNidEJhMjR1blh6dms",
       "domain": "news.google.com",
       "stage": "OPTIONAL_SPECULATIVE",
       "earningType": "speculative_or_token_based",
@@ -17470,29 +17240,6 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
-      "id": "ztzbhzmvnz1g5dmdhtktprkh3ltvkt1vda3frwfnxrvnuv0fyvtl0y0pzvmnrrvnyetjxnhjtdhkwcfvcrfpbwgv3a0tmvllzsfzyakpzvu9sn1ixtq-oc-5",
-      "title": "COTI Launches COTI Earn Platform, Introduces Season 001 Campaign With Rewards - U.Today",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ2NBT2FRVlZDcFl0NjZPYVJQbGkxUFVmRTNoNnJxWmlMNEhNcldlVmV5RDBKaTl3OFMzdjlqN2dURTFkY3BZalplQUwtTWNuV0NLdnpYSHV5WUwxUi0yRDRURFhpQklWUHF6VGF4emkzemVnU25yRUM4MjdYYlVPdnVybmQ2WGpoUERxaDVQbzF2dUVJNkVB0gGcAUFVX3lxTE45ajhfZjZuUUJiQ2J4VnZWY1dDYnZnRGVRb1I4ZjUyYVVXOVBVRVdhR3kzUU5YekpMV0Z6bDhZRElNbUdFSzRZTzBhZmVNZ1g5dmdHTktPRkh3LTVKT1VDa3FRWFNXRVNuV0FyVTl0Y0pZVmNRRVNYeTJXNHJTdHkwcFVCRFpBWGV3a0tMVllZSFZyakpZVU9SN1IxTQ",
-      "domain": "news.google.com",
-      "stage": "OPTIONAL_SPECULATIVE",
-      "earningType": "speculative_or_token_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 80.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Tue, 30 Sep 2025 07:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "NO_FINANCIAL_ACTION"
-    },
-    {
       "id": "wtibha3wxpoukeyewjybemxmvy5zhyxcvrommlktxldrfpdrjg3wle4teloqjd2czj4c1n5eg9ktmgzynu1y1roeehvshk0nxnytnnsz0tmlxrpuvdl-oc-5",
       "title": "INJ Flash Rewards Campaign: Get 15% p.a. - Crypto.com",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LZTRrQ2FhczFUSWtIbHA3WXpOUkEyeWJYbEMxMVY5ZHYxcVROMmlkTXlDRFpDRjg3WlE4TElOQjd2czJ4c1N5eG9kTmgzYnU1Y1RoeEhVSHk0NXNYTnNSZ0tmLXRPUVdl",
@@ -18091,29 +17838,6 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
-      "id": "hnfdfhrouu2ow9ovzzfqnbly1fbx1dmqzqwqvfzyxvvwedknhrfvxyyqw56selmwwo0wnm3mwn1nghqdg9saux1b2g5unfvqnl1c0xtmzriwmhawc1b-oc-5",
-      "title": "41% of top ZKsync token airdrop recipients sold full allocation: Nansen - The Block",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRGcwRXBUNFZEaXdZVnIyTVRaNTUwUVFNS3A5bklmdXRra29WZEdrQXA2cl9OM3drMHNfdFhrOUU2OW9OVzZfQnBlY1FBX1dmQzQwQVFzYXVVWEdkNHRFVXYyQW56SElMWWo0WnM3MWN1NGhqdG9SaUx1b2g5UnFVQnl1c0xtMzRIWmhaWC1B",
-      "domain": "news.google.com",
-      "stage": "OPTIONAL_SPECULATIVE",
-      "earningType": "speculative_or_token_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 80.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Tue, 18 Jun 2024 07:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "NO_FINANCIAL_ACTION"
-    },
-    {
       "id": "mdvbfzm10a3hmtvbumnj4nxvzx1p0qmnjbhrtzi1xzgjbqujlsklalu5fv19jcwu3rgtpevm1zkdiwtfnawxwsmnvwfvvu0rlrmpwekfwmhmyu0g5dw-oc-5",
       "title": "BIRD Airdrop Guide: Everything You Need to Know - CoinMarketCap",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd1hiMXRPVkZXZGtNbXAyLU1aZzdsVElTOVE1OEhHVnVVSEJWNXhESmpWMGprdUVoOUJYcUtMdVBfZm10a3hMTVBuMnJ4NXVzX1p0QmNjbHRTZi1XZGJBQUJlSklaLU5fV19JcWU3RGtpeVM1ZkdiWTFNaWxWSmNVWFVvU0RLRmpwekFwMHMyU0g5dw",
@@ -18413,29 +18137,6 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
-      "id": "3ltzxlose13v0vfu2x4qknjzur2rvb6ef9gz3vasm1sm2xkywtpehnvs2n3s3ktti10nvvrvknzutdvekm5mffzxzrnru1lmkxldmkznulyv2pjze5v-oc-5",
-      "title": "Senate CLARITY Act Draft Permits Activity-Based Stablecoin Rewards - CoinMarketCap",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVV9LYTA1dFFFRmRIMi13b1hFZWJjYUhZZFNScVE2TWo0RW5XR21Rdi0zY2tuRXNzWEtvUjdudV9FSThZSVducFMtdC1oa3NGUmktbmF0V3lTZXlOSE13V0VFU2x4QkNJZUR2RVB6eF9GZ3VaSm1SM2xKYWtPeHNVS2N3S3ktTi10NVVRVkNZUTdvekM5MFFzXzRNRU1LMkxLdmkzNUlYV2pJZE5V",
-      "domain": "news.google.com",
-      "stage": "OPTIONAL_SPECULATIVE",
-      "earningType": "speculative_or_token_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 80.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Tue, 13 Jan 2026 08:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "NO_FINANCIAL_ACTION"
-    },
-    {
       "id": "enrmgluow5qwex1ru5aykztm25vrfdybu1uywfbc2fadtdgoglxrgzjohj0zhptz193ykxia3rtzklhclfizjheqwczqnzhvux1ujlvqlrtdy1lzxrb-oc-5",
       "title": "A complete guide to the airdrop tutorial for io.net, a King-level project with $30 million in financing! - Binance",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZNFI1aENRMGluOW5QWEx1RU5aYkZTM25vRFdybU1uYWFBc2FadTdGOGlXRGZJOHJ0ZHpTZ193Ykxia3RtZklHclFiZjhEQWczQnZHVUx1UjlvQlRTdy1lZXRB",
@@ -18666,6 +18367,29 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
+      "id": "0sxaevmltvhny10mnh1bjfprer5yktqv3eyswpqnxktuhiwshlpevroa3pbwffarxa1agx1c1jtujbrdxb1rxbfdlfnoulusxvfnglpzmvfnxo3n2df-oc-5",
+      "title": "Airdrop Farming: How It Works & What to Watch - CoinDCX",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUnZLb1Frb3pjal9zVUhiV3VCSmdrcE10ckdYWmxLRFBSWGkzUEY0aVlKYlFIcjQzV3hnRGFUS0sxaEVMLTVhNy10Mnh1bjFpRER5YktQV3EySWpqNXktUHIwSHlpeVROa3pBWFFaRXA1aGx1c1JtUjBrdXB1RXBfdlFNOUluSXVfNGlpZmVFNXo3N2dF",
+      "domain": "news.google.com",
+      "stage": "OPTIONAL_SPECULATIVE",
+      "earningType": "speculative_or_token_based",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 80.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Tue, 03 Nov 2026 10:44:28 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "NO_FINANCIAL_ACTION"
+    },
+    {
       "id": "npsn2ngexrzzhbprkzvcjvfskrjrunrnml3zmzlnku0rnrnbxvkvwhjn0xuqjj5mmxkekfztvlqcda0lvbouujjbwnwrjl1sty0tlk4zhzobmhza01v-oc-5",
       "title": "Stablecoin Rewards Remain Roadblock to Crypto Bill After White House Summit - PYMNTS.com",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORndFZGdjTGVFSFU3TXNMUmQycVB1MHpUR05YbWhENS1ULWJlRXltanVUWGNKZFlBVmUtOEUxMUY4TGxackx5ekNYU3JJQTgxTVJSRW5jM3JfOU5IbkJUamlfR181anpsN2NGeXRZZHBPRkZvcjVFSkRjRUNrNml3ZmZLNkU0RnRnbXVKVWhJN0xUQjJ5MmxkekFzTVlqcDA0LVBOUUJjbWNWRjl1STY0Tlk4ZHZObmhza01v",
@@ -18712,29 +18436,6 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
-      "id": "0sxaevmltvhny10mnh1bjfprer5yktqv3eyswpqnxktuhiwshlpevroa3pbwffarxa1agx1c1jtujbrdxb1rxbfdlfnoulusxvfnglpzmvfnxo3n2df-oc-5",
-      "title": "Airdrop Farming: How It Works & What to Watch - CoinDCX",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUnZLb1Frb3pjal9zVUhiV3VCSmdrcE10ckdYWmxLRFBSWGkzUEY0aVlKYlFIcjQzV3hnRGFUS0sxaEVMLTVhNy10Mnh1bjFpRER5YktQV3EySWpqNXktUHIwSHlpeVROa3pBWFFaRXA1aGx1c1JtUjBrdXB1RXBfdlFNOUluSXVfNGlpZmVFNXo3N2dF",
-      "domain": "news.google.com",
-      "stage": "OPTIONAL_SPECULATIVE",
-      "earningType": "speculative_or_token_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 80.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Tue, 01 Dec 2026 08:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "NO_FINANCIAL_ACTION"
-    },
-    {
       "id": "wvl0awc1czitzlzpq2npmxrqtxrfmvr2nmvmr2pmsllvwxhmt1lmuxhpmwl6cu0zn2l4tvrqde9tqudiuvzautgyck5mluhbntjkdjl3rjewr0tev1k-oc-5",
       "title": "CoinDCX boosts its Crypto awareness campaign launches Happy Day Rewards - Adgully",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOenFXcVJTSGp1eUpfQlJBbFZKeEFMSHNQamdPaFRJTFVhTUc4anhvYnhrVmdyOUl2WHBTTUxLR1BwUnRsbEhsRDN1aUU2YVdwZnRUTHZiWVl0aWc1czItZlZpQ2NPMXRQTXRfMVR2NmVMR2pmSllvWXhmT1lMUXhPMWl6cU0zN2l4TVRqdE9TQUdiUVZaUTgyck5mLUhBNTJKdjl3RjEwR0tEV1k",
@@ -18773,6 +18474,29 @@
       "eligibilitySignals": 2,
       "freshness": {
         "published": "Thu, 30 Nov 2023 08:00:00 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "NO_FINANCIAL_ACTION"
+    },
+    {
+      "id": "atnfmhi1ehbevkxuzkjyv0i1ctmxodzzsfdla0vyywvwtg85ogphbehazzfjmwzpuxbgt3drajk0suvfefnpws1cmlzlovzoavluwjr6qzzddzhsuti-oc-5",
+      "title": "ETH news: Ethereum clients patch flaw that could let attackers redirect ether rewards - CoinDesk",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0hrMTRsNlVZYk9hb2FQTEprWXpvbnlhMUhWYlRidkNzdjhRWXNPNmRjQWhoZjVZNkNmd0k1MDBDZUNvUm9mdUY5bXdncXlZeUdhODlLaFpzUjN3Z2lVaTNfMHI1eHBEVkxuZkJyV0I1cTMxODZZSFdLa0VyYWVWTG85OGpHbEhaZzFjMWZpUXBGT3dRajk0SUVfeFNpWS1CMlZlOVZoaVluWjR6QzZDdzhSUTI",
+      "domain": "news.google.com",
+      "stage": "OPTIONAL_SPECULATIVE",
+      "earningType": "speculative_or_token_based",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 80.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Thu, 29 Oct 2026 07:00:00 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -19233,6 +18957,29 @@
       "eligibilitySignals": 2,
       "freshness": {
         "published": "Thu, 19 Feb 2026 08:00:00 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "NO_FINANCIAL_ACTION"
+    },
+    {
+      "id": "nk4xzc1r1diq05mqznsdwf0bhpwt1lhzw80z1v2ntjrturumumwwudwzdnvbzjvodd4n2jvogdsbevuszdiulrxzhhcuvbfrla0quy2qs1utwt6rgi0-oc-5",
+      "title": "The YHDL Airdrop is Bigger and Better! - YouHodler",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XaUZVX05RREZ3Znk4Xzc1R1dIQ05mQzNsdWF0bHpWT1lhZW80Z1V2NTJRTURuMUMwWUdwZDNvbzJvODd4N2JVOGdSbEVuSzdIUlRxZHhCUVBFRlA0QUY2QS1uTWt6RGI0",
+      "domain": "news.google.com",
+      "stage": "OPTIONAL_SPECULATIVE",
+      "earningType": "speculative_or_token_based",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 80.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Thu, 19 Dec 2024 08:00:00 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -19747,29 +19494,6 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
-      "id": "fzbwjnpeddzsuloefvvujrcmw9kuedndve0oedpltbqcgremfn1qxjludnjz2pcnezab1lxbzfhrlzgmlq4s0e1y0p0umloddvzmgx0wkrqdk1ocufn-oc-5",
-      "title": "This Crypto Wallet is Making Waves: Trade $TRUMP, Earn Rewards, and Secure Your Crypto with Plus Wallet - Analytics Insight",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOTlJPTkZJT25HZUVHUHV4TWx4cVpTSzh1NEJBODRwemZvaWdaQkx2TXpNNWVsbkIzVFpDS1lTMG9NcEIzaHF3ZmR6RW9MWW4wVVIzZVE1S05TaUpLMGFPTUVhdUNMWWdiQ0xsUlI1OE5tbkRrSEVRLWpfa3h3bHVQenowZExOWEJodlFGTjZEanhOdUZmem9BTHRXNHp1V24zbDhoY280WWlFdElrN1ZDT1FNcUJnTS1sQ0FyS1lwUmszU005QW0wVHR5RElQX2ZaYmRkUGJKWV9iRkFYX1ZDcGZfX1hoRGtoVWQtY214d09hel9WTkFnUtIBhgJBVV95cUxNRndTNHlBVlAycW9kSS1MLUJsYllrbjlaVDdFWDJvOUM1SDRkWWNpeThpdGhCNXV3Yms4TXBORWF6RHRORVlhZjZyV2VFdVE0MGduQU5fYXdqQ3dTSWptS2lETzVCbTdoUkcxdHJ4TWsxa1FkcTZTZVNXX25oM2JLTUNBdWt6bHQwWDJEOHcyUm82WEh3VmZ2UzRicjAzSlNnS0s1b1NuLWNfVXlTd0ZZZFZBWjNPeDdzSUloeFVVUjRCMW9KUEdNdVE0OEdpLTBQcGREMFN1QXJlUDNjZ2pCNEZab1lxbzFHRlZGMlQ4S0E1Y0p0UmlodDVZMGx0WkRqdk1OcUFn",
-      "domain": "news.google.com",
-      "stage": "OPTIONAL_SPECULATIVE",
-      "earningType": "speculative_or_token_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 80.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Sun, 16 Feb 2025 08:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "NO_FINANCIAL_ACTION"
-    },
-    {
       "id": "kzkz6avn5q2xlaxjjdmm0cgtwavrvytrrynhycjdkwfhsd21mzgnrnv9oym40auwtm01owtvzbe5qnwxulvftatvss1i0qmfhes1bt1jyy3plyuhhvq-oc-5",
       "title": "Binance extends RLUSD campaign with 1M XRP rewards - Crypto News",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tdEJ1ZGt1WUVkUDIzRW9nN1RENE9wT2cxck9hZUFkZkZ6aVN5Q2xlaXJjdmM0cGtwaVRvYTRRYnhycjdkWFhsd21MZGNrNV9OYm40aUwtM01oWTVZbE5QNWxuLVFTaTVSS1I0QmFheS1BT1JyY3plYUhhVQ",
@@ -19900,6 +19624,29 @@
       "eligibilitySignals": 2,
       "freshness": {
         "published": "Sun, 06 Dec 2026 01:06:50 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "NO_FINANCIAL_ACTION"
+    },
+    {
+      "id": "gdzn5y2hqmu5xlvpiejhwy2q5q0ppzkrutdl4c1nhqwn0mmz5u1rqneq1emfjt1kzm1uwmtdgstdpbtl0wjdctny5mvv6dwpxn0c4ykptm0tyx1jyqq-oc-5",
+      "title": "MetaMask LINEA Rewards Plan Triggers Backlash From Long-Time Users - BeInCrypto",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xOV92THRpZHlWOVdXdk5WVUI1a3dGdzN5Y2hQMU5XLVpiejhWY2Q5Q0ppZkRUTDl4c1NHQWN0MmZ5U1RQNEQ1emFJT1kzM1UwMTdGSTdpbTl0WjdCTnY5MVV6dWpXN0c4YkpTM0tyX1JyQQ",
+      "domain": "news.google.com",
+      "stage": "OPTIONAL_SPECULATIVE",
+      "earningType": "speculative_or_token_based",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 80.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Sun, 05 Oct 2025 07:00:00 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -20069,6 +19816,29 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
+      "id": "ydzkyvfnzy3d1uzhbx215edd4elnmsnhhtwtbwwnwdwptbfnsttlhuhvxsgvzc3dfwtjkam1wstuxbzh4anfxumtqneziefotri1ktwvqd2jvcuw0sq-oc-5",
+      "title": "Zebedee and Bitnob partner to help African gamers earn bitcoin rewards - Mariblock",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTXBfdWRYZjk3ZDdPZWlKd3lFdzNDeE9fejlzLVVJYkR0dlZ3NW45WGlSdVNpQjNVMW1rTGNqYklFbDFZeFpnRGl4cldLeW1EVHhydzkyVFNzY3d1UzhBX215eDd4elNmSnhHTWtBWWNwdWptbFNsTTlHUHVXSGVzc3dfWTJKam1WSTUxbzh4anFXUmtqNEZIeFotRi1kTWVqd2JvcUw0SQ",
+      "domain": "news.google.com",
+      "stage": "OPTIONAL_SPECULATIVE",
+      "earningType": "speculative_or_token_based",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 80.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Sat, 21 Feb 2026 11:55:06 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "NO_FINANCIAL_ACTION"
+    },
+    {
       "id": "v3ruwvftdhq2yxhnaxvarwxwnxdhmvnjwku1d1q3t2u0rne5yxrftglruwjdewewndhfvxhjuxq2ukjjq1bqmzeznwdftktsc1vuujyzznhkmhfyttg-oc-5",
       "title": "CoinMarketCap Earn Campaign With 50,000 1inch Reward Pool - CoinMarketCap",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTUY5cnhtMzhEU1ZSMkk4bjItYXBibVU5T1NZQk5BT2RPOEhaTmc3bGc5V3RuWVFTdHQ2YXhNaXVaRWxwNXdhMVNjWkU1d1Q3T2U0RnE5YXRfTGlrUWJDeWEwNDhfVXhjUXQ2UkJJQ1BqMzEzNWdfTktsc1VUUjYzZnhKMHFYTTg",
@@ -20084,6 +19854,52 @@
       "eligibilitySignals": 2,
       "freshness": {
         "published": "Sat, 21 Aug 2021 07:00:00 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "NO_FINANCIAL_ACTION"
+    },
+    {
+      "id": "kfvx3lxtfbfsunuy2fyrmd0wjhamfdunwh6c3vzzjboy1frttvsbhg1ckz2zlz2s2zfvvbxrdn6nuttowjpv0pnn0hubw1jdnk0ntztbnnkx1ltulvr-oc-5",
+      "title": "IRS Drops 30% Withholding on Ethereum (ETH) Staking Rewards for Foreigners - Cryptonews.net",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfSUNUY2FYRmd0WjhaMFdUNWh6c3VZZjBOY1FRTTVSbHg1ckZ2ZlZ2S2ZFVVBXRDN6NUtTOWJpV0pnN0hUbW1jdnk0NTZTbnNKX1lTUlVR",
+      "domain": "news.google.com",
+      "stage": "OPTIONAL_SPECULATIVE",
+      "earningType": "speculative_or_token_based",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 80.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Sat, 19 Dec 2026 04:32:51 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "NO_FINANCIAL_ACTION"
+    },
+    {
+      "id": "y3vxywxsugs4tvbusxm4zvjvnvpruulky3zty2hiov82swhfwgdoceo1mupjvgfhzzktmevpzfzssjlpm2oyb18yvhfkcugyqk1hc3drvfnfek8tou0-oc-5",
+      "title": "IRS Eases Withholding on Crypto Staking Rewards for Foreign Investors - Bitcoin News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX1lFMkgxVGQ0RndIOEZCRE9teGJlYnhQckpLbWpneEtlbXlPN0xFVTN0UFJIcGMtcTBnLVJYZE95RE5tVVdjUU5vWFBlYzJ6WmlTdDNKbDZSTTBXSGtfN0dwY3VXYWxsUGs4TVBUSXM4ZVJvNVpRUUlkY3ZtY2hIOV82SWhFWGdocEo1MUpJVGFhZzktMEVPZFZsSjlpM2oyb18yVHFkcUgyQk1hc3dRVFNfek8tOU0",
+      "domain": "news.google.com",
+      "stage": "OPTIONAL_SPECULATIVE",
+      "earningType": "speculative_or_token_based",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 80.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Sat, 19 Dec 2026 01:30:00 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -20529,6 +20345,29 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
+      "id": "xp4n2p6zxfkdzffrwq2x3jtwdhlv3r0vdvfrmpltwezm3zkenbvswnycwx5muk4sk56rmtjtxngdmxxb28wwhlpcvnty3bqwfbfd1bxewdwblpunvdb-oc-5",
+      "title": "IRS provides relief on crypto staking rewards to foreign investors - Accounting Today",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV3FDelBuNWpFU29rTHZhS2cwLUVDMVcxMVl4RWpWQTViU3RuelJoT0xVZHlTQ2RMZm80UFZINUd4Q09nTU1NRlNUeWdSS2RzcXp4N2p6ZXFKdzFfRWQ2X3JTWDhlV3R0VDVFRmplTWEzM3ZKenBVSWNycWx5MUk4Sk56RmtjTXNGdmxXb28wWHlpcVNTY3BQWFBFd1BxeWdwblpuNVdB",
+      "domain": "news.google.com",
+      "stage": "OPTIONAL_SPECULATIVE",
+      "earningType": "speculative_or_token_based",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 80.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Mon, 21 Dec 2026 22:07:47 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "NO_FINANCIAL_ACTION"
+    },
+    {
       "id": "k1raznarhdqvng2oxpyegrwbgxhoggzrhhucwhqluwzbte3nmnpmxplcvo4sge1t3vfelnon01qqjl0zg1qcgjseuhzb0l4ztz5bkhunnzrytlivk5n-oc-5",
       "title": "Kairos Research reports 87% of Satoshi-era mining rewards have moved - Crypto Briefing",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbEU3bmwzNWJxT2JZYWhUdzVjdlRERk5BQnc1QjZWN0VZZ2tIdk1RazNaRHdqVng2OXpYeGRwbGxhOGgzRHhucWhQLUwzbTE3NmNpMXpLcVo4SGE1T3VfelNoN01qQjl0ZG1qcGJSeUhzb0l4ZTZ5bkhuNnZrYTlIVk5n",
@@ -20644,29 +20483,6 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
-      "id": "mnhus0jrcgnutvlwegfmy0lpttf3nmf1dfbmuxq0zjizqulbwhfyujjlre83y2g0ddrvmzb1ou4xsjhiqtdpn0tzvk1awgxhbulzce95stz6lutor2s-oc-5",
-      "title": "WBTC Expands Into Confidential DeFi, STRK Rewards and Institutional Lending - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSnplYUZwd0t6dkZHM1pjcWRwSzZyZkc5VnBBR043Xy1HU2oxb0ZfYlYyR3cxODM4LVljUnB4d3hCUVFfMFJpZ1hNUENHNzdkZXVGRGx5bjJlUXhSckIxWU4xdTJiRHhxYl9zTVR6WVUwa3JnU0RBMnhUS0JRcGNuTVlWeGFMY0lpTTF3NmF1dFBmUXQ0ZjIzQUlBWHFYUjJLRE83Y2g0dDRVMzB1OU4xSjhiQTdpN0tzVk1aWGxHbUlzcE95STZ6LUtOR2s",
-      "domain": "news.google.com",
-      "stage": "OPTIONAL_SPECULATIVE",
-      "earningType": "speculative_or_token_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 80.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Mon, 16 Nov 2026 08:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "NO_FINANCIAL_ACTION"
-    },
-    {
       "id": "ivefvx3lxte02v1ftmuflunk1v1kyz0x5whdmvllirvgymnnmme9aukpowwezztnxdnfnawtvbgp5edlnrjrpamewdwo5zi1jc2vyeecyoudvanrwsq-oc-5",
       "title": "Xash Launches Gold Rewards for Stablecoins - Cryptonews.net",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02V1FtMUFlUnk1V1kyZ0x5WHdmVllIRVgyMnNmME9aUkpoWWEzZTNXdnFnaWtVbGp5eDlNRjRpamEwdWo5Zi1jc2VYeEcyOUdvanRwSQ",
@@ -20736,9 +20552,9 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
-      "id": "ud1ljzwdyemrqc2linmlmu3liczrvzuzwoxdhbxnuzxrmv0zds3njsdz4ahm1dgqtu1vhnfhhwlr1v1vkvk14bgx0zuxhyxe3uflyunrwtfzszeljdw-oc-5",
-      "title": "Banks escalate stablecoin rewards fight as Senate prepares for a Clarity Act vote - CoinDesk",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbUJ0SjFTTVEyV05lZUdGSmxUM1NfbFlyZEF0dmFKM25ldFVSdlNZMTVxdHVrTzU4WUtoaE9SSFNBeUJNWFZTOWxoU29CZDB4ZHdQVVpGMXhJR3pMdGptZjB2UHlxdFpMRXF1RENUd1lJZWdyemRqc2lINmlmU3lIczRvZUZWOXdhbXNuZXRmV0ZDS3NJSDZ4aHM1dGQtU1VhNFhHWlR1V1VkVk14bGx0ZUxHYXE3UFlyUnRwTFZsZEljdw",
+      "id": "wvtwktaq2zsumzitdvznzc4dwyzx1r3yudjytrlu2tsbvbhs180mzb2mg1lyjncsko0sgvycmv5qje1vxc2dmvqz0xot2dxvnzmmtnick1jdjrbautr-oc-5",
+      "title": "Wirex Pay Innovates DeFi Space With Launch Of Node Rewards In WPAY - Financial IT",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQnJLQlFUdXJxWml2QlMtTDNkU0xjRkZmdXhQeVhlbW9YcjAtV0wwb3BnaVhOMUtJNVI2cThCSGhUWXgtcWVTWktaQ2ZSUmZITDVzNzc4dWYzX1R3YUdJYTRLU2tsbVBhS180MzB2MG1lYjNCSko0SGVycmV5QjE1VXc2dmVqZ0xOT2dXVnZmMTNick1jdjRBaUtR",
       "domain": "news.google.com",
       "stage": "OPTIONAL_SPECULATIVE",
       "earningType": "speculative_or_token_based",
@@ -20750,7 +20566,7 @@
       "costSignals": 0,
       "eligibilitySignals": 2,
       "freshness": {
-        "published": "Mon, 14 Sep 2026 07:00:00 GMT",
+        "published": "Mon, 14 Oct 2024 07:00:00 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -20897,29 +20713,6 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
-      "id": "lemvrdzb5cdn3sgz4ek9semjovtvdekc0uwt6znjsztjjci1towrgu1u5s0wttvdfcthgmvnxawvpz09luenwohdxs3c2zgxisxzgrknpal9uqtvzqq-oc-5",
-      "title": "Gemini Card vs Bleap (2026): Crypto Rewards, APR Risk, Cashback & Self-Custody - Bleap",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3Y2xqV29RRXMzNXdZOGZwYUhVT0dlemVrdzB5cDN3SGZ4ek9semJOVTVDekc0UWt6ZnJSZTJJci1tOWRGU1U5S0wtTVdFcThGMVNxaWVpZ09lUENwOHdXS3c2ZGxiSXZGRkNPal9UQTVZQQ",
-      "domain": "news.google.com",
-      "stage": "OPTIONAL_SPECULATIVE",
-      "earningType": "speculative_or_token_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 80.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Mon, 09 Nov 2026 08:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "NO_FINANCIAL_ACTION"
-    },
-    {
       "id": "wb2nldve5x2rot0pvq09tavj4d0rvmvzva2mtaerns2tulwh5dejhy2vey3bkwxzymufxewprswzuexfnwdrmdzzteel0mhuxaxzywxrkwgljqmhszw-oc-5",
       "title": "Do you need a bitcoin credit card? What you can gain (and lose) by earning bitcoin rewards on spending - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNXzVJcERLNVpOVDRfNjZCR3BCd1NScUxjbGRKWmQxcDhoYS1WNkp6UzRIblRESmVaSmNyTFdyU3lLSDVOY3pNcUhJcHdwNVNOSXRYT0Uwb2NLdVE5X2ROT0pvQ09TaVJ4d0RvMVZva2MtaERNS2tULWh5dEJHY2VEY3BKWXZYMUFxeWpRSWZUeXFNWDRMdzZTeEl0MHUxaXZyWXRKWGlJQmhsZw",
@@ -21035,9 +20828,9 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
-      "id": "gdzn5y2hqmu5xlvpiejhwy2q5q0ppzkrutdl4c1nhqwn0mmz5u1rqneq1emfjt1kzm1uwmtdgstdpbtl0wjdctny5mvv6dwpxn0c4ykptm0tyx1jyqq-oc-5",
-      "title": "MetaMask LINEA Rewards Plan Triggers Backlash From Long-Time Users - BeInCrypto",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xOV92THRpZHlWOVdXdk5WVUI1a3dGdzN5Y2hQMU5XLVpiejhWY2Q5Q0ppZkRUTDl4c1NHQWN0MmZ5U1RQNEQ1emFJT1kzM1UwMTdGSTdpbTl0WjdCTnY5MVV6dWpXN0c4YkpTM0tyX1JyQQ",
+      "id": "c3ditwrhyw5menvguy1achgysfa4nux5vgzmafbmuxc0ywwybwdqwdzeq3kxc3fzuhhnbw5jd2xwcxl0bnljctd5zw5lvdzmtueynxjtvuxlcmhlute-oc-5",
+      "title": "Major Japanese Crypto Exchange Reveals Cardano's NIGHT Airdrop Date for XRP Holders - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPanZrUkJGazYtZ1ZyNkRmRVMtdmZNN2dVUDJib3hZOGVzT3h6cjhjTUIzanhvUHZkMHlyOGdTQ3JEN3N0TjhZUWxiT19CWlNNWURIMG1FZEY3Q1d1X1JnTVc0ZmJwcld4M3ZNNjNXZFBJM1FXY3V2UUlxU3h5anF1ZGdUc3diTWRHYW5MenVGUy1acHgySFA4NUx5VGZmaFBmUXc0YWwybWdQWDZEQ3kxc3FZUHhnbW5jd2xwcXl0bnlJcTd5ZW5LVDZMTUEyNXJtVUxLcmhlUTE",
       "domain": "news.google.com",
       "stage": "OPTIONAL_SPECULATIVE",
       "earningType": "speculative_or_token_based",
@@ -21049,7 +20842,7 @@
       "costSignals": 0,
       "eligibilitySignals": 2,
       "freshness": {
-        "published": "Mon, 07 Dec 2026 20:57:26 GMT",
+        "published": "Mon, 07 Dec 2026 08:00:00 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -21196,29 +20989,6 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
-      "id": "ct0e1zxlrqm5ktgpxymlcbi1nbljgc1kxodnudk1vm0yxdejqq2l2tghsymjqzmnastbubupjb1lnag0zbupsuwwxtdm2z1fgr3vgufbrq3pvvhzdma-oc-5",
-      "title": "LBank unveils GTA VI Thanksgiving Drop campaign featuring crypto and gaming hardware rewards - Traders Union",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeDl3bUJENElwXzBFMVk3clphdE14Y1NIa2RvQTdDLTNqMW9vNDN6X3FSS3pQbzlnUmlCT0E1ZXlRQm5kTGpxYmlCbi1NblJGc1kxODNUdk1vM0YxdEJQQ2l2TGhsYmJqZmNaSTBubUpjb1lnaG0zbUpsUWwxTDM2Z1FGR3VGUFBRQ3pVVHZDMA",
-      "domain": "news.google.com",
-      "stage": "OPTIONAL_SPECULATIVE",
-      "earningType": "speculative_or_token_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 80.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Fri, 20 Nov 2026 08:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "NO_FINANCIAL_ACTION"
-    },
-    {
       "id": "hejnltgx2vg9nuc1ncdktnklrc3rqb0hjbufiqxe0zepiaef0ykl0atlsau9wcxnzbxdhrxflzdflqktwegzhvhhwutbqdmi4zww5c2uzrfnxn1hgqw-oc-5",
       "title": "Kraken Debuts Bitcoin Staking With BABY Token Rewards - Decrypt",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSjJDeXBZYkMyYjNTWlZRalBvU2lVMmtySlBBUUNFYXduOVJHejNlTGx2VG9NUC1ncDktNklrc3Rqb0hjbUFiQXE0ZEpIaEF0Ykl0aTlSaU9WcXNZbXdhRXFLZDFLQktweGZhVHhWUTBqdmI4ZWw5c2UzRFNxN1hGQw",
@@ -21257,6 +21027,29 @@
       "eligibilitySignals": 2,
       "freshness": {
         "published": "Fri, 18 Sep 2026 07:00:00 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "NO_FINANCIAL_ACTION"
+    },
+    {
+      "id": "tnztsxpuluu0rhgycnhja1ffrnnqd25rzxbndjv6r0nhvgw5wwfcovrfcenyxzvln2nwcznadzrhre0tvkiwvkduterbotlnbhfvumztctjpafhvou8-oc-5",
+      "title": "Introducing Chainbase (C) on Binance HODLer Airdrops! Earn C With Retroactive BNB Simple Earn Subscriptions - Binance",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY3dNZVRJTHBfZXJlNnp5MkwzLXY2aFJsNWJ5bk40ZXhyUnprdVlzbGZhLUNEdHdBbGp5TnZtSXpuLUU0RHgycnhja1FFRnNQd25RZXBNdjV6R0NhVGw5WWFCOVRFcENYXzVlN2NwczNadzRhRE0tVkIwVkduTERBOTlnbHFvUmZTcTJPaFhVOU8",
+      "domain": "news.google.com",
+      "stage": "OPTIONAL_SPECULATIVE",
+      "earningType": "speculative_or_token_based",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 80.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Fri, 18 Jul 2025 07:00:00 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -21533,29 +21326,6 @@
       "eligibilitySignals": 2,
       "freshness": {
         "published": "Fri, 10 Oct 2025 07:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "NO_FINANCIAL_ACTION"
-    },
-    {
-      "id": "anhlwtldsvljuwnjrfnxshe1tfkzqmhjmhzctjdktjzonhduy3zhyzjtsvqyuwj1a2prcwnnlw5id1ytwfyyrf9xzezrykdeb1d3b1pfrwzic0r3ave-oc-5",
-      "title": "Starknet expands BTCFi push as Vesu pays STRK rewards to Bitcoin borrowers - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FanAxa1VTWE9xalc1WGFLdGJuQlJLUDN1anhlWTlDSVlJUWNJRFNxSHE1TFkzQmhJMHZCTjdKTjZoNHduY3ZHYzJTSVQyUWJ1a2prcWNnLW5Id1YtWFYyRF9xZEZrYkdEb1d3b1pfRWZic0R3aVE",
-      "domain": "news.google.com",
-      "stage": "OPTIONAL_SPECULATIVE",
-      "earningType": "speculative_or_token_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 80.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Fri, 09 Oct 2026 07:00:00 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -22070,29 +21840,6 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
-      "id": "wtdqtnpncknzngy0b2pksustn0dsn2jldhzhtwdmzey5ru5alutfalhmsdlyd3q1uzjhnu5iqnfqtexotwx3zknomevds2lmyvvyanfzc0rptvdqsdu-oc-5",
-      "title": "Pi Network Hits 526 Million KYC Verifications, Rewards Over 1 Million Validators - Coinpedia",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQlNPZHlCRi04clFCMnltZW5pQzlYek9lMVhQbG1xZW80Ry01UE5USTBaNUZ3ZFg3UFFEbkpsWFRjQ2JSSS1Yd3o4T0hKbHVfS3JvQzFFaGl2Zm5JVGExTTVoU3F1STVYejJ0alBSSUhRNzRWbmREZnlvbmNYMG5qQ25LbHliTC1lUFZDaF9ONFpSNFBORGxyN0ZGOGhBb1I4bmJ4ZWVZTnIyLWfSAbABQVVfeXFMT3hNWHAtQWxkVWV5M3V2Q3c4Y005dUpLS3NURElQOHpxVXlQQzBVVUN2UjVyR3NQaTF1b0gxcldSSzJ1MEM2d3gxTkx3U0JBMFR5VWFmVG1nX0pDWTdQTnpnckNZNGY0b2pkSUstN0dsN2JLdHZHTWdMZEY5RU5aLUtFalhmSDlYd3Q1UzJhNU5iQnFQTExOTWx3ZkNoMEVDS2lMYVVyanFZc0RPTVdqSDU",
-      "domain": "news.google.com",
-      "stage": "OPTIONAL_SPECULATIVE",
-      "earningType": "speculative_or_token_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 78.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 3,
-      "freshness": {
-        "published": "Sat, 04 Apr 2026 07:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "NO_FINANCIAL_ACTION"
-    },
-    {
       "id": "ndgvabmt4t3l5ywxqwku5y24yqurwrgzdtfbprm9jbe1yohytukvvd2zom3dsdxb0yk1xauhydwtjmefuofvyufjqaetjzhjwrdezrxhmcnr5dgpnuq-oc-5",
       "title": "Block Launches $1M Bitcoin Faucet — Here’s How to Claim Rewards Starting April 6 - CCN.com",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZTJsQnNJR0ZOMGZab2xlZXZ1TzVtQkN4U0o0SXdUUDRjQm9uanRaVUlHdzVOcXhmaEsxa0dNdGVabmt4T3l5YWxqWkU5Y24yQURWRGZDTFBpRm9jbE1YOHYtUkVvd2ZOM3dsdXB0Yk1xaUhydWtjMEFUOFVyUFJQaEtJZHJWRDEzRXhMcnR5dGpNUQ",
@@ -22292,6 +22039,29 @@
       "eligibilitySignals": 2,
       "freshness": {
         "published": "Tue, 27 Oct 2026 07:00:00 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "NO_FINANCIAL_ACTION"
+    },
+    {
+      "id": "agdietrxstlhs05godl3eeg2r3e5zxcybhvoswjyaujndhlidhnvae1bq3fmytv4tmxtt3mxx2llv1pmt2dtnm0ylv9hynyztxhknnf4ngdfzjz1ums-oc-5",
+      "title": "Introducing BTC Rewards for the Crypto.com Visa Signature® Credit Card - Crypto.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TUkwzOXEyajFZSVZDTTRFUllfaGdIeTRXSTlHS05GODl3eEg2R3E5ZXcybHVOSWJYaUJndHlidHNVaE1BQ3FMYTV4TmxtT3MxX2lLV1pmT2dTNm0yLV9hYnYzTXhkNnF4NGdFZjZ1Ums",
+      "domain": "news.google.com",
+      "stage": "OPTIONAL_SPECULATIVE",
+      "earningType": "speculative_or_token_based",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 77.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Tue, 19 May 2026 07:00:00 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -22691,6 +22461,29 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
+      "id": "ehdft29rtkzosu5juvhxrzblyunsv0peaedpr2jjbda5bwnazjv0vguwszrkdexocwpkodvlm0fnbk9iqvjfrkvrovr3d1pjowzbatlfaulgagxlehc-oc-5",
+      "title": "Crypto Staker’s Control of Rewards Triggers Tax, Court Rules - news.bloombergtax.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTTZLTWxtQ09BUFQ2Vk1CT3BvODdSNm9tM1ZNbmhOZHZPTmhueHFZVlI2UDgzR2hXcDZNdmhKRF9ubkNtVVptX0sxaVE5U2tiUzZ1bXVGUmZoQ2t0SkRSbzNFUncxa0VTN1FmazM3ZDR4eHdFT29rTkZoSU5jUVhXRzBlYUNsV0pEaEdPR2JJbDA5bWNaZjV0VGUwSzRKdExOcWpKODVLM0Fnbk9IQVJFRkVrOVR3d1pjOWZBaTlFaUlGaGxleHc",
+      "domain": "news.google.com",
+      "stage": "OPTIONAL_SPECULATIVE",
+      "earningType": "speculative_or_token_based",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 77.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Thu, 04 Jun 2026 07:00:00 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "NO_FINANCIAL_ACTION"
+    },
+    {
       "id": "2i1czlhenjgm2swzghosgpmbjdtr0dwv3b3mzvvswjtzc1mueviz1a5skprqlvfawvknghrs1fhrlluuug3txg0ethhlwxiz3o0vljfulrgzg9aogr5-oc-5",
       "title": "ALIGN Airdrop Checker Live: Token Claim Expected This Week - CoinGabbar",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNjh4S0JESFB2ZlZlTldsUkJDdkpXUXpZUmZ1VlVjOU1hMGN1Q0tpR1BGSkdYRHBrcDhjZ0NxSTR5clBFSFpMYkVxdkVKNFVhcmJFeS1sX2I1czlHenJGM2swZGhoSGpmbjdtR0dWV3B3MzVVSWJTZC1MUEViZ1A5SkpRQlVFaWVkNGhrS1FHRllUUUg3TXg0eThHLWxiZ3o0VlJFUlRGZG9aOGR5",
@@ -22737,29 +22530,6 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
-      "id": "xt1f6d29hs3hiv2sxbldhttndvgiymmvwrs03rg1od2jrmkrkedhfrkw2qxnpvffdvjvqnudrzjh5oxcwrkt6qxuyavg2vwnxtme5c1phthytvkrxdw-oc-5",
-      "title": "$SNS Airdrop Claim Opens May 13 — Here’s Everything You Need to Know - Binance",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nRTNKalBXT1F6d29HS3hIV2sxbldhTTNDVGIyMmVwRS03RG1Od2JrMkRKeDhfRkw2QXNPVFFDVjVQNUdRZjh5OXcwRkt6QXUyaVg2VWNxTmE5c1pHTHYtVkRXdw",
-      "domain": "news.google.com",
-      "stage": "OPTIONAL_SPECULATIVE",
-      "earningType": "speculative_or_token_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 77.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Sun, 11 May 2025 07:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "NO_FINANCIAL_ACTION"
-    },
-    {
       "id": "6zuzmn2dxvlrrzmpxrzdyzujzu0dadvlfrellvkrpwvlcrjdts2tynlfvttj6cxlnumzjzwvidf83a2rxbhr5lxpyewtxs1pyx0tcd09yy2h1atbhqq-oc-5",
       "title": "Grass Airdrop Season 2 Claim Deadline and New Contents API in Focus - CoinGabbar",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQXpuRG5hVFlCTlFmMjJLVHpfOVAyby10cTQwcmRWaEZDdFhtS0xvclU5aG16Qnc4eWVtVWZKX2FZZnJ6ZUZmN2dxVlRRZmpXRzdYZUJZU0dadVlFRElLVkRpWVlCRjdtS2tyNlFVTTJ6cXlNUmZJZWVidF83a2RxbHR5LXpyeWtxS1pYX0tCd09yY2h1aTBHQQ",
@@ -22776,6 +22546,29 @@
       "freshness": {
         "published": "Sat, 10 Oct 2026 07:00:00 GMT",
         "hasDeadline": true,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "NO_FINANCIAL_ACTION"
+    },
+    {
+      "id": "4vznlchl0qxzlbxz4c3rnc1jrnvhyq195u09knwm0zgjnx3btsk5drwreotvar2rkbdi5cdr6s0tywnzxrs1dwhlwbvpxmxfzv2v4cdnjzujuy2hsyw-oc-5",
+      "title": "How to Claim the GOATS Airdrop - A Guide 🚀 - Binance",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1raEhFazY4VzNlcHl0QXZLbXZ4c3RNc1JrNVhYQ195U09KNWM0ZGJnX3BTSk5DRWREOTVaR2RkbDI5cDR6S0tyWnZxRS1DWHlWbVpXMXFZV2V4cDNjZUJUY2hsYw",
+      "domain": "news.google.com",
+      "stage": "OPTIONAL_SPECULATIVE",
+      "earningType": "speculative_or_token_based",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 77.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Sat, 07 Sep 2024 07:00:00 GMT",
+        "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
       },
@@ -22921,29 +22714,6 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
-      "id": "tuc14uxfybwo1se90yzg1azr0bhjmwkxkceo2a244cwnnbmvselnhcwgxdzewn2x1dvhvm3m1dkhnefnpcmlmwlrex3zvuk5qnlzxse5tqzrdvjvqdw-oc-5",
-      "title": "6 Easy Steps: How to Claim Polygon zkEVM Airdrop on Okto - CoinDCX",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONkg3WEVKRmJUNkJNRUV6NnBZemtaOHFMamJSSHZ2M2JNVnF5MEVuWEctUC14UXFYbWo1SE90Yzg1azR0bHJMWkxkcEo2a244cWNnbmVSelNHcWgxdzEwN2x1dVhVM3M1dkhneFNpcmlMWlREX3ZVUk5QNlZXSE5TQzRDVjVQdw",
-      "domain": "news.google.com",
-      "stage": "OPTIONAL_SPECULATIVE",
-      "earningType": "speculative_or_token_based",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 77.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Fri, 14 Jul 2023 07:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "NO_FINANCIAL_ACTION"
-    },
-    {
       "id": "vmghiudztshpbthrvtg9tdknmyxdgohbhcedrcg1zv0jkwndgc2v3n0hktk5trehesjlideywr21la1lyz2w1b1dns3ptug9svnu2bdjmv1nqb2fqdw-oc-5",
       "title": "Sam Altman marries his boyfriend; Chinese authorities claim to have cracked AirDrop. - Vietnam.vn",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeEdWZE9Gb2JYSm5ERjFsVGF1OHl4TnhCM0ZPU0U1d2ZTUFpTenY1WVZLSkdmU3YwS0tfbEdUMmRNU3hmbXdoYkpVMGhIUDZTSHpBTHRvTG9TdkNmYXdGOHBhcEdRcG1ZV0JkWndGc2V3N0hkTk5TREhESjlIdEYwR21la1lyZ2w1b1dNS3ptUG9SVnU2bDJmV1NQb2FQdw",
@@ -22967,24 +22737,24 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
-      "id": "v9id2rhaed4t1zcwhdssehmwervz08xn3p5tuzvudlhaho5mgjkwkg4uzhxb2swyw53dxf3y3r4ywy1r2nprfvywvrjqzawu2horhcwbgnzb0zknvff-oc-5",
-      "title": "Lava Card Launches Secured Visa Credit Card That Pays Bitcoin Rewards on Every Purchase - Bitcoin Magazine",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3TEJuZDRLX0lGSmxhM1FZelZLRUdScWc2bV9Id2RHaEd4T1ZCWHdSSEhmWERVZ08xN3p5TUZvUDlHaHo5MGJKWkg4Uzhxb2swYW53dXF3Y3R4YWY1R2NpRFVyWVRJQzAwU2hORHcwbGNZb0ZkNVFF",
+      "id": "rujrqwjjwu1vrgm2c2rmmxgxbdzzrfhkctvksufyqwhttvvkmdjuzwjdovjmohhxelhinuiwq3pla0nenw5cthlkavjpohntnnnxbll1mhrvu1l2rdy-oc-5",
+      "title": "Introducing StakeStone (STO) on Binance HODLer Airdrops! Earn STO With Retroactive BNB Simple Earn Subscriptions - Binance",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORk9xaG5wX3ZFdENPSHNDMld2STgwbzVLRmNUbWVQOVpiaFBiems2dTFhWXhBd3JlQmtvRUJRQWJjWU1vRGM2c2RMMXgxbDZzRFhkcTVkSUFYQWhTTVVKMDJuZWJDOVJMOHhxelhiNUIwQ3pla0NENW5CTHlKaVJPOHNTNnNxbll1MHRvU1l2RDY",
       "domain": "news.google.com",
       "stage": "OPTIONAL_SPECULATIVE",
       "earningType": "speculative_or_token_based",
       "explicitRewardUsd": 0,
       "payoutEvidence": "UNSPECIFIED",
-      "netScore": 75.33,
+      "netScore": 77.33,
       "trustScore": 10.0,
       "independentSources": 0,
-      "costSignals": 1,
+      "costSignals": 0,
       "eligibilitySignals": 2,
       "freshness": {
-        "published": "Wed, 03 Jun 2026 15:19:28 GMT",
+        "published": "Fri, 02 May 2025 07:00:00 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
-        "hasCostSignal": true
+        "hasCostSignal": false
       },
       "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
       "nextAction": "NO_FINANCIAL_ACTION"
@@ -23266,29 +23036,6 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
-      "id": "lzxmlpozu9ivedmbe9znmlpwldolxrszesxq2i5umf6wuzpdvbmq181dlntzhfzbunqshlgmks1zxntrmm5vfjsowpbujnzbevgcwnamutfn0jhr1r3-oc-5",
-      "title": "zkSync Announces the Regeneration of zkSync 2.0 Testnet - Crypto News",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUl85YmhUQ3ZrYlMxcGVxRFZfdW50RkwzSEhBU1hiSVZ2Um1IVlZXMlpOZU9IVEdmbE9zNmlPWldoLXRsZEsxQ2I5UmF6WUZpdVBMQ181dlNtZHFzbUNqSHlGMks1ZXNTRmM5VFJsOWpBUjNzbEVGcWNaMUtfN0JhR1R3",
-      "domain": "news.google.com",
-      "stage": "OPTIONAL_SPECULATIVE",
-      "earningType": "unknown",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 70.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Mon, 10 Oct 2022 07:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "NO_FINANCIAL_ACTION"
-    },
-    {
       "id": "0euvkekriltv3dvo5s1dlenfzbf9kwxjitvzfckver3zzuhd0nep5rut5ug1oohjssjfkskvid25caev5dhbheevuegwtykk2mjbnx25tn0vgrln1bq-oc-5",
       "title": "RISEx Launches 'Ignite' Season 1 Points Program, Following $3B in Volume During the Early Access Phase - CryptoSlate",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUTIxQnZteGVyem1EbDFDTUtaTkJYZ2pfaGRXbW04ZEVHbmlFUHd0V2laYWVWU1o0alQxd1RfTkxRUkNJMmlsXzVJaUtVVGpJaHdTV21Oa3pCVG5NYl9MN2gyOURyaUxxbnFFVTRhelZDZ2RRNWZNTHNpVWZTWHE0eUVKekRiLTV3dVo5S1dlenFZbF9kWXJiTVZfckVER3ZZUHd0NEp5RUt5UG1OOHJSSjFKSkVId25CaEV5dHBHeEVueGwtYkk2MjBnX25tN0VGRlN1bQ",
@@ -23473,9 +23220,9 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
-      "id": "xte5frui0bv9mwxqwneytslf2x053yy1ytdblvwpjzkdfnmhvcjhbvtvxow43emdumjjcvef1ywvptxvzcnn4y1fimxc2uxnrz2r1txfqmhjvtjbjqq-oc-5",
-      "title": "Starknet (STRK) L1 Code Goes Public on GitHub, Testnet in 40 Days - Cryptonews.net",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FRUI0bV9mWXQwNEYtSlF2X053Yy1yTDBlVWpjZkdFNmhVcjhBVTVxOW43emduMjJCVEF1YWVPTXVZcnN4Y1FIMXc2UXNRZ2R1TXFQMHJvTjBjQQ",
+      "id": "0lksnrnqudna0vnttzvy2zss1vknnu2emtwqu5hbutzq0fyehrnm21fmmfhedl0v3h5yxk0czm3nxrsu1k1thrlmzzitf81cwnnoevzvvnwylhcmuhi-oc-5",
+      "title": "StarkWare Open-Sources Post-Quantum Starknet L1 Code Ahead of Testnet - CoinMarketCap",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2xTcUI4b21CSjAzeUF0LUtCQURsc0g4QTlvQmtsQUo2eVVxZEtqOEdMY0lkSnRnQUdNa0VnTTZVY2ZSS1VkNnU2emtwQU5HbUtZQ0FYeHRNM21FMmFheDl0V3h5YXk0czM3NXRSU1k1THRlMzZiTF81cWNnOEVzVVNWYlhCMUhi",
       "domain": "news.google.com",
       "stage": "OPTIONAL_SPECULATIVE",
       "earningType": "unknown",
@@ -23496,9 +23243,9 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
-      "id": "0lksnrnqudna0vnttzvy2zss1vknnu2emtwqu5hbutzq0fyehrnm21fmmfhedl0v3h5yxk0czm3nxrsu1k1thrlmzzitf81cwnnoevzvvnwylhcmuhi-oc-5",
-      "title": "StarkWare Open-Sources Post-Quantum Starknet L1 Code Ahead of Testnet - CoinMarketCap",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2xTcUI4b21CSjAzeUF0LUtCQURsc0g4QTlvQmtsQUo2eVVxZEtqOEdMY0lkSnRnQUdNa0VnTTZVY2ZSS1VkNnU2emtwQU5HbUtZQ0FYeHRNM21FMmFheDl0V3h5YXk0czM3NXRSU1k1THRlMzZiTF81cWNnOEVzVVNWYlhCMUhi",
+      "id": "xte5frui0bv9mwxqwneytslf2x053yy1ytdblvwpjzkdfnmhvcjhbvtvxow43emdumjjcvef1ywvptxvzcnn4y1fimxc2uxnrz2r1txfqmhjvtjbjqq-oc-5",
+      "title": "Starknet (STRK) L1 Code Goes Public on GitHub, Testnet in 40 Days - Cryptonews.net",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FRUI0bV9mWXQwNEYtSlF2X053Yy1yTDBlVWpjZkdFNmhVcjhBVTVxOW43emduMjJCVEF1YWVPTXVZcnN4Y1FIMXc2UXNRZ2R1TXFQMHJvTjBjQQ",
       "domain": "news.google.com",
       "stage": "OPTIONAL_SPECULATIVE",
       "earningType": "unknown",
@@ -23648,30 +23395,7 @@
       "costSignals": 0,
       "eligibilitySignals": 2,
       "freshness": {
-        "published": "Fri, 04 Dec 2026 17:08:36 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "NO_FINANCIAL_ACTION"
-    },
-    {
-      "id": "eykhewfbooelkmuxwz1vkny1sz1dyaln0slb6ltvjrmttnvh6dm1ntustng1lnvdka3rjbhlqbi11elr2ynrhnmvjstk0ulbtym12tlvouev1yvvicw-oc-5",
-      "title": "Ethereum (ETH) Holesky Testnet Degradation Claim: Verification, Official Sources, and Trading Impact - Blockchain News",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSGg2aXY4d0pmRXRrX0FvWFBjYUtGdVYyX0FrdlgzZmdJMjg1a3VteXRZcjRPcWJCd25hZ3dKQmE4Y19iLUp2Vm96YVdrOWo2SnF0N1hTUFk0NnFWRkdfejZtTnRZeHowOGlheTZRVXE5YXpEYkhEWFBOOElkMUxWZ1VkNy1SZ1dYalN0SlB6LTVJRmtTNVh6dm1nTUstNG1LNVdKa3RJbHlQbi11elR2YnRHNmVJSTk0UlBtYm12TlVOUEV1YVVIcw",
-      "domain": "news.google.com",
-      "stage": "OPTIONAL_SPECULATIVE",
-      "earningType": "unknown",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 67.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Mon, 20 Oct 2025 07:00:00 GMT",
+        "published": "Fri, 04 Dec 2026 17:08:43 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -23695,29 +23419,6 @@
       "eligibilitySignals": 2,
       "freshness": {
         "published": "Wed, 30 Sep 2026 07:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "NO_FINANCIAL_ACTION"
-    },
-    {
-      "id": "jbkrolxjyqjixcmhgvhbwcgjqn3p6tdu4yth5zdvlxzvrekvneevoetnps2hetdy0wu5cefb3vlrvt0rvc3etqmx4mkfjemflzws5rkk5x3llme9sdg-oc-5",
-      "title": "RedStone says it is testing post-quantum signatures for BlackRock's BUIDL data on Ethereum testnet - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNVdjMXBrYlRQcmxZdmtRa2JHZFZYcDhTZkFnYW5nZjVOOGNJbkRoLXJyQjIxcmhGVHBwcGJqN3p6TDU4YTh5ZDVLXzVRekVneEVOeTNpS2hETDY0WU5CeFB3VlRVT0Rvc3EtQmx4MkFjemFlZWs5Rkk5X3lLME9Sdg",
-      "domain": "news.google.com",
-      "stage": "OPTIONAL_SPECULATIVE",
-      "earningType": "unknown",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 64.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Tue, 15 Dec 2026 13:40:02 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -23879,29 +23580,6 @@
       "eligibilitySignals": 2,
       "freshness": {
         "published": "Thu, 22 Oct 2026 07:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "NO_FINANCIAL_ACTION"
-    },
-    {
-      "id": "nuetohhua2y3shoztxfzwnk0rflotxpuv0j4lwzoymvjmfjmdfjlmkctnw5avl9qcdr1nxlfzew2aetzzwpir00ytdd3wfyzttdzce94a1vartfemfu-oc-5",
-      "title": "Zcash activates NU7 network upgrade on testnet at block height 4,465,026 - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84X3dEYVRlNHEtbENJN25kVi05NUEtOHhUa2Y3SHozTXFzWnk0RFloTXpUV0J4LWZOYmVjMFJmdFJlMkctNW5aVl9qcDR1NXlFZEw2aEtzZWpIR00yTDd3WFYzTTdzcE94a1VaRTFEMFU",
-      "domain": "news.google.com",
-      "stage": "OPTIONAL_SPECULATIVE",
-      "earningType": "unknown",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 63.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Sun, 04 Oct 2026 07:00:00 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -24094,9 +23772,9 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
-      "id": "05bb0w1ww80bnl6akrgzgdztwy4clnbx1him2u5depjz2zrwjbowu05sunsm19pmwzmqki3ykxbqu9dvmmtynjyakh3c0zudgrxv1fivdjuamdebdrb-oc-5",
-      "title": "Dogecoin Gets New Utility Push With DogeOS Testnet - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMTFGNWpMZm5sRDVlVmstTDl5bTBHOF9fUEdFNUxNTjZaX1p1LU5yb1FWV29GMzBEdTlqTXZ6eXdzZzRGcUhHNnJDZTVpTVFtTFdSNDlQdUpaUUR2T05Bb0w1WW80bnl6akRGZGdzTWY4clNBX1hiM2U5dEpjZ2ZRWjBoWU05SUNsM19pMWZMQkI3YkxBQU9DVmMtYnJyakh3c0ZudGRxV1FIVDJuamdEbDRB",
+      "id": "tvexfb09du0vtovh3qmtvvjfrte50wli1ulzltfkxv1jpbknlumnlsddnbwn3blv5vupcylutb0vbewwzenfxvnz0te5ymgmxs1zwtugxnnrrwg13ba-oc-5",
+      "title": "Dogecoin Is Getting Apps as DogeOS Opens Its Public Testnet - Decrypt",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9PRWxfTzNKdzRTSFJ2OXdYaTRqdVVoMW5pZF8tVExFb09DU0VtOVh3QmtvVjFRTE50WlI1UlZLTFkxV1JPbkNlUmNlSDdNbWN3blV5VUpCYlUtb0VBeWwzenFxVnZ0TE5yMGMxS1ZWTUgxNnRrWG13bA",
       "domain": "news.google.com",
       "stage": "OPTIONAL_SPECULATIVE",
       "earningType": "unknown",
@@ -24117,9 +23795,9 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
-      "id": "tvexfb09du0vtovh3qmtvvjfrte50wli1ulzltfkxv1jpbknlumnlsddnbwn3blv5vupcylutb0vbewwzenfxvnz0te5ymgmxs1zwtugxnnrrwg13ba-oc-5",
-      "title": "Dogecoin Is Getting Apps as DogeOS Opens Its Public Testnet - Decrypt",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9PRWxfTzNKdzRTSFJ2OXdYaTRqdVVoMW5pZF8tVExFb09DU0VtOVh3QmtvVjFRTE50WlI1UlZLTFkxV1JPbkNlUmNlSDdNbWN3blV5VUpCYlUtb0VBeWwzenFxVnZ0TE5yMGMxS1ZWTUgxNnRrWG13bA",
+      "id": "05bb0w1ww80bnl6akrgzgdztwy4clnbx1him2u5depjz2zrwjbowu05sunsm19pmwzmqki3ykxbqu9dvmmtynjyakh3c0zudgrxv1fivdjuamdebdrb-oc-5",
+      "title": "Dogecoin Gets New Utility Push With DogeOS Testnet - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMTFGNWpMZm5sRDVlVmstTDl5bTBHOF9fUEdFNUxNTjZaX1p1LU5yb1FWV29GMzBEdTlqTXZ6eXdzZzRGcUhHNnJDZTVpTVFtTFdSNDlQdUpaUUR2T05Bb0w1WW80bnl6akRGZGdzTWY4clNBX1hiM2U5dEpjZ2ZRWjBoWU05SUNsM19pMWZMQkI3YkxBQU9DVmMtYnJyakh3c0ZudGRxV1FIVDJuamdEbDRB",
       "domain": "news.google.com",
       "stage": "OPTIONAL_SPECULATIVE",
       "earningType": "unknown",
@@ -24508,9 +24186,9 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
-      "id": "urhvji3z2p5mwxtb01wdxnjvkfpohdam0jrchvovlf0tc1kngo1nwxnnkctuc1vwi1rr0rybvjytnd3rjvszfros3h0dfqtswktyjhyagfomgzoyxvn-oc-5",
-      "title": "Ethereum’s Largest Post-Quantum Testnet Finalizes Blocks for Nearly 19 Hours - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcWN2NVJsb2w4VlFpUlZYMmhfUDQ5OFBwZDBjaVBpN0JQVUxsbkp6WnhaN29xZVdnWnFXakgyblBfMXlPcUVsdUFlcjVSV2JkQWc2RWVQUmw2b0h6VS1ZSUhHWU5zYVRXMWJWVEE2ZWdET1g2NFo3eTU1bDE4ci1zYURHVjI3Z2p5MWxTb01wdXNjVkFpOHdaM0JrcHVOVlF0TC1KNGo1NWxNNkctUC1VWi1RR0RYbVJyTnd3RjVSZFROS3h0dFQtSWktYjhyaGFOMGZoYXVn",
+      "id": "xz0puy0vysermszk2mnk1d0vtcmetmexmrdfjm3vrbgdvdwxynjhivfnkvzhnehmxs0lslwxcql9ks1jywlbhzgpsd0dtqwhntjkys2hocgvxeufgqq-oc-5",
+      "title": "Bitcoin Gets New Quantum Defense Testnet as eToro CEO Unveils Bitcoin2X - CryptoPotato",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSU1hNHFlcDhpQ2Z4bGZWQS1QRE44RWVXWFdhVmtycFQ4T1NqcnIwbTZiTHc4RXBUVENQNjBJcXFsY05GWjRfU0sxZ0puY0VYSERMSzk2Mnk1d0VTcmEtMExmRDFjM3VRbGdvdWxyNjhIVFNkVzhNeHMxS0lSLWxCQl9kS1JYWlBhZGpSd0dTQWhnTjkyS2hOcGVXeUFGQQ",
       "domain": "news.google.com",
       "stage": "OPTIONAL_SPECULATIVE",
       "earningType": "unknown",
@@ -24522,7 +24200,7 @@
       "costSignals": 0,
       "eligibilitySignals": 2,
       "freshness": {
-        "published": "Wed, 09 Dec 2026 05:46:00 GMT",
+        "published": "Wed, 09 Dec 2026 07:18:00 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -24876,9 +24554,78 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
+      "id": "bbkh4c0jnrfczxzldv3a4zex6tgtwegzju2y1wvvzs2ozstrtaw1deerhvm1ldkr2dzftq2htvzfwzmfkdnktbfvveffrazy2cuxgs2zptfrmwdlpdw-oc-5",
+      "title": "Tellor Tributes to Upgrade Palmito Testnet to v6.2.0 on December 8 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeGt4LUJQdm5KSW1vQWNOc1FCTzdzS0pHQkYtdkQ5LVhEUS10WHFsMm9iMkdyT3g0NGhrUU40MmVpdFAtSWlQelFuMXd0ZHJxWkFwUTgxM21USE94ZkREbUxRQ0FkeVYtR0w2ZnlBbkh4c0JNRFczXzlDV3A4ZEx6TGtWeGZjU2Y1WVVZS2ozSTRTaW1DeERhVm1LdkR2dzFTQ2hTVzFWZmFkdnktbFVVeFFRazY2cUxGS2ZPTFRmWDlPdw",
+      "domain": "news.google.com",
+      "stage": "OPTIONAL_SPECULATIVE",
+      "earningType": "unknown",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 60.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "NO_FINANCIAL_ACTION"
+    },
+    {
       "id": "gyth5vulwche1ugltww53mzmwu1otem9km1zhzeg1awtsndbqunriskrhse5enemwskntbhvvbtz3nhz5bw9weg5duwlzq3bhdkkwewr4cmdxevh0bg-oc-5",
       "title": "Zcash Fast-Tracks Quantum-Resistant Addresses With Public Testnet Just 48 Hours Away - CryptoNinjas",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdkVwYVhiTFl3THZOc0JSTGRfN0h3SUpNd1lOTUd5MzhvUkc2T21TSnZhZnJRVmpJS1M3bjRLZ3lRZW5sOHBhMzFUZXNTZG81WnZNVkFXNTRfRXZWTW9PNi1sQm5yVXYweHJFOHJhLU4wa2IwZ0NaT3hVbDlvbXJfV0tyUjVka1lNNDktSF8tT0JHT1gyTHJ6MW14Z2kxMjItX25OTXFQMGF1S05jdXhtM1FVeVRDWUZqZDFJ0gHAAUFVX3lxTFA1eTZNRk9OUXBRSWVFVzE4U1BfY2JNMmdYc1Y0Wkp3ZTVGRmNQRDJHeVFId0N4QlBMVzNNSDNnWFltRUE4TTRJSG4wQktnYXNtbko0dmNMd1k1clE0RlNBQjdURDFJazMwLU5GYTh5VUlwcHE1UGltWW53MzMwU1otem9KM1ZHZEg1aWtSNDBqUnRiSkRhSE5ENEMwSkNTbHVVbTZ3NHZ5bW9WeG5DUWlzQ3BHdkkweWR4cmdXeVh0bg",
+      "domain": "news.google.com",
+      "stage": "OPTIONAL_SPECULATIVE",
+      "earningType": "unknown",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 60.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "NO_FINANCIAL_ACTION"
+    },
+    {
+      "id": "urhvji3z2p5mwxtb01wdxnjvkfpohdam0jrchvovlf0tc1kngo1nwxnnkctuc1vwi1rr0rybvjytnd3rjvszfros3h0dfqtswktyjhyagfomgzoyxvn-oc-5",
+      "title": "Ethereum’s Largest Post-Quantum Testnet Finalizes Blocks for Nearly 19 Hours - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcWN2NVJsb2w4VlFpUlZYMmhfUDQ5OFBwZDBjaVBpN0JQVUxsbkp6WnhaN29xZVdnWnFXakgyblBfMXlPcUVsdUFlcjVSV2JkQWc2RWVQUmw2b0h6VS1ZSUhHWU5zYVRXMWJWVEE2ZWdET1g2NFo3eTU1bDE4ci1zYURHVjI3Z2p5MWxTb01wdXNjVkFpOHdaM0JrcHVOVlF0TC1KNGo1NWxNNkctUC1VWi1RR0RYbVJyTnd3RjVSZFROS3h0dFQtSWktYjhyaGFOMGZoYXVn",
+      "domain": "news.google.com",
+      "stage": "OPTIONAL_SPECULATIVE",
+      "earningType": "unknown",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 60.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "NO_FINANCIAL_ACTION"
+    },
+    {
+      "id": "wkdwemswuhu5n0fmufjvnulnzhzowdvqrwnanwfqcnjmamrelxdgx0ddowzqc1z3svhumkixb2rkc2fmmxz2s1vvmtvldu1vwxfrwwndrmxcrknvbke-oc-5",
+      "title": "Ethereum Post-Quantum Testnet Holds Finality for Nearly 19 Hours After Early Setup Snag - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vQW9EQXpydFF0cTE0cGRuNFNnUDIxRUtHWkdWemswUHU5N0FMUFJvNUlNZHZoWDVQRWNaNWFqcnJmamRELXdGX0dDOWZqc1Z3SVhuMkIxb2Rkc2FmMXZ2S1VvMTVLdU1VWXFRWWNDRmxCRkNVbkE",
       "domain": "news.google.com",
       "stage": "OPTIONAL_SPECULATIVE",
       "earningType": "unknown",
@@ -25075,6 +24822,29 @@
       "eligibilitySignals": 2,
       "freshness": {
         "published": "Tue, 01 Dec 2026 08:00:00 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "NO_FINANCIAL_ACTION"
+    },
+    {
+      "id": "znlsg5pnlm2x3jdqjfyn2vwcetpcwtxs3vxdxnwde5qlu1sujvivvpwuvpomzrrxzgxzgx4mjlss3d3ngfqdujwav9qtfltx3fiyzdna1m2tvjda2hn-oc-5",
+      "title": "Hedera to Upgrade Testnet to v0.79 on November 4th - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVHc2T29tbk9qUE9udV9kSlZjTkwzYkllQ19OaHNkbUpuVmQ5dEs4TnM0RmZlSnRhVExaeDl1ckVKZkZJTkN3bFBHMnBPNUZIU0x2YlpmbzNlSG5pNlM2X3JDQjFyN2VWcEtpcWtXS3VxdXNWdE5QLU1sUjViVVpwUVpoMzRrXzgxZGx4MjlsS3d3NGFQdUJwaV9QTFlTX3FiYzdNa1M2TVJDa2hN",
+      "domain": "news.google.com",
+      "stage": "OPTIONAL_SPECULATIVE",
+      "earningType": "unknown",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 60.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Thu, 29 Oct 2026 07:00:00 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -25497,29 +25267,6 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
-      "id": "reurpde5ss2vottjwogsxa25fqkq2q0xrmjr1ngffv2u5qkxiznvrbxrxwuy2u2hftk1uqklqwgrxc2jjbvb2u1hzvvjyeee2zvexnvdfvwpza3uzea-oc-5",
-      "title": "Dogecoin price stalls below $0.10 as DogeOS opens DeFi testnet - AMBCrypto",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM2tKcnBkVnl6c096ZEVYakZHTm1LNlJzZWRORGw5MGdhNEY3N3BFYVVwd1Jkb2lreURpdE5SS2VOTTJwOGsxa25FQkQ2Q0xrMjR1NGFfV2U5QkxiZnVrbXRXWUY2U2hFTk1UQklqWGRXc2JJbVB2U1hzVVJYeEE2ZVExNVdfVWpZa3UzeA",
-      "domain": "news.google.com",
-      "stage": "OPTIONAL_SPECULATIVE",
-      "earningType": "unknown",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 60.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Thu, 01 Oct 2026 07:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "NO_FINANCIAL_ACTION"
-    },
-    {
       "id": "wc25hx3dmc3dxnw1ld2p1rgfmcfrrc1lqm2xya0nkmjhsrefjyvf5eup5oun2edv6cuxyuhnqnhnlvhn2vzfku3roagdondbryv8tzgvkslh0ewhuqq-oc-5",
       "title": "Ethereum’s Glamsterdam Upgrade Hits Testnet October 6: Will It Influence ETH Price? - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQUM4N0FpWVA1Zkx1eHMyMk5TR3FYTW45aTNUVFptS19CcEowT2tTbkpHVDZqT2J0NkhmMk9NY0NDVWlpMUNzc0JWSk10S2JoUWZXMWdWc25HX3dmc3dXNW1Ld2p1RGFMcFRRc1lQM2xYa0NkMjhsREFJYVF5eUp5OUN2eDV6cUxYUHNQNHNlVHN2VzFKU3ROaGdoNDBRYV8tZGVkSlh0eWhuQQ",
@@ -25557,7 +25304,7 @@
       "costSignals": 0,
       "eligibilitySignals": 2,
       "freshness": {
-        "published": "Sun, 13 Dec 2026 20:38:38 GMT",
+        "published": "Sun, 13 Dec 2026 08:00:00 GMT",
         "hasDeadline": true,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -25704,6 +25451,29 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
+      "id": "2yuf1y3lwuhgzrujxlxrwzu00r29ztuxwsvbxnzhkm25qqji0q3hnbtu1yu55sef3z29rdtdiv3hscgxtyuvxrxrlzw5ksmtocmrlohlsqwhtrzdhua-oc-5",
+      "title": "Testnet Token System Extends Credit Reach Across Four Supplier Tiers - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPODkydHdGWi1NcnMtZDZudjQ0S1ExY0NsREN3QzZraHFKRDZTdVJYa0lzc0V0Q1J1Y1VGVXNMNWJmakd2YUF1Y3lWUHgzRUJXLXRWZU00R29zTUxwSVBxNzhKM25qQjI0Q3hNbTU1YU55SEF3Z29RdTdIV3hScGxTYUVxRXRlZW5kSmtOcmRLOHlSQWhTRzdHUA",
+      "domain": "news.google.com",
+      "stage": "OPTIONAL_SPECULATIVE",
+      "earningType": "unknown",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 60.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Mon, 21 Dec 2026 22:01:23 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "NO_FINANCIAL_ACTION"
+    },
+    {
       "id": "mfblnjvibwtvu2xlb1zoemq2q2naqxv2nhrkdehun09fbefizfbryuyyc2pkuxeycwfvr19lr0c4vkftnm5ewhloas1pbvdpyxzkovnutmvpngzsefu-oc-5",
       "title": "Hooke Hardfork goes live on BSC Testnet with post-quantum verification - Crypto Briefing",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNREZFRHNjQ3JfTzJlckZ2eHlvZnVqemZPcll4ZnVER2xyX3JrbmZQZmh5dlU2YmlwMHJPcGIxbHBHM1B5dzNadmZNMFBLNjVibWtvU2xlb1ZOemQ2Q2NaQXV2NHRkdEhuN09fbEFIZFBrYUYyc2pKUXEycWFvR19LR0c4VkFtNm5EWHlOaS1pbVdpYXZkOVNUTmVpNGZseFU",
@@ -25834,29 +25604,6 @@
       "eligibilitySignals": 2,
       "freshness": {
         "published": "Mon, 12 Oct 2026 07:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "NO_FINANCIAL_ACTION"
-    },
-    {
-      "id": "y3ljvm8wlw1lm0fxmhy5wld5qkxgewvwnhgyzmw5ohpmqv90shpdswqwavhiy0p5cnnfaxk2nujpdnzroupevgxemhdjmhluql81rjrpdmqyq3pjawm-oc-5",
-      "title": "Zcash sets a 48-hour target for its post-quantum testnet - Crypto News",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Vd0dHWHlCZlVGY3lJVm8wLW1lM0FxMHY5Wld5QkxGeWVWNHgyZmw5OHpmQV90SHpDSWQwaVhIY0p5cnNfaXk2NUJpdnZROUpEVGxEMHdjMHluQl81RjRpdmQyQ3pjaWM",
-      "domain": "news.google.com",
-      "stage": "OPTIONAL_SPECULATIVE",
-      "earningType": "unknown",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 60.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Mon, 07 Dec 2026 08:00:00 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -26118,29 +25865,6 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
-      "id": "jbqv2f5ddr6amniajd5eu13d044wwyxvdvntuhynzhbdxdim21om2o0vm5vrejisvd6bkpcdjrilwlcrvnuzvjabhi4u0jbyvnfchpssxc5qvfwzkrw-oc-5",
-      "title": "Dogecoin prepares for upgrade with DogeOS testnet launch - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2RTZuR2hEaFZRaUF5M3BYM0NqTmZaMjBQV2F5dDR6amNIajd5eU13d044WWYxVDVNTUhyNzhBdXdIM21OM2o0Vm5vREJiSVd6bkpCdjRILWlCRVNuZVJabHI4U0JBYVNFcHpsSXc5QVFWZkRw",
-      "domain": "news.google.com",
-      "stage": "OPTIONAL_SPECULATIVE",
-      "earningType": "unknown",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 60.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 0,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Fri, 09 Oct 2026 07:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": false
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "NO_FINANCIAL_ACTION"
-    },
-    {
       "id": "vlf0btbpddl5zl9lrmjjagztt3c5yxpfwupzbki1shvsdnfyq1jwszveyk0wqjbjzexkwjd1wnjhdnnitmnervk0c3ngqxphrwhrz2jhzfjzrk1dttc-oc-5",
       "title": "Ethereum activates Glamsterdam on Sepolia testnet: Why the price is falling anyway - FXStreet",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTC10M3JwMWZCaURSOEtJSDlkbEtURkZHalV6TERWYlhua2pLUFlZRVVVVTNCVHNaLUItd09FbWc0TVJ3aWxQdllVeDFUTFNJSWFnMmtXbU00UW1Melk0cmJmYk9vRllCZUJhUWJxMXhtT2I0SlM2WkM0cUo3NEtUajN1VlF0bTBpdDl5Zl9lRmJJaGZtT3c5YXpfWUpzbkI1SHVsdnFYQ1JwSzVEYk0wQjBjZExkWjd1WnJhdnNITmNERVk0c3NGQXpHRWhRZ2JhZFJzRk1DTTc",
@@ -26348,6 +26072,52 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
+      "id": "zbgrpq05oovg4rw42ueizbk93u1pizup1dmdkrufsuwpvqxe2q2duq3lzzjjlm0o2vgdhatbrbfhkmzbyeuprsnlub29rqnbfuujlquz2skflafb6zw-oc-5",
+      "title": "Google has suspended its vulnerability reward program following a spate of invalid reports generated by AI - Mezha",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV1lsQkZ1aHg5UVpOMWRzZjRsbWVNZ3F5d3d0YmdKVHJueEI5Y3N4eVNva21qeGZnR0hDQ1hQa3BLc0tmeWJzalk3TFhJaDhucVctOUxkZWpVQllKTUhpTFJPRUhCWjFiM2x4T3JVV0ZmT1ZhVC1GUUktaG1CNWlWX2RxeW9kNHUtTm9NWjZQc3JNdDR3XzYwbNIBngFBVV95cUxOODRWdnBySkgyZjVvTjVndDlrMmJ3RW00eVdKeHQwWmpsN1lIX2ZUT2IwWl9ELUZ3U3NUTnhDNjdpWS1QUGxVQUVzbGRpQ05oOVg4RW42UEIzbk93U1pIZUp1dmdkRUFSUWpvQXE2Q2duQ3lzZjJlM0o2VGdHaTBrbFhKMzByeUpRSnlUb29rQnBfUUJLQUZ2SkFlaFB6Zw",
+      "domain": "news.google.com",
+      "stage": "OPTIONAL_SPECULATIVE",
+      "earningType": "speculative_or_token_based",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 57.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Mon, 05 Oct 2026 07:00:00 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "NO_FINANCIAL_ACTION"
+    },
+    {
+      "id": "pq29nxzlrodhkwwy1sklynvfic3n3c3jnm1ixd1ppcgcym2zvr29fmzhfa19vrkcxlwppujz6d2pjzmqwm3ntege1zzz0bgq1eglsnfzmctvftdheyq-oc-5",
+      "title": "Zcash's quantum-safe signatures go live on testnet after 99.95% vote in favor - CoinDesk",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUzNIRVBxUHFYX1o5M09oU21ta0Y3b1FEaG1Qb1JWQnZ6U29jRnp3QlRpMUtxODhIeVoyZUdGT2l0TWw4VlFSTVNtekxwSzVsSzV6Z2pnb2FZZ0U5RjNsc2lLX1h1bF9pQ29nXzlrODhkWWY1SklyNVFic3N3c3JnM1Ixd1ppcGcyM2ZVR29fMzhfa19VRkcxLWpPUjZ6d2pjZmQwM3NteGE1ZzZ0bGQ1eGlSNFZmcTVfTDhEYQ",
+      "domain": "news.google.com",
+      "stage": "OPTIONAL_SPECULATIVE",
+      "earningType": "unknown",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 57.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "NO_FINANCIAL_ACTION"
+    },
+    {
       "id": "2nvm3kyvuthuzhhemkwtupcumtwbnhqntr1uurcsc13n044dmflz2xos0jhm0rumjq1rmdqnuxvzvf1dwy5ntvwzuz6efr3mi1oqurrbjffckzksffn-oc-5",
       "title": "RedStone Brings Post-Quantum Signatures to BUIDL’s NAV Feed on Ethereum Testnet - Yahoo Tech",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbWlFYmtSLWJPNlozV3J6NmhVYmtBRU9HU193VWNkcjRIejVET1VLcUdpcENqT2YxdUdQUDNiSzhMUFI3X2NvM3kyVUthUzhHemkwTUpCUmtWbnhqNTR1UURCSC13N044dmFlZ2xOS0JHM0RuMjQ1RmdqNUxvZVF1dWY5NTVwZUZ6eFR3Mi1OQURRbjFfckZkSFFn",
@@ -26363,6 +26133,29 @@
       "eligibilitySignals": 2,
       "freshness": {
         "published": "Tue, 15 Dec 2026 18:37:04 GMT",
+        "hasDeadline": false,
+        "hasEligibility": true,
+        "hasCostSignal": false
+      },
+      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
+      "nextAction": "NO_FINANCIAL_ACTION"
+    },
+    {
+      "id": "jbkrolxjyqjixcmhgvhbwcgjqn3p6tdu4yth5zdvlxzvrekvneevoetnps2hetdy0wu5cefb3vlrvt0rvc3etqmx4mkfjemflzws5rkk5x3llme9sdg-oc-5",
+      "title": "RedStone says it is testing post-quantum signatures for BlackRock's BUIDL data on Ethereum testnet - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNVdjMXBrYlRQcmxZdmtRa2JHZFZYcDhTZkFnYW5nZjVOOGNJbkRoLXJyQjIxcmhGVHBwcGJqN3p6TDU4YTh5ZDVLXzVRekVneEVOeTNpS2hETDY0WU5CeFB3VlRVT0Rvc3EtQmx4MkFjemFlZWs5Rkk5X3lLME9Sdg",
+      "domain": "news.google.com",
+      "stage": "OPTIONAL_SPECULATIVE",
+      "earningType": "unknown",
+      "explicitRewardUsd": 0,
+      "payoutEvidence": "UNSPECIFIED",
+      "netScore": 57.33,
+      "trustScore": 10.0,
+      "independentSources": 0,
+      "costSignals": 0,
+      "eligibilitySignals": 2,
+      "freshness": {
+        "published": "Tue, 15 Dec 2026 13:40:02 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
@@ -26578,29 +26371,6 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
-      "id": "c1dynutszzc4ogxpu0k2d2vjagm0mvrrqujzrnhztuhqexvotfp1turmb1bwrnpxzmpwq0vyvgvfotmyuxr4ukk0tm1vwnzuvhdvzgnndgvuv0qxs0s-oc-5",
-      "title": "DogeOS opens public testnet with DOGE fees and EVM smart contracts - Crypto News",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50UXRpZ3lHVkZjQkpoeHdORlYwc1dyNUtsZzc4OGxPU0k2d2VjaGM0MVRrQUJZRnhzTUhqeXVOTFp1TURMb1BwRnpXZmpwQ0VyVGVFOTMyUXR4Ukk0Tm1VWnZuVHdVZGNNdGVUV0QxS0s",
-      "domain": "news.google.com",
-      "stage": "OPTIONAL_SPECULATIVE",
-      "earningType": "unknown",
-      "explicitRewardUsd": 0,
-      "payoutEvidence": "UNSPECIFIED",
-      "netScore": 55.33,
-      "trustScore": 10.0,
-      "independentSources": 0,
-      "costSignals": 1,
-      "eligibilitySignals": 2,
-      "freshness": {
-        "published": "Wed, 30 Sep 2026 07:00:00 GMT",
-        "hasDeadline": false,
-        "hasEligibility": true,
-        "hasCostSignal": true
-      },
-      "incomeRule": "Only funds actually observed on-chain or in a verified payment settlement count as income.",
-      "nextAction": "NO_FINANCIAL_ACTION"
-    },
-    {
       "id": "oejfneldwndzmcnjpouhmxzdnqwxxnddrym5hykjpcutzs0jqde9mn0rpugtkb24xq1g3whk1axjlam9wnniyvtforlmyqk5ssni3umtvzdjddhflnw-oc-5",
       "title": "Ethereum Is About to Get Way Faster: Glamsterdam Hits Testnet Oct 26 With 200 Million Gas - CCN.com",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbXFacGNVTmVNNzdnYVBBRll0NlZYakNNcE4ydl9OYXc1RG00eTRicjBqckpGMmpoejFneldWNDZMcnJPOUhmXzdnQWxXNDdrYm5hYkJpcUtZS0JQdE9mN0RPUGtKb24xQ1g3WHk1aXJlam9wNnIyVTFORlMyQk5sSnI3UmtVZDJDdHFlNw",
@@ -26693,12 +26463,12 @@
       "nextAction": "NO_FINANCIAL_ACTION"
     },
     {
-      "id": "zbgrpq05oovg4rw42ueizbk93u1pizup1dmdkrufsuwpvqxe2q2duq3lzzjjlm0o2vgdhatbrbfhkmzbyeuprsnlub29rqnbfuujlquz2skflafb6zw-oc-5",
-      "title": "Google has suspended its vulnerability reward program following a spate of invalid reports generated by AI - Mezha",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV1lsQkZ1aHg5UVpOMWRzZjRsbWVNZ3F5d3d0YmdKVHJueEI5Y3N4eVNva21qeGZnR0hDQ1hQa3BLc0tmeWJzalk3TFhJaDhucVctOUxkZWpVQllKTUhpTFJPRUhCWjFiM2x4T3JVV0ZmT1ZhVC1GUUktaG1CNWlWX2RxeW9kNHUtTm9NWjZQc3JNdDR3XzYwbNIBngFBVV95cUxOODRWdnBySkgyZjVvTjVndDlrMmJ3RW00eVdKeHQwWmpsN1lIX2ZUT2IwWl9ELUZ3U3NUTnhDNjdpWS1QUGxVQUVzbGRpQ05oOVg4RW42UEIzbk93U1pIZUp1dmdkRUFSUWpvQXE2Q2duQ3lzZjJlM0o2VGdHaTBrbFhKMzByeUpRSnlUb29rQnBfUUJLQUZ2SkFlaFB6Zw",
+      "id": "y3ljvm8wlw1lm0fxmhy5wld5qkxgewvwnhgyzmw5ohpmqv90shpdswqwavhiy0p5cnnfaxk2nujpdnzroupevgxemhdjmhluql81rjrpdmqyq3pjawm-oc-5",
+      "title": "Zcash sets a 48-hour target for its post-quantum testnet - Crypto News",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Vd0dHWHlCZlVGY3lJVm8wLW1lM0FxMHY5Wld5QkxGeWVWNHgyZmw5OHpmQV90SHpDSWQwaVhIY0p5cnNfaXk2NUJpdnZROUpEVGxEMHdjMHluQl81RjRpdmQyQ3pjaWM",
       "domain": "news.google.com",
       "stage": "OPTIONAL_SPECULATIVE",
-      "earningType": "speculative_or_token_based",
+      "earningType": "unknown",
       "explicitRewardUsd": 0,
       "payoutEvidence": "UNSPECIFIED",
       "netScore": 50.33,
@@ -26707,7 +26477,7 @@
       "costSignals": 0,
       "eligibilitySignals": 2,
       "freshness": {
-        "published": "Mon, 05 Oct 2026 07:00:00 GMT",
+        "published": "Mon, 07 Dec 2026 08:00:00 GMT",
         "hasDeadline": false,
         "hasEligibility": true,
         "hasCostSignal": false
