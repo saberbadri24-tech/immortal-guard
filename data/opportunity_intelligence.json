@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-25T22:01:00.689110+00:00",
+  "updatedAt": "2026-12-26T02:04:20.001490+00:00",
   "engine": "Immortal Guard Opportunity Intelligence",
-  "candidateCount": 1225,
+  "candidateCount": 1231,
   "coverage": [
     "airdrop",
     "quests",
@@ -19,11 +19,11 @@
   "bands": {
     "MICRO": 8,
     "STANDARD": 18,
-    "HIGH": 36,
-    "CRITICAL": 45,
-    "MEGA": 56,
-    "ULTRA": 27,
-    "UNPRICED": 1035
+    "HIGH": 35,
+    "CRITICAL": 48,
+    "MEGA": 55,
+    "ULTRA": 28,
+    "UNPRICED": 1039
   },
   "items": [
     {
@@ -666,6 +666,51 @@
         "grant"
       ],
       "rewardUsd": 9750000.0,
+      "rewardBand": "ULTRA",
+      "realizationScore": 48,
+      "intelligenceScore": 48,
+      "baseScore": 81.0,
+      "valueScore": 71.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "ULTRA",
+      "priority": "ULTRA",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
+      "id": "moxrvyknizxvkcjbvoffkm0pbtjrlvfitveffouviwlrbbne3zwllcmvptv9dn1z5mgf4nl82t0h4v1d2szdkrhfwwehbevbnv3faundmcjnvy0hcvq-oc-5",
+      "title": "African Development Fund approves $9 million grant for nature-based flood adaptation to increase community resilience in western Rwanda - African Development Bank Group",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOZTNDZ0FZTW5uV0pDUjBwa21Ya0x2NGgtRmtBVmswQ0RPR2ltN2VVeHFGQ2tBck93cXc1VzlrWnB1cDlsV01PSko1dGxkRkZ3SUpZU195TmZTSGdmOHBFNkN2R0t5dFFLNnpFREVsRXV6R2FqMDNxd3BoRFRmUXIzY01EeDFYQl9qbHZrR0R5LU9FOVBILUNHLXJheFFWdTRvYl8zR3ZjeFRGYVp0ank3WjJXSUR5NkxOdFhMN3ZmOXRVYkNiZXVKcjBVOFFkM0pBTjRlVFItVEFFOUVIWlRBbnE3ZWllcmVPTV9DN1Z5MGF4Nl82T0h4V1d2SzdKRHFwWEhBeVBNV3FaUndmcjNVY0hCVQ",
+      "domain": "news.google.com",
+      "categories": [
+        "grant"
+      ],
+      "rewardUsd": 9000000.0,
       "rewardBand": "ULTRA",
       "realizationScore": 48,
       "intelligenceScore": 48,
@@ -1830,51 +1875,6 @@
       }
     },
     {
-      "id": "ejodwdprwlqwfryejzamdftzg1dtjvrmnv2sefkqxdwdglgzjlivvz2sgg5dzjucvrrm2p5wmm4mhj1tldpn045allpt2xpdkdqzmjsvkhutwhxwmtz-oc-5",
-      "title": "Solana AMM Aquifer hit by $2.5 million exploit, offers 20% bounty - Crypto News",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaTBGTGpWU05KVmpQcUNkc3AweHEzZVVIMDVaSTdOR1N2V1FJdWVNaUFfSEVwaEJOdWdPRWlQWFRYejZaMDFtZG1DTjVRMnV2SEFkQXdWdGlGZjliVVZ2SGg5dzJUcVRrM2p5WmM4MHJ1TldPN045allpT2xPdkdqZmJSVkhuTWhXWmtZ",
-      "domain": "news.google.com",
-      "categories": [
-        "bounty"
-      ],
-      "rewardUsd": 2500000.0,
-      "rewardBand": "MEGA",
-      "realizationScore": 48,
-      "intelligenceScore": 48,
-      "baseScore": 81.0,
-      "valueScore": 71.0,
-      "verification": "REACHABLE_DOMAIN_ALIGNED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": true,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "MEGA",
-      "priority": "MEGA",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
       "id": "hbgrjjhauruluf1v3kyn2fjbzlky00tqwl3yzbnd0vlahdpntiyc1bbr1cyr0dsr3hhbuhrqlfmunftbtbtufezazzvy3plm1fiwkjrz01ybnh0r2ln-oc-5",
       "title": "With $2.34 million NOAA grant, 250 tons of rotting wood pilings will be removed from Providence River - Brown Daily Herald",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPS29YZFpvd21ycTVUY1V2aUVjYjZPa2Q2T3I2QzRwM25uRmxETGNMTlFOVVl4cHdpdEVVZjVTalJGYWV0OWo0eGkzTVoxV2lYZkRxSkpMcENMOFJkWVBla212VEpkV3dwMUhMalBPcmFNOFo2bXZKMEZzaU92RlhHOERtcW1ZUWZ5TmVMOHBGRjJHaURuLUF1V3kyN2FJbzlkY00tQWl3YzBnd0VlaHdPNTIyc1BBR1cyR0dSR3hHbUhRQlFmUnFTbTBtUFEzazZVY3plM1FIWkJrZ01ybnh0R2ln",
@@ -2415,6 +2415,51 @@
       }
     },
     {
+      "id": "uwtzpmnutrvvtmlrhevvjbzfpv0q5tfjnlvfvewxumgw5vzbzznnymgrelu05lwnlqkrjmetfb3bmc2qywhfosgpdtnf4me9odfncu1lwbnfztmvvzw-oc-5",
+      "title": "Transportation Researchers Receive $1.5 Million NSF Grant to Improve Automated Vehicles and Intelligent Transportation Systems - UCLA Samueli School of Engineering",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdWVwbzJZZjYzZmZSdzdQaWdjY2xhaXpudmwxcFVHS3ZzVE1KODVHLUt0NUpMdldmZE5HMm90VnBqRDhkai05YnZTRUpUV3Vyei1DZ3NsdmY2YXRuemhKTUVHdkMwTmpTWGJnMWJyVzdDRWY2eUpLWFNXV0otcXZUSk9wc1lWdVhKSEdwTjM4a2VUWTZpMnUtRVVtMlRheVVJbzFpV0Q5TFJnLVFveWxuMGw5VzBZZnNyMGRELU05LWNlQkRjMEtFb3Bmc2QyWHFoSGpDTnF4ME9OdFNCU1lWbnFZTmVvZw",
+      "domain": "news.google.com",
+      "categories": [
+        "grant"
+      ],
+      "rewardUsd": 1500000.0,
+      "rewardBand": "MEGA",
+      "realizationScore": 48,
+      "intelligenceScore": 48,
+      "baseScore": 81.0,
+      "valueScore": 71.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "MEGA",
+      "priority": "MEGA",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
       "id": "rugrzddq3wexhd3lgzc1ktzq4djljdwf1a0hqcs0xbwp2mkjzz2zzbhdlqzu2udqzcfrodehmwlk5bk5rd3fvmwjxzzlxexa0ekhzeul0ztjft0hhbw-oc-5",
       "title": "Plainview airport secures $1.5 million grant for new terminal, center - Lubbock Avalanche-Journal",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNkFHTEJST2ZVZnk3Tm5LTnlZWmJkSVpPREM0M0JVZWxTRnlrU3JkTUp6YjRkZkJ1VjVCQ0FRUHc2VlZqSGNiWkVQM3F0TUdOX0NWWEZYU3l4dHhXMXFobjkzVUo2SnVrb3JtYVpRSjJ4R0Jsc01yVWx0RVFRMUhRUGRzdDQ3WExHd3lGZC1kTzQ4djlJdWF1a0hQcS0xbWp2MkJZZ2ZzbHdLQzU2UDQzcFRodEhmWlk5bk5Rd3FVMWJXZzlxeXA0ekhZeUl0ZTJFT0hhbw",
@@ -2644,51 +2689,6 @@
       "id": "xzviqwtlytzsvtlcv05scjzpemfwntjkv04zu21uqzaxz0hxt3hds29ttffcelnuzkpvtzzzamhaofduym1pnmdmwwd6xzbnvjkxs2zzx01oq3ficwc-oc-5",
       "title": "$1.1M Grant Targets AI Skills Gap in State Government - GovTech",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaktxcUpwT3ZqWnUwQmVlVzNNeWluQzRUbllvaUVkUHpQMWZhTmlSLUxnRUVZclNZZ0NVb05Vc2JYeFdzVWJxWWpjSWNCXzViQWtlYTZsVTlCV05ScjZPemFWNTJKV04zU21uQzAxZ0hXT3hDS29TTFFCelNUZkpVTzZZamhaOFduYm1PNmdmWWd6XzBnVjkxS2ZzX01OQ3FIcWc",
-      "domain": "news.google.com",
-      "categories": [
-        "grant"
-      ],
-      "rewardUsd": 1100000.0,
-      "rewardBand": "MEGA",
-      "realizationScore": 48,
-      "intelligenceScore": 48,
-      "baseScore": 81.0,
-      "valueScore": 71.0,
-      "verification": "REACHABLE_DOMAIN_ALIGNED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": true,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "MEGA",
-      "priority": "MEGA",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
-      "id": "kntoxleog1uqlpgve15dwnvwxu2shndmjnwvwz3wunhnkhlb2jnbmp4wxdyagvesdm0snzjekzvvk1oovdttf9ptknhoflnef9fthn1zeowau56bvm0-oc-5",
-      "title": "Alaska DOT awarded $1.1 million grant for avalanche mitigation technology - Alaska's News Source",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVDQwMHJELW4tVDJTRzVWVEx2UG5jMHNtSUtkamtMUFpubkhGeTZlOGxmQjdMSFBEZnU0UU9uZGNDQ3FkbXNjeHF3eDlQLXdROXNmbjl2dnB3eTVtWERzQklQV2NMSDdrN3FHTm13WGlfRTNzcHh2QVVjblRJTmdrUEU2Qms2TjZMdHh6dTE2SXRaWjJod1RST2ZianZoeV9ZbXF5OU93d2Y1d3V6bk8yMV9qMNIBxwFBVV95cUxOQTlfb014WmZJVGtqcFk1MVpocV9UenZ2Y1RIVVBxZUt0RERqZ0lLT2docmNLRkFCbXI4MURyTzFzMDU2T1dJcUJ3TTAxZ0pYbjdDbnJIUkZrUUNQZURoekN3ZzBTNTZHNVdqc1RQZ1l0YkNtOXlEOG1UQlpGVE15dWNVWXU2SHNDMjNWVWZ3WUNHNkhLb2JNbmp4WXdYaGVESDM0SnZJekZVVk1oOVdTTF9pTkNhOFlneF9fTHN1ZEowaU56bVM0",
       "domain": "news.google.com",
       "categories": [
         "grant"
@@ -3722,6 +3722,51 @@
       }
     },
     {
+      "id": "y3rwcfntmjl2bmhjcktcylfcn1jaci12emmxodjpmmk5aks2cu9yd2hzsfg0of9gq0lzzk9ed0dduufwehztrzlhd3zzohvvd1n1mdhucejsog5scju-oc-5",
+      "title": "Hold RLUSD in Any Binance Accounts to Share $800,000 Rewards in XRP - Binance",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNanZKT1FwckhkaEduWWFGYU5PaW5wWDhIdmstakNNUGlBQmJHVXZGS2tZN0hIMmJLckNTY3RwcFNtMjl2bmhjcktCYlFCN1Jaci12emMxODJpMmk5aks2cU9Yd2hzSFg0OF9GQ0lzZk9Ed0dDUUFweHZTRzlhd3ZzOHVvd1N1MDhucEJsOG5scjU",
+      "domain": "news.google.com",
+      "categories": [
+        "general"
+      ],
+      "rewardUsd": 800000.0,
+      "rewardBand": "CRITICAL",
+      "realizationScore": 48,
+      "intelligenceScore": 48,
+      "baseScore": 81.0,
+      "valueScore": 71.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "CRITICAL",
+      "priority": "CRITICAL",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
       "id": "vogz1swvktlljugljoejonfbccfpmwdvqyjh3bezpu0ywqlbhymmxtdnicvlcctfwrdjuvs1ybg9fagvrsnpwmthiavhxuwt3lwzpnfy0mvyweljusa-oc-5",
       "title": "Marshall Mountain receives $800k matching grant for base area upgrades - KPAX News",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOVQ4Qjg4Ulk0dWpGT0RINVY2WVVBVW1fNENIOXBqTlpzdHNuOHlrS21POGNaOFFsMlJpekRZcGVDLVp4QWIwcHE2LUdmMDBxMXM1NlUwYkNQTXRvOGZ1SWVKTllJUGlJOEJoNFBCcFpmWDVQYjh3bEZPU0YwQlBHYmMxTDNIcVlCcTFwRDJuVS1ybG9faGVrSnpWMThIaVhXUWt3LWZpNFY0MVYwelJuSA",
@@ -4172,6 +4217,51 @@
       }
     },
     {
+      "id": "ttvsoxd1vzewqu83nghocmx2vensofvznvzqywmtmmpuvkfqvthlc2xxrwrycnowdkphavruvetrakrnawvpexrzrhzuse50tllqtgrqyud0czl5bfe-oc-5",
+      "title": "8 Wyoming-based groups sharing $322K food grant - Cap City News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNUR6Vk5kWkpmY3d6N2tSeEdtejVNTi03bzhQU0JRa3lKZHl5WW9xS2hwRzBDUXVoWlMxNlI4ckY5TTVSOXd1VzEwQU83NGhOcmx2VENSOFVzNVZqYWMtMmpUVkFqVThlc2xXRWRycnowdkpHaVRuVEtrakRnaWVpeXRzRHZuSE50TllqTGRqYUd0czl5bFE",
+      "domain": "news.google.com",
+      "categories": [
+        "grant"
+      ],
+      "rewardUsd": 322000.0,
+      "rewardBand": "CRITICAL",
+      "realizationScore": 48,
+      "intelligenceScore": 48,
+      "baseScore": 81.0,
+      "valueScore": 71.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 6,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "CRITICAL",
+      "priority": "CRITICAL",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
       "id": "bhlutznpqkfhzjrtbu5lcgmxvnk4rgxfudziq184mwtmql9zu3rmtufrwwfdztbuv3pra002wwy1metpznbssmo5clhuelrot1dfevrzsvvjetdycle-oc-5",
       "title": "Polkadot Hackathon heads to Bangkok with $315,000 up for grabs By Investing.com - Investing.com UK",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObDlNRGtWMXFNWng0ZG1NODg2SmM3d2M0VnFKbkxGMXNzNHRPamotTjljRDRlbjlhcFN0Ymx6ZDJrTGhqNE9TSjB3eEVEQTBNU0UyQUYweGhvVm1ZWmlaVnM1OHZvbHlUTzNPQkFhZjRTbU5LcGMxVnk4RGxfUDZIQ184MWtmQl9zU3RMTUFRWWFDZTBuV3pra002WWY1MEtPZnBSSmo5clhuelRoT1dfeVRzSVVJeTdYclE",
@@ -4180,6 +4270,51 @@
         "hackathon"
       ],
       "rewardUsd": 315000.0,
+      "rewardBand": "CRITICAL",
+      "realizationScore": 48,
+      "intelligenceScore": 48,
+      "baseScore": 64.0,
+      "valueScore": 71.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "CRITICAL",
+      "priority": "CRITICAL",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
+      "id": "atujmnuhftejsykszm203qzkxtmgtn3fnwnniamh0zzdumw4tzkxkqxhyvvvnctdbb200akv3bw5hdmdsowlrmhrim2g2bznavnburwfkenphcljzzw-oc-5",
+      "title": "Announcing the KuCoin Labs X Sui Summer Hackathon: Unleash Your Creativity and Compete for a Prize Pool of US$285,000! - KuCoin",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoRzRkYkY5R2ZHczFpY0MzdUhfXzlFU3NFaklRV2FSendaTUJMNUhfTEJSYkszM203QzkxTmgtN3FNWnNiamh0ZzduMW4tZkxkQXhYVVVncTdBb200akV3bW5hdmdsOWlRMHRiM2g2bzNaVnBURWFkenphclJZZw",
+      "domain": "news.google.com",
+      "categories": [
+        "hackathon"
+      ],
+      "rewardUsd": 285000.0,
       "rewardBand": "CRITICAL",
       "realizationScore": 48,
       "intelligenceScore": 48,
@@ -6335,51 +6470,6 @@
       }
     },
     {
-      "id": "lehdxv1eycgdzmwzmt0hrewzkyktkvzdkyzjawdfzmmr4wtred2nnzghsrhkysge0rm9ivwdpre5xlvvka1rma0vszgxmrlfzm25mtgxhrzn5mvr5yw-oc-5",
-      "title": "LCRA, Bluebonnet Electric Co-op award $25,000 grant for new cultural center - LCRA - Energy, Water, Community - LCRA - Lower Colorado River Authority",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYmpxVHBwQWxXYTE4eklQaDIwX2NtQjU3OWk3U2g2VzRJOHQwNzZ0Sm9TYUxJeTNLRXJRV3pfamdISFNHRk5qMzh2MmhDMC1HdVFrMEF2U0oxUzRHZndLeHdxV1EycGdZMWZMT0hreWZKYktkVzdKYzJaWDFZMmR4WTREd2NNZGhsRHkySGE0Rm9iVWdpRE5XLVVka1RMa0VsZGxMRlFZM25MTGxhRzN5MVR5Yw",
-      "domain": "news.google.com",
-      "categories": [
-        "grant"
-      ],
-      "rewardUsd": 25000.0,
-      "rewardBand": "HIGH",
-      "realizationScore": 48,
-      "intelligenceScore": 48,
-      "baseScore": 81.0,
-      "valueScore": 71.0,
-      "verification": "REACHABLE_DOMAIN_ALIGNED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": true,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "HIGH",
-      "priority": "VERIFIED",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
       "id": "mtvkxnefwzws2dkewbkxkbufiy1vum2xonzjwnldzumjja0q5ytfivwnbvkpzyknnzli1ewdiutjjdnr1wliyuxlpb3nlueywqnvfynvumljnb3fmsq-oc-5",
       "title": "Hytale offers $25,000 bounty for bug hunters - Dot Esports",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR184V1k3bkxidS1ydDQyN3ZnX2RzdlZpSXFvdzc0aUY0b1lXaldMTVkxNEFwZWs2dkEwbkxKbUFiY1VuM2xONzJwNldzUmJJa0Q5YTFiVWNBVkpzYkNNZlI1eWdIUTJjdnR1WlIyUXlpb3NLUEYwQnVfYnVUMlJNb3FmSQ",
@@ -7010,6 +7100,51 @@
       }
     },
     {
+      "id": "s1vam1jcji0zwnivtmzefjktlb5enn1b2zxzi1ndfdlrknhzel3vvvwym1tywpusmzkcwx3r0hbcln5cjvev2vnavzote5vymx2qli0ytflugxornl3-oc-5",
+      "title": "Solana Mobile adds $16,442 in prizes to Long Tail hackathon - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40cGl0bW03MnpJWTBmcVJ1aTA0d243MnZuRS1vam1JcjI0ZWNiVTMzeFJKTlB5enN1b2ZxZi1ndFdlRkNHZEl3VVVWYm1tYWpUSmZkcWx3R0hBclN5cjVEV2VNaVZOTE5vYmx2QlI0YTFlUGxORnl3",
+      "domain": "news.google.com",
+      "categories": [
+        "hackathon"
+      ],
+      "rewardUsd": 16442.0,
+      "rewardBand": "HIGH",
+      "realizationScore": 48,
+      "intelligenceScore": 48,
+      "baseScore": 64.0,
+      "valueScore": 70.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "HIGH",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
       "id": "tzvzdrxvwrlz2cvdsnkjyqzj1wgfix0tfauw0qmhpukvnamjpsflaqkpjsc1fbehfufptn2vibhrgbjhsbvjwr2zby0xda2n6b3juazfqcee3tzlbdw-oc-5",
       "title": "Farmington Food Co-op awarded $15,000 grant to expand bulk foods and sustainable shopping options - Bangor Daily News",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUjVTRTFZblAtOXFBWWtjdGpmRFhPcU9RRjFTNUxQQkZtNUtOWnQ3Ykp6OXNTaFYyUGI5cTEyTXJGNjFDdm01alVzSFRMNFp2Q0JMMWVhcWdTcl9zclRTb3FjQkhXNkxIMWhUQlgzb3Q4N3JYdUxzOEJVOHJhWWU2b1lRSWRYcmNTU2p4VXMtZVZDRXVwRlZ2cVdsNkJyQzJ1WGFIX0tFaUw0QmhpUkVnamJPSFlaQkpjSC1fbEhfUFptN2VIbHRGbjhsbVJwR2ZBY0xDa2N6b3JUazFQcEE3TzlBdw",
@@ -7505,51 +7640,6 @@
       }
     },
     {
-      "id": "s1vam1jcji0zwnivtmzefjktlb5enn1b2zxzi1ndfdlrknhzel3vvvwym1tywpusmzkcwx3r0hbcln5cjvev2vnavzote5vymx2qli0ytflugxornl3-oc-5",
-      "title": "Solana Mobile adds $16,442 in prizes to Long Tail hackathon - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40cGl0bW03MnpJWTBmcVJ1aTA0d243MnZuRS1vam1JcjI0ZWNiVTMzeFJKTlB5enN1b2ZxZi1ndFdlRkNHZEl3VVVWYm1tYWpUSmZkcWx3R0hBclN5cjVEV2VNaVZOTE5vYmx2QlI0YTFlUGxORnl3",
-      "domain": "news.google.com",
-      "categories": [
-        "hackathon"
-      ],
-      "rewardUsd": 16442.0,
-      "rewardBand": "HIGH",
-      "realizationScore": 46,
-      "intelligenceScore": 46,
-      "baseScore": 54.0,
-      "valueScore": 70.0,
-      "verification": "UNVERIFIED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": false,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "HIGH",
-      "priority": "RESEARCH",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
       "id": "s1mewtwbzc2wmxjshnfvxdqmg5znuzxns1pmthuvedytkxpstb4z1zpwtetbgnfoxjmywowmtazcelnnvfjtdnntgttrgddumxdduzxeddutfrmbhlj-oc-5",
       "title": "KuCoin Web3 Wallet x Unich: Exclusive $5,000 UN Airdrop - KuCoin",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pNS1meWtWbzc2WmxJSHNFVXdqMG5ZNUZxNS1PMThUVEdYTkxpSTB4Z1ZpWTEtbGNfOXJMYWowMTAzcElNNVFjTDNnTGtTRGdDUmxDdUZXeDdUTFRmbHlJ",
@@ -7956,6 +8046,51 @@
       }
     },
     {
+      "id": "n1b6eedlyzlnzvrzdffpqnnhtdfgtwrqenpocmhkmnhsotfla0frag15mgzka2s1ny1hbex1uwj0tko2v25aogw4zxd2sxdecvfprg5rawluymhtdve-oc-5",
+      "title": "UK pentester 'killa' claims $2K Bitcoin prize in PHP2Shell capture-the-flag contest - The Register",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbG1UTDhGUUt3b0c5QnNQSEJLdWRDQXVrQWI5bmlYSEpicVV3N0Q1OGhRTlRBVW9LdVRmX3Z3WmQxN3p3cVpYaTRaS2toWVFkSUFncERGZGUtb3FLM0JDWEt2ZzdtTDhVajdKQU5PYnNEbDdTdFJFMFVrZEQxN1B6eEdlYzlNZVRzdFFPQnNHTDFGTWRqenpocmhkMnhSOTFLa0FraG15MGZka2s1Ny1hbEx1UWJ0Tko2V25aOGw4ZXd2SXdEcVFPRG5raWlUYmhtdVE",
+      "domain": "news.google.com",
+      "categories": [
+        "hackathon"
+      ],
+      "rewardUsd": 2000.0,
+      "rewardBand": "STANDARD",
+      "realizationScore": 44,
+      "intelligenceScore": 44,
+      "baseScore": 58.0,
+      "valueScore": 61.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 8,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "STANDARD",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
       "id": "nnjlmmpzavc4zthrefllvw5hywx3ajzamwfmcvjqss1fsgz6txvnbi1tnkdgdgvkovzwczu3tvhxsxj2wuk1x0q4q3fveukysffzdmezdxf0ou96cmc-oc-5",
       "title": "Ethereum Price Forecast: ETH holds near $1,400 as Glamsterdam launches on Hoodi testnet - FXStreet",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRDZWblBvaW9VY0FIZG9xUnc0LThWOVhJRGYxQ1J2azhWX0NXQ2tnRHAxMmdWYmZVUWowVjhhc2RpZGZDT09rMnlIa25UZGNjOHVBYW1zYzRRWl9vZzZwQkprLXpING1RV1VxeE04YVJENm5KTUJpZWtKb0dscUNqaUxwREpmYjgyNnJlMmpzaVc4ZThreFllVW5HYWx3ajZaMWFmcVJQSS1fSGZ6TXVNbi1tNkdGdGVkOVZwczU3TVhXSXJ2WUk1X0Q4Q3FVeUkySFFzdmEzdXF0OU96cmc",
@@ -8125,51 +8260,6 @@
       },
       "priorityBand": "STANDARD",
       "priority": "VERIFIED",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
-      "id": "n1b6eedlyzlnzvrzdffpqnnhtdfgtwrqenpocmhkmnhsotfla0frag15mgzka2s1ny1hbex1uwj0tko2v25aogw4zxd2sxdecvfprg5rawluymhtdve-oc-5",
-      "title": "UK pentester 'killa' claims $2K Bitcoin prize in PHP2Shell capture-the-flag contest - The Register",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbG1UTDhGUUt3b0c5QnNQSEJLdWRDQXVrQWI5bmlYSEpicVV3N0Q1OGhRTlRBVW9LdVRmX3Z3WmQxN3p3cVpYaTRaS2toWVFkSUFncERGZGUtb3FLM0JDWEt2ZzdtTDhVajdKQU5PYnNEbDdTdFJFMFVrZEQxN1B6eEdlYzlNZVRzdFFPQnNHTDFGTWRqenpocmhkMnhSOTFLa0FraG15MGZka2s1Ny1hbEx1UWJ0Tko2V25aOGw4ZXd2SXdEcVFPRG5raWlUYmhtdVE",
-      "domain": "news.google.com",
-      "categories": [
-        "hackathon"
-      ],
-      "rewardUsd": 2000.0,
-      "rewardBand": "STANDARD",
-      "realizationScore": 42,
-      "intelligenceScore": 42,
-      "baseScore": 48.0,
-      "valueScore": 61.0,
-      "verification": "UNVERIFIED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 8,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": false,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "STANDARD",
-      "priority": "RESEARCH",
       "nextAction": "OWNER_REVIEW",
       "safety": {
         "ownerApprovalRequired": true,
@@ -10027,51 +10117,6 @@
       }
     },
     {
-      "id": "tsvo1yvdeuxhfvla0n0wzt1vmbwpft2rovk1nb1q3nnjzy1hjdkhfrtd2udfftvg1dxrvd1vrbgdcym5mow9makxidklwrnrqv1voa19rtxvisfnhdw-oc-5",
-      "title": "Blockchain Builders Need Bug Bounty Programs: Immunefi Engineer - Decrypt",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSTZEOWt5aXhkdWw2UW5YWGNuekV3bWFYaXU2VDZMUDlHYzdlLU1WSVYyS3JVUHRadEVIZGdtSVo1YVdEUXhFVlA0N0wzT1VMbWpfT2RoVk1nb1Q3NnJzY1hJdkhfRTd2UDFFTVg1dXRvd1VrbGdCYm5MOW9makxIdklwRnRQV1VOa19rTXViSFNHdw",
-      "domain": "news.google.com",
-      "categories": [
-        "bounty"
-      ],
-      "rewardUsd": 0,
-      "rewardBand": "UNPRICED",
-      "realizationScore": 31,
-      "intelligenceScore": 31,
-      "baseScore": 100.0,
-      "valueScore": 36.0,
-      "verification": "REACHABLE_DOMAIN_ALIGNED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": true,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "UNPRICED",
-      "priority": "VERIFIED",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
       "id": "lveq4bflrvezynfe3nmlxczi5bzhqwthknmsxblfkvvpcdes2uv9knez3exdjefq5andcbjntzwxyrtjfmjnblxm1thy4m2nmt254sfresgnslvdrea-oc-5",
       "title": "Google's Open-Source Bug Bounty Program Has A Big AI Problem - BGR",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONFhqT0ZiMkQyNDJrR3hnVDF2b09CYXV3VkhmYU1yeXgxdG9lVEQ4bFlRVEZYNFE3NmlXczI5bzhqWThKNmsxblFKVVpCdEs2UV9KNEZ3eXdJeFQ5andCbjNtZWxyRTJFMjNBLXM1THY4M2NMT254SFRESGNsLVdReA",
@@ -10361,6 +10406,51 @@
       "independentSources": 0,
       "deadlineUrgency": 10,
       "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
+      "id": "zzroshdxuvp2zdbzrxhfak9onhh1t1h0owntwvdhemjuaxywqwoztnb6vndaqnz4cnz3ztrkbuddrmlmuhlquuqxyjdzcgd0m0mttljtvwfhd2ttbnc-oc-5",
+      "title": "Axie Infinity Launches Discord Community Rewards Program to Honor Every Active Lunacian - eGamers.io",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUTZrYkFpN00yZlJkSllFOTU1ZXZQckVCdEdHRFpHejJkRHhrb01iR09GSjZTWFRrQ2xFSmpIdEVqZHRfdUZSdmJILWE2aE5EbEUtODNiZzRoSHdXUVp2ZDBZRXhfak9oNHh1T1h0OWNtWVdhemJUaXYwQWozTnB6VndaQnZ4cnZ3ZTRkbUdDRmlmUHlQUUQxYjdzcGd0M0MtTlJTVWFhd2tTbnc",
+      "domain": "news.google.com",
+      "categories": [
+        "general"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 98.0,
+      "valueScore": 36.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 2,
       "competitionScore": 0,
       "eligibility": {
         "signals": 2,
@@ -12236,6 +12326,51 @@
       }
     },
     {
+      "id": "5uzdhbulpzxrirkk2dhbfbknwetnonjy5ava5r1rroxztog0ysdr4akfnc1jobwt2djkymgdftgrrc0q0zwjudtzsz3bnnnbsdenvuuq4v1nhegnlwq-oc-5",
+      "title": "HashKey Chain Launches $50 Million Atlas Grant Program to Empower Global Web3 Developers - PR Newswire Canada",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcFc3WUhLTGNXV1UyZzVUTFZFMUpaZ2k5V2xmQ25uZHJMaG5oeFMyMEQySzdaQXg1MTdQbWJBNlpkRVAtSHVPMG5ZaXdNbEhZZ3ZiWGh0STBrSFRPa1dHOWJvamMza1NxSUtZOUFOOFhNMkZ3SjdRdzMxdk5GejNJSW95UzdhbUlPZXRiRkk2dHBfbkNweTNoNjY5aVA5R1RROXZTOG0ySDR4akFnc1JobWt2djkyMGdfTGRRc0Q0ZWJudTZSZ3BnNnBSdENVUUQ4V1NHeGNlWQ",
+      "domain": "news.google.com",
+      "categories": [
+        "grant"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 94.0,
+      "valueScore": 36.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
       "id": "1y1ptueutuhnex0x2cgncrujwv19nmul3de16wv8ynnjcrdlqzjvrndhuskvrzgzwskxfdzlgn0v6x21syjdhlwhpm0zhcwrrofvvrellndlccupuma-oc-5",
       "title": "We're Investing in Bitcoin’s Long-Term Security Through Grant to 2140 Foundation - OKX",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpX1RwS281Y1pTUEUtUHNEX0x2cGNCRUJwV19nMUl3dE16WV8yNnJCRDlqZjVrNDhUSkVRZGZwSkxfdzlGN0V6X21SYjdhLWhPM0ZhcWRrOFVvRElLNDlCcUpUMA",
@@ -12776,51 +12911,6 @@
       }
     },
     {
-      "id": "xy3pic19vq011dw1awv82tzb3shjzedzlcnlir0loc1fkcupkamnysnzvsejyslj5ntzobg9qmxl6tuhpyw9hvzzptnr2zg10ehnbs1rxbk1pcfbpaa-oc-5",
-      "title": "Google Suspends Open Source Bug Bounty Program Due to Surge in AI-Generated Reports - صحيفة مال",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fb08xbmZhUHN6LXNpckRxY3pic19vQ011dW1aWV82TzB3SHJZeDZlcnlIR0lOc1FkcUpKamNYSnZVSEJYSlJ5NTZObG9qMXl6TUhPYW9HVzZpTnR2ZG10eHNBS1RXbk1PcFBPaA",
-      "domain": "news.google.com",
-      "categories": [
-        "bounty"
-      ],
-      "rewardUsd": 0,
-      "rewardBand": "UNPRICED",
-      "realizationScore": 31,
-      "intelligenceScore": 31,
-      "baseScore": 94.0,
-      "valueScore": 36.0,
-      "verification": "REACHABLE_DOMAIN_ALIGNED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": true,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "UNPRICED",
-      "priority": "VERIFIED",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
       "id": "v96ahnucenkqmdjzgfzdgjvrmjoeuyyovf0nu5vd1b6vgdkvxnuruh0wgvkbedjcnrjtetqmnhncnfudgxwqk4tzdvra3rnuw1tsnniquhjutzjahhb-oc-5",
       "title": "Foundation behind restaking protocol EigenLayer plans bigger rewards for active users - CoinDesk",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTllqYjhjRVViLTVnZW1kd05RMThzZjBqVlI5enZWSTQ4MEExbnU4REVUNjJ6dkVYS3ppT1FKWkUwbUFwSHotcEJQNnEycXROMFFkb0tOeFhKandIdkZWVjNWcV94MU9UN3p5WTBwYkV6QW5UaV96aHNUcENkQmdJZGFzdGJVRmJoeUYyOVF0NU5vd1B6VGdKVXNuRUh0WGVKbEdJcnRjTEtqMnhncnFudGxwQk4tZDVRa3RNUW1tSnNiQUhJUTZjaHhB",
@@ -12838,51 +12928,6 @@
       "independentSources": 0,
       "deadlineUrgency": 10,
       "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": true,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "UNPRICED",
-      "priority": "VERIFIED",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
-      "id": "zzroshdxuvp2zdbzrxhfak9onhh1t1h0owntwvdhemjuaxywqwoztnb6vndaqnz4cnz3ztrkbuddrmlmuhlquuqxyjdzcgd0m0mttljtvwfhd2ttbnc-oc-5",
-      "title": "Axie Infinity Launches Discord Community Rewards Program to Honor Every Active Lunacian - eGamers.io",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUTZrYkFpN00yZlJkSllFOTU1ZXZQckVCdEdHRFpHejJkRHhrb01iR09GSjZTWFRrQ2xFSmpIdEVqZHRfdUZSdmJILWE2aE5EbEUtODNiZzRoSHdXUVp2ZDBZRXhfak9oNHh1T1h0OWNtWVdhemJUaXYwQWozTnB6VndaQnZ4cnZ3ZTRkbUdDRmlmUHlQUUQxYjdzcGd0M0MtTlJTVWFhd2tTbnc",
-      "domain": "news.google.com",
-      "categories": [
-        "general"
-      ],
-      "rewardUsd": 0,
-      "rewardBand": "UNPRICED",
-      "realizationScore": 31,
-      "intelligenceScore": 31,
-      "baseScore": 91.0,
-      "valueScore": 36.0,
-      "verification": "REACHABLE_DOMAIN_ALIGNED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 2,
       "competitionScore": 0,
       "eligibility": {
         "signals": 2,
@@ -16378,9 +16423,9 @@
       }
     },
     {
-      "id": "oexdrv1n5zfyzs3jhq2lmvjhib3risfpamwrhc1dhv2kzy2nselpyug1jcmf2ynjtwgozq3bhcjhszdviu1lkvtb6mvdkrez6nlftts1wztdrt3paqq-oc-5",
-      "title": "Hacked crypto exchange Bybit offers $140M bounty to trace stolen funds - TechCrunch",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaEZLd2lJcWx3YzNEQllfUklfc1JVMUctSkJUUEVMUnpaNndVYmY4UGRSVmpQYlpkMW8zVDBYWTZFSnowdko2TFpISTVleDA1NUdpRkNRN0htVTROeXdRV1N5ZFYzS3JHQ2lmVjhib3RISFpaMWRhc1dHV2kzY2NSelpYUG1jcmF2YnJtWGozQ3BHcjhsZDViU1lkVTB6MVdKREZ6NlFtTS1wZTdRT3paQQ",
+      "id": "gytwvzwcnnzbvmxcxvsvmr2utdveefmchq2du1sshe4oxpenxr6m05iwentn3dvzktza3lqcwvbmzfvmkjwuvmylvq4nev0mwd1uuzqdu9hdmdxt2zj-oc-5",
+      "title": "AI Fuels Spike in Bug Bounty Submissions as Low-Quality Reports Also Increase - FinanceFeeds",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yRHpsMlM0Y283T1BySHpfMnh1MzRsUGYtWVZwcnNZbVMxcXVSVmR2UTdVeEFmcHQ2dU1SSHE4OXpENXR6M05IWENtN3dvZktZa3lQcWVBMzFvMkJWUVMyLVQ4NEV0MWd1UUZQdU9HdmdXT2ZJ",
       "domain": "news.google.com",
       "categories": [
         "bounty"
@@ -16423,12 +16468,12 @@
       }
     },
     {
-      "id": "gytwvzwcnnzbvmxcxvsvmr2utdveefmchq2du1sshe4oxpenxr6m05iwentn3dvzktza3lqcwvbmzfvmkjwuvmylvq4nev0mwd1uuzqdu9hdmdxt2zj-oc-5",
-      "title": "AI Fuels Spike in Bug Bounty Submissions as Low-Quality Reports Also Increase - FinanceFeeds",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yRHpsMlM0Y283T1BySHpfMnh1MzRsUGYtWVZwcnNZbVMxcXVSVmR2UTdVeEFmcHQ2dU1SSHE4OXpENXR6M05IWENtN3dvZktZa3lQcWVBMzFvMkJWUVMyLVQ4NEV0MWd1UUZQdU9HdmdXT2ZJ",
+      "id": "rw1pelv4wthkqnzpwfe5eth0mvzpbvbmngc3awzsulrryk1kbnjeuezvwgwxsk1fvdv5dhrqbvvxcm1vvhm4shdrsehzbkrdumfbzhhuywywutlkvjq-oc-5",
+      "title": "Hold RLUSD in Any Binance Accounts to Share 600,000 XRP Rewards - Binance",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVU5KcU1zbEozZXFGLXJ5eHc1bW80SnlodnN6UE5HanRZMjU1VzdJLU5hTVlZOFhWbXdoRW1pelV4WThkQnZpWFE5eTh0MVZpbVBmNGc3aWZSUlRrYk1KbnJEUEZVWGwxSk1FVDV5dHRQbVVxcm1VVHM4SHdRSEhzbkRDUmFBZHhUYWYwUTlkVjQ",
       "domain": "news.google.com",
       "categories": [
-        "bounty"
+        "general"
       ],
       "rewardUsd": 0,
       "rewardBand": "UNPRICED",
@@ -19491,96 +19536,6 @@
       }
     },
     {
-      "id": "2nuzgr3dxzqvduzegnxvxfmzknhbu12tg1pmv9sexlzsu9ywfjoruffsut1m1devdh2clzwrxayefharno5rzjxoufjwlnhrvbyoudevveyem50txdr-oc-5",
-      "title": "Bitcoin rewards app Lolli acquires Slice, accelerating its adoption of the Lightning Network - The Block",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQN0Q0R1JLNGNxN3FjdjZvUGZMbFF5dnV2ZnhJd2pfMG5MZWpQYW90U0ZpaElpbExlSTljMk13cVdfU3pMV1VBZFl3MEN2TGlOU3JjNDFnTm1IOFFFcmlhNHowc3ZvR3lUYm9hLU1WbzZuQnpYSnZyVms3TXZKUzlEcGRhYzY1N2NUZGR3dXZQVDUzeGNXVXFmZkNhbU12TG1pMV9SeXlzSU9YWFJORUFfSUt1M1dEVDh2clZwRXAyeFhaRno5RzJXOUFJWlNHRVBYOUdEVVEyem50TXdR",
-      "domain": "news.google.com",
-      "categories": [
-        "general"
-      ],
-      "rewardUsd": 0,
-      "rewardBand": "UNPRICED",
-      "realizationScore": 31,
-      "intelligenceScore": 31,
-      "baseScore": 84.0,
-      "valueScore": 36.0,
-      "verification": "REACHABLE_DOMAIN_ALIGNED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": true,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "UNPRICED",
-      "priority": "VERIFIED",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
-      "id": "bfpjudatwvrpc3znwlngagzzcwxszuztu0tsn0dqz00tbwnraxvyzm5lq1rymxnfzwdlufpjbdlwrtb6u2s3vxporvzomtfhdffmexuzbhbmcuvaoe0-oc-5",
-      "title": "KAITO Powers the InfoFi Ecosystem with Governance Staking and Community Rewards - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KQ3RpM1ZhYlJtNTB1MXhUU2dqT1NMSjhZbUZ3cHpOd2xsbFpjUDAtWVRPc3ZNWlNGaGZzcWxsZUZtU0tsN0dqZ00tbWNraXVyZm5LQ1RyMXNfZWdlUFpJbDlWRTB6U2s3VXpoRVZOMTFhdFFMeXUzbHBmcUVaOE0",
-      "domain": "news.google.com",
-      "categories": [
-        "general"
-      ],
-      "rewardUsd": 0,
-      "rewardBand": "UNPRICED",
-      "realizationScore": 31,
-      "intelligenceScore": 31,
-      "baseScore": 84.0,
-      "valueScore": 36.0,
-      "verification": "REACHABLE_DOMAIN_ALIGNED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": true,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "UNPRICED",
-      "priority": "VERIFIED",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
       "id": "kwmrvtk1ed09tni02curmcxoxaln6ngdev0h6mwxfbwftvtl3wmm4ne14n0nzwvnia19iwnpgsg4twm1nauy4quqwajfnwndrs0w5s1nbnuxvz2k1sg-oc-5",
       "title": "Hacker Used AI Stealer for Bug Bounty Rewards - ForkLog",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tT3pqN1NoRmZJZDZTQTFXdkgzNFRYd194emtkWmRVTk1Ed09tNi02cURMcXoxalN6NGdEV0h6MWxfbWFTVTl3WmM4NE14N0NZWVNia19iWnpGSG4tWm1NaUY4QUQwajFnWndrS0w5S1NBNUxvZ2k1Sg",
@@ -20122,6 +20077,52 @@
       }
     },
     {
+      "id": "bmiu0fvx3lxte5fqndwmmhxrlplzw83smnjrhvmq1donlbpae9pzgtuww5os05attk5z0n0m3zwbkk3r3fjrjfqamnnrmhmowhoszbmrtjmyvu0rmg4-oc-5",
+      "title": "Gopher — active participation in the testnet with the aim of airdrop - Incrypted",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FQndWMmhxRlpLZW83SmNjRHVmQ1doNlBPaE9PZGtuWW5OS05aTTk5Z0N0M3ZWbkk3R3FjRjFqamNNRmhMOWhoSzBmRTJMYVU0Rmg4",
+      "domain": "news.google.com",
+      "categories": [
+        "airdrop",
+        "testnet"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 84.0,
+      "valueScore": 36.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
       "id": "m5ncln5zldvejlbd2rvnnhnulywefrhanhinxj3vljds0fqbdlhumvuts0tczbfz2pvx0e0uhbmsul0bgxyn2uzblbprxh1mdexn1vvevlibi01akm0-oc-5",
       "title": "New Blume Library grant funds open source theology textbook - St. Mary's University | San Antonio, Texas",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iQm5nclN5ZldVejlBd2RvNnhnUlYweFRHanhINXJ3VlJDS0FqbDlhUmVUTS0tczBFZ2pVX0E0UHBMSUl0bGxyN2UzblBpRXh1MDExN1VveVlibi01akM0",
@@ -20263,6 +20264,51 @@
       "domain": "news.google.com",
       "categories": [
         "airdrop"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 84.0,
+      "valueScore": 36.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
+      "id": "2rhsws4c1u3vurlrfhbcwtitxhscuhjcjlrtjvvv1njenr5bhdmt3zrmwfpzlj3rk9rotrtywp6bdnvswdmcgs1qtlov0vpdupvn0mwbdv4di1fc3zz-oc-5",
+      "title": "EVAA Protocol Automates Yield Farming on BNB Chain with Governance Token and Staking Rewards - OneBullEx",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UU2RHSWs4c1U3VURlRFhBcWtITXhScUhjcjlrTjVVV1NjenR5bHdmT3ZrMWFPZlJ3Rk9ROTRTYWp6bDNvSWdMcGs1QTloV0VPdUpVN0MwbDV4di1fc3Zz",
+      "domain": "news.google.com",
+      "categories": [
+        "general"
       ],
       "rewardUsd": 0,
       "rewardBand": "UNPRICED",
@@ -20978,6 +21024,51 @@
       }
     },
     {
+      "id": "xohbpwwffamfqugnldvzivwfjrhjkmlbjmustyvfmedbtsmu3q0o3ynl0sudud21ad1fsv09vvwhnlv9vb2qweefizurazgjjufprttlqmg5lwgzqqq-oc-5",
+      "title": "$675M Lighter airdrop becomes 10th largest in crypto history: Bubblemaps - Binance",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkRTI0bXNxOHBPWWFfamFqUGNLdVZiVWFJRHJKMlBjMUstYVFmeDBTSmU3Q0o3Ynl0SUdud21ad1FsV09VVWhNLV9vb2QweEFIZURaZGJjUFprTTlqMG5LWGZqQQ",
+      "domain": "news.google.com",
+      "categories": [
+        "airdrop"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 81.0,
+      "valueScore": 36.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
       "id": "m2m4mk1ntdjzcupultrsc3rcn1c0dnvcmfu5tmjxugznngjvvk8wzhbzyljkvva2mvjyzwh2udfdlui0bjbjr0zet0jpotd4ttbjnvrimuplm1yzceo-oc-5",
       "title": "Cryptocurrency staking rewards are income in year received - The Tax Adviser",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU2o0bGtELS1kWVNncm01TmxMWGlybXFITHk5cjZJNDYtVGUyV2ljOWdpT241ZXp6cDBxaEJ4MEE0VTV5YTBIRnl5dmtZY1BnMWJhM2M4Mk1nTDJzcUpuLTRSc3RCN1c0dnVCMFU5TmJXUGZNNGJVVk8wZHBZYlJkVVA2MVJyZWh2UDFDLUI0bjBjR0ZET0JpOTd4TTBjNVRIMUplM1YzcEo",
@@ -21383,6 +21474,51 @@
       }
     },
     {
+      "id": "mbfviquw3v1jkuktmaxzzqkf3s1n3c3frbuw4vmnystrscujzrvn0thi0v0lubxhlawzsztv1ou1xmkdfcfzwwkxqz0n5tfldcxbfa3vfzdllcfjjuw-oc-5",
+      "title": "News Explorer — Fold Debuts Bitcoin Rewards Credit Card After Securing $150M Credit Facility - Decrypt",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTTZmRUxFQVYtaHJ6QWhqLXNBS09vS1VGY3N0d051bS1fbnRtLWdZSnZFZW45UWVqSUh3N3ZLMTU4QnNyTkhITjh0SWlkX3ZsNmN6blFjVldDZFR4SnRjdHoxSEpubEFjUHZNajg5XzNPb05MbFViQUw3V1JkUktmaXZZQkF3S1N3c3FRbUw4VmNYSTRScUJZRVN0THI0V0lubXhLaWZSZTV1OU1xMkdFcFZwWkxqZ0N5TFlDcXBfa3VfZDllcFJjUw",
+      "domain": "news.google.com",
+      "categories": [
+        "general"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 81.0,
+      "valueScore": 36.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
       "id": "pcdhjohdsm3n0vnrorvz4ak5qv1ziehatdm5fee9qqzzls1bmedaxnhrws1pgee10znbncxj0med0ouc1zwkxrdnwsuzwvvd0zdzvqmnosnlnz2pkuw-oc-5",
       "title": "Symbiotic launches token-based rewards across eight networks - Blockworks",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5Q1pPcDhJOHdSM3N0VnRoRVZ4ak5qV1ZieHAtdm5FeE9qQzZlS1BMeDAxNHRWS1pGeE10ZnBNcXJ0MEd0OUc1ZWkxRDNwSUZWVVd0ZDZVQmNOSnlnZ2pkUw",
@@ -21570,6 +21706,51 @@
       "categories": [
         "grant",
         "learn"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 81.0,
+      "valueScore": 36.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
+      "id": "mpzlvddaw1fsextdkjkym9zzestmmliuwdadkzssxp6lwe1nnppb1p6zll1mnvstzu5c3dxnv81uxb6ylvpum4tzklmmvn4rdjhytvmreczshfqazrr-oc-5",
+      "title": "Video shows 'bounty hunters’ firing into RV near Sandel Park amid safety, drug concerns - KOMO",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQVEtxTzBWREYwTnpodXBFcDQxOVlDbGhzc3h5VndkWkxqVnZCcDBYWWZGRm1BYWJpSUZmb2l2Y2tnZ2xnOFZHUEdwb183bTQzRy1aeXdUUTFPRUhjTFc4VlZZOUt6ck5uV1IxQmx1Z2FXT0JlQkRDTzZ5enV2bXRhemF1R2tic2Nfa0hCQ0NpZUNpaG83b0t5LXcyS0RVbnBaOWo2RXpkeTBRMzlBQmMzcEp1c2RGUXZXcXZ6VmU1cUpTekItRGFiQmpZLVdDaW1FSExtdkJkYm9zZEstMmliUWdadkZsSXp6LWE1NnpPb1p6Zll1MnVsTzU5c3dxNV81UXB6YlVPUm4tZklmMVN4RDJHYTVmREczSHFqazRR",
+      "domain": "news.google.com",
+      "categories": [
+        "bounty"
       ],
       "rewardUsd": 0,
       "rewardBand": "UNPRICED",
@@ -22015,51 +22196,6 @@
       }
     },
     {
-      "id": "wjyskdkt3jjvwnzsjnuwtzllxytqmlnevrmeunlrgzim3b0azdlm1rrzflxdnbvs0lqvwwysnztzzvtwwpuvfhusxlrzxnur0hssfyzx29kqxfeeej3-oc-5",
-      "title": "Germany Awards Nearly ₹300 Crore Grant for Green Hydrogen Project Near Visakhapatnam - Hello Vizag",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZmdVOTZnak9xbFhaWU1Zd0EzMURFV2liRHcyR1Y4YmxsWk9wUmJSakRwdmlNWlNtcEVfUlNvYWstWU9mb2dvbU1VWnJ0Yk5BUmljOU1pbWI0aURyWWJySkdKT3JjVWNzSjNUWTZLLXYtQmlneVRmeUNLRGZIM3B0azdLM1RRZFlxdnBvS0lQVWwySnZTZzVtWWpuVFhuSXlRZXNUR0hsSFYzX29KQXFEeEJ3",
-      "domain": "news.google.com",
-      "categories": [
-        "grant"
-      ],
-      "rewardUsd": 0,
-      "rewardBand": "UNPRICED",
-      "realizationScore": 31,
-      "intelligenceScore": 31,
-      "baseScore": 81.0,
-      "valueScore": 36.0,
-      "verification": "REACHABLE_DOMAIN_ALIGNED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": true,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "UNPRICED",
-      "priority": "VERIFIED",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
       "id": "refqcjitwwlqmmzjdi1fanj6am4ysne3sujiv2vmum5mdel1m1hqzkitrg1ytjzybwvhs1bwow1yu3njd19hbepxelbsa0dpsmj5vdh4cllrsfe1mgm-oc-5",
       "title": "Top security researcher shares their bug bounty process - The GitHub Blog",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMEI1WV85d0JRNnNBZzFWUVQyYlpuNmRHc0FremZwSG9haTFYeXgzWEtTU1BMenRPTzRBT1htREFQcjItWWlqMmZjdi1fanJ6am4ySnE3SUJIV2VMUm5mdEl1M1hqZkItRG1yTjZYbWVHS1BWOW1yU3NJd19HbEpxelBSa0dpSmJ5VDh4cllrSFE1MGM",
@@ -22246,51 +22382,6 @@
       "domain": "news.google.com",
       "categories": [
         "grant"
-      ],
-      "rewardUsd": 0,
-      "rewardBand": "UNPRICED",
-      "realizationScore": 31,
-      "intelligenceScore": 31,
-      "baseScore": 81.0,
-      "valueScore": 36.0,
-      "verification": "REACHABLE_DOMAIN_ALIGNED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": true,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "UNPRICED",
-      "priority": "VERIFIED",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
-      "id": "rw1pelv4wthkqnzpwfe5eth0mvzpbvbmngc3awzsulrryk1kbnjeuezvwgwxsk1fvdv5dhrqbvvxcm1vvhm4shdrsehzbkrdumfbzhhuywywutlkvjq-oc-5",
-      "title": "Hold RLUSD in Any Binance Accounts to Share 600,000 XRP Rewards - Binance",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVU5KcU1zbEozZXFGLXJ5eHc1bW80SnlodnN6UE5HanRZMjU1VzdJLU5hTVlZOFhWbXdoRW1pelV4WThkQnZpWFE5eTh0MVZpbVBmNGc3aWZSUlRrYk1KbnJEUEZVWGwxSk1FVDV5dHRQbVVxcm1VVHM4SHdRSEhzbkRDUmFBZHhUYWYwUTlkVjQ",
-      "domain": "news.google.com",
-      "categories": [
-        "general"
       ],
       "rewardUsd": 0,
       "rewardBand": "UNPRICED",
@@ -23995,51 +24086,6 @@
       }
     },
     {
-      "id": "alh5njletjz5ceywelpirfh4rwrpdkzqbethls1owevzafo5mvnjqkgyszhmcjvsu0vvbjvjmkitz21eenhnbjnjwmn4ukriv2xnc2fgawvjwvbim3m-oc-5",
-      "title": "Arbitrum watchdog seeks permanent ban for three grant abuse cases - Crypto News",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGd3hzcHNrZDdRakIzZ0ZEbDkzNV9MU0tpMmJXYXp1NllNalh5NjlETjZ5cEYwelpiRFh4RWRPdkZQbEtHLS1oWEVzaFo5MVNjQkgySzhMcjVsU0VVbjVjMkItZ21EenhnbjNjWmN4UkRiV2xNc2FGaWVjWVBiM3M",
-      "domain": "news.google.com",
-      "categories": [
-        "grant"
-      ],
-      "rewardUsd": 0,
-      "rewardBand": "UNPRICED",
-      "realizationScore": 31,
-      "intelligenceScore": 31,
-      "baseScore": 81.0,
-      "valueScore": 36.0,
-      "verification": "REACHABLE_DOMAIN_ALIGNED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": true,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "UNPRICED",
-      "priority": "VERIFIED",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
       "id": "omu1qsetxt1r4nfjddvnpclazyk9udkqxbdlftmtyshjmdw93uw1or3pcbtntc3jiblp6s3fcyzjhcdu1wmljrxjqzv9ycmfywtrasu12aw9xlxldvw-oc-5",
       "title": "Arbitrum Watchdog Seeks Permanent Bans For Three Grant Recipients - The Defiant",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcFR1aVYtc2dGQXFTMENHVENPa1JUZy1Nc21xOW1SSTZseFNtaFRBNmpTVHF0WkhoVHNIUlBLTV9qYUZoMU1QSEtxT1R4NFJDdVNpclAzYk9UdkQxbDlFTmtYSHJmdW93UW1OR3pCbTNtc3JIblp6S3FCYzJHcDU1WmljRXJQZV9YcmFYWTRaSU12aW9xLXlDVw",
@@ -25171,96 +25217,6 @@
       "domain": "news.google.com",
       "categories": [
         "airdrop"
-      ],
-      "rewardUsd": 0,
-      "rewardBand": "UNPRICED",
-      "realizationScore": 31,
-      "intelligenceScore": 31,
-      "baseScore": 81.0,
-      "valueScore": 36.0,
-      "verification": "REACHABLE_DOMAIN_ALIGNED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": true,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "UNPRICED",
-      "priority": "VERIFIED",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
-      "id": "b1lts21zengzsvexqxyznutsthjmuvl1dknjothxsvlxvuhyy2htautxwfi5d0fdd1roei1todnaanvhrmxovfpfcvlqr2xuwhrurg8ydgrpevntdeu-oc-5",
-      "title": "TUCSON NOW: Swift water rescue near Grant, Craycroft - KOLD",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMzMwaFFKV2YxSTU0RXhlM3RCNXUxbDV6RGdnUkljQkpoMjlfV0VheDh3d19mcXd4WDVySXRWb1lTS21ZengzSVExQXYzNUtsTHJmUVl1dkNjOThxSVlxVUhyY2hTaUtXWFI5d0FDd1ROei1TODNaanVHRmxoVFpFcVlqR2xUWHRURG8ydGRPeVNtdEU",
-      "domain": "news.google.com",
-      "categories": [
-        "grant"
-      ],
-      "rewardUsd": 0,
-      "rewardBand": "UNPRICED",
-      "realizationScore": 31,
-      "intelligenceScore": 31,
-      "baseScore": 81.0,
-      "valueScore": 36.0,
-      "verification": "REACHABLE_DOMAIN_ALIGNED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": true,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "UNPRICED",
-      "priority": "VERIFIED",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
-      "id": "1bzmvrknnbzem9zd0n3bnr1vfdtalpmnzduuvpwd0pfenlcsvnib2flt1a4vmltd2h0tff1tekyzup1bv9ybflwz3v1um1jb0hxu0zoev83ckdavujv-oc-5",
-      "title": "Tucson Fire rescues driver from flooded water near Grant, Sahuara - KOLD",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcDBaSmhOcHlNVVo2bGQ1OXJWQ2hhdkVVMlNmY3JVYTJ0cGQySzNtcUdiRHVTSFEybVBDQWV4aWM5V1BzMVRKNnBzem9zd0N3bnR1VFdtalpmNzduUVpWd0pfenlCSVNIb2FlT1A4VmlTd2h0TFF1TEkyZUp1bV9ybFlWZ3V1Um1Jb0hxU0ZOeV83ckdaVUJv",
-      "domain": "news.google.com",
-      "categories": [
-        "grant"
       ],
       "rewardUsd": 0,
       "rewardBand": "UNPRICED",
@@ -26785,6 +26741,51 @@
       }
     },
     {
+      "id": "qy0lxndfua1htumrktxd2anndewlregszzdjlovqtu3hfce9hqufzwmqztxd4b0ytbdytwhrjtjhxmfjiz0fox3dsu2kwcmrjzlo4znfrqmvtcmxibw-oc-5",
+      "title": "Stripe and Visa to Power Fold’s New Bitcoin Rewards Credit Card - FF News",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa0tfeW1uYkE3M0RBYjhWWlFLa0tGZGhSUXBsem1EX194LXhvTV94MnFMMzZLRWJhQWJQY0lXNDFUa1htUmRKTXd2anNDeWlReGszZDJlOVQtU3hFcE9hQUFzWmQzTXd4b0YtbDYtWHRJTjhXMFJiZ0FOX3dSU2kwcmRJZlo4ZnFrQmVtcmxibw",
+      "domain": "news.google.com",
+      "categories": [
+        "general"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 81.0,
+      "valueScore": 36.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
       "id": "zjnvu1vsuxdfbezra1c5ctr1wfj3d1vhsl92seh0axhnyw1ncu5xykzynku3efvvre03zmnlcu9xrxlfufncww40b1n2zet5cmdkvdz3ofpfm3i3uee-oc-5",
       "title": "Fold, Stripe, Visa Launching Bitcoin Rewards Credit Card With up to 3.5% Back - Bitcoin News",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQnNCUDA1MGxlT1BYOUZUQXhHSkFPMWNXd1ZXNnI4T2pFSEpQVXlKMTQ4TXZaZDlvRmFmSEs3OHUzYTgyU3pTMzdpcVd1ZjNVU1VSUXdFbEZra1c5cTR1WFJ3d1VHSl92SEh0aXhNYW1ncU5XYkZyNkU3eFVvRE03ZmNLcU9XRXlfUFNCWW40b1N2ZEt5cmdkVDZ3OFpFM3I3UEE",
@@ -26966,7 +26967,7 @@
     },
     {
       "id": "zrqufduthlhseztadjwvhzfvm44yzbrzkhtazb1vjqxsnbmoutlzellzfbxs015cu1tqkd6dehcag95belhmvjucexjr2g0tkizetlwqwxeeuzrvkdb-oc-5",
-      "title": "Abundant Mines celebrates one year of protecting client Bitcoin rewards - TheStreet",
+      "title": "Abundant Mines celebrates one year of protecting client Bitcoin rewards - thestreet.com",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd0FQN093NVpRbGEzRG9jNjRZVGtiaTdGRThBVmxmMFMtQTNULVk0NGxLU0k0M0Q4LWczNkZ2dVVWY0RyNm83TTRwd0wwTFhKNDNSazNKSVl5V3NQbzRQUFdUTHlHSEZtaDJWVHZFVm44YzBRZkhtazB1VjQxSnBmOUtLZElLZFBXS015cU1TQkd6dEhCaG95bElhMVJUcExjR2g0TkIzeTlwQWxEeUZRVkdB",
       "domain": "news.google.com",
       "categories": [
@@ -27061,6 +27062,51 @@
       "domain": "news.google.com",
       "categories": [
         "grant"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 81.0,
+      "valueScore": 36.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
+      "id": "mgfvwmplexryblfqrur0rvlqm1pnenqzqulzbuxqs2zkbm9ryuhvnwjuckvqmjrzcmlrzxozug8xmgpiyjheujfzsvzqs0xyc1z2ztvtzm95b1lyznc-oc-5",
+      "title": "IRS Notice 2027-4 Removes 30% Withholding Tax On Foreign Crypto Staking Rewards - Crowdfund Insider",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSURET25saGFJNE9xczQ4Mzg0aUI3M1lydmZpYWQ5bGpQRkRZQjNmYWp0ZmJtazR4ZnVhaGlYTEN1TExnMGlOb0hLT2x5T0pVeFNaUkJiNDJYUWhuOG1YQldKV1N2ekl1MVpEYlhELWRQMGFVWmpleXRYblFQRUR0RVlqM1pNenQzQUlzbUxqS2ZKbm9RYUhvNWJUckVqMjRZcmlrZXozUG8xMGpIYjhEUjFzSVZqS0xYc1Z2ZTVtZm95b1lYZnc",
+      "domain": "news.google.com",
+      "categories": [
+        "general"
       ],
       "rewardUsd": 0,
       "rewardBand": "UNPRICED",
@@ -27196,6 +27242,51 @@
       "domain": "news.google.com",
       "categories": [
         "quests"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 81.0,
+      "valueScore": 36.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
+      "id": "tbmunflzjdnaxr5rwljyvvgvwzmcwrruww3mnfqsvvbts04b0exrmdpbtz1ehhvtw5mstb5rg12rfdusfzwa2rdnnpdnnnom3rst1b2ykqwbue4afpi-oc-5",
+      "title": "How to Participate in Potential Abstract Airdrop:Everything You Need to Know - CoinMarketCap",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOczhnWHdQMWx0dUVlOXNVOWhjdTBSaTZRaHdyWkh2S01sZGh1OEVoZWUyTTVDMF8tdlJoNjBLcVFIYXA1dGYweFJ6RjVNVVFjVVIxNU5idlMyLWZWTjg1dXVXeTBMUnFlZjdnaXR5RWlJYVVGVWZmcWRRUWw3MnFqSVVBTS04b0ExRmdPbTZ1eHhvTW5mSTB5RG12RFdUSFZwa2RDNnpDNnNoM3RsT1B2YkQwbUE4aFpI",
+      "domain": "news.google.com",
+      "categories": [
+        "airdrop"
       ],
       "rewardUsd": 0,
       "rewardBand": "UNPRICED",
@@ -28270,51 +28361,6 @@
       }
     },
     {
-      "id": "3ltzxlose13v0vfu2x4qknjzur2rvb6ef9gz3vasm1sm2xkywtpehnvs2n3s3ktti10nvvrvknzutdvekm5mffzxzrnru1lmkxldmkznulyv2pjze5v-oc-5",
-      "title": "Senate CLARITY Act Draft Permits Activity-Based Stablecoin Rewards - CoinMarketCap",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVV9LYTA1dFFFRmRIMi13b1hFZWJjYUhZZFNScVE2TWo0RW5XR21Rdi0zY2tuRXNzWEtvUjdudV9FSThZSVducFMtdC1oa3NGUmktbmF0V3lTZXlOSE13V0VFU2x4QkNJZUR2RVB6eF9GZ3VaSm1SM2xKYWtPeHNVS2N3S3ktTi10NVVRVkNZUTdvekM5MFFzXzRNRU1LMkxLdmkzNUlYV2pJZE5V",
-      "domain": "news.google.com",
-      "categories": [
-        "general"
-      ],
-      "rewardUsd": 0,
-      "rewardBand": "UNPRICED",
-      "realizationScore": 31,
-      "intelligenceScore": 31,
-      "baseScore": 81.0,
-      "valueScore": 36.0,
-      "verification": "REACHABLE_DOMAIN_ALIGNED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": true,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "UNPRICED",
-      "priority": "VERIFIED",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
       "id": "velffumgtedjnaklia0rhq1rywevzagrxytzux1i2mehoc282wwjun2llevjrbkvqs3hxtzlhcdbdr1awzdbarffcbzrcwgrta192bhzqvxbwsjfqzw-oc-5",
       "title": "Scroll Airdrop Guide: How to Participate and Maximize Your Rewards - KuCoin",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcXYxVXllcHhFeGZGMGtMUmNIQVNIWlQ5VmZ3bHdDRElHc0FGZkhrZXdtVkpDM1BTYWRXcmlYUjZmMy10cHRfY0plR0ZTZnNvelFFUmgteDJNaklia0RhQ1RyWEVzaGRxYTZUX1I2MEhOc282WWJUN2lLeVJRbkVqS3hxTzlHcDBDR1AwZDBaRFFCbzRCWGRta192bHZqVXBWSjFQZw",
@@ -28855,9 +28901,9 @@
       }
     },
     {
-      "id": "sjlxrgfysxv3s1a1cljlqmpjchlymexhb1v2yme0ufnvugxostnxbfnrak50mnu4net2exdaeehzbexwrlllef9rn3rhbdviahp1tvbbrdq0qxlwunq-oc-5",
-      "title": "Tucson Police Shooting Near Grant and Stone Marks 15th in Southern Arizona This Year - Hoodline",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ0dCdF92a2Zfb3ZXX2R1UFY4TElsUHBxazdKd3o2U3hoeVp6c0pJSDV5NGptZ2lzb294clo5R0NLdDJQUDVqZ2lqdGdudXo3dmxMUFAzTFlfMGJFVVR0SjlXRGFySXV3S1A1clJLQmpJcHlYMExhb1V2YmE0UFNVUGxOSTNXbFNrak50MnU4NEt2eXdaeEhZbExWRllLeF9RN3RhbDVIaHp1TVBBRDQ0QXlWUnQ",
+      "id": "ukpqrlc5ekhzynvus2hnbefld2h3dmpztxn6bexpyxjqau5oqudqv1pfm1cxmmzedufnyuo3ulo4dmnydc1ns1rftdi1bvriz2lds2pnaddoq0rqwfm-oc-5",
+      "title": "Bicyclist killed in crash near Grant, Swan - KOLD",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oYmVuQXMzdUhyZVFMQnlEWWVHX3J3QTQxQVFxTHhxUkpQRlc5ekhZYnVuS2hnbEFLd2h3dmpzTXN6bExpYXJQaU5OQUdQV1pFM1cxMmZEdUFnYUo3Ulo4dmNYdC1NS1RfTDI1bVRIZ2lDS2pnaDdOQ0RqWFM",
       "domain": "news.google.com",
       "categories": [
         "grant"
@@ -29266,51 +29312,6 @@
       "domain": "news.google.com",
       "categories": [
         "general"
-      ],
-      "rewardUsd": 0,
-      "rewardBand": "UNPRICED",
-      "realizationScore": 31,
-      "intelligenceScore": 31,
-      "baseScore": 81.0,
-      "valueScore": 36.0,
-      "verification": "REACHABLE_DOMAIN_ALIGNED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": true,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "UNPRICED",
-      "priority": "VERIFIED",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
-      "id": "vpcowo1njbytfpfuf9qmjjaq0tvquneakvqd0rfywitzetfmxzmsehxznk2vxhwrdvmsfhlemjnyxa4ouj6shrhq2fyuuvywetnbxd6yvnxv3rxvm95-oc-5",
-      "title": "AXL Flash Rewards Campaign: Get 10% p.a. - Crypto.com",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DaGUzNkt0aUF5ZVpCOWo1NjByTFpfUF9qMjJaQ0tVQUNEakVqd0RfYWItZEtFMXZmSEhXZnk2VXhWRDVMSFhLemJnYXA4OUJ6SHRHQ2FYUUVYWEtnbXd6YVNxV3RXVm95",
-      "domain": "news.google.com",
-      "categories": [
-        "quests"
       ],
       "rewardUsd": 0,
       "rewardBand": "UNPRICED",
@@ -30122,6 +30123,51 @@
       "categories": [
         "airdrop",
         "points"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 81.0,
+      "valueScore": 36.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
+      "id": "qd1n6t0gxuhlfv1izwvhzwm1sn3c1s0tztfrzbk91snzsa3l4unrbm3hputnwq2nvslztr0veodvrcln2uvvoztvod1rsofjlvur0dnhzvmvgb09kcw-oc-5",
+      "title": "Final Paving Planned for Grant Rd Phase 3 & 4 - City of Tucson (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSWlReGx6czdhRWdxMlJkOFhFOVVScTBzQ1dqSmhjRmRGRHVIbWlzalpxbTdzSU1aeW5ZY0tIRTdxc1dOeUQ5cllMeXkxTU1yR1lpSmxqYzJlQlg1eVBycmhFTjl4SXdxZGRqd1N6T0gxUHlFV1IzWVhZWm1SN3c1S0tzTFRzbk91SnZSa3l4UnRBM3hpUTNWQ2NvSlZtR0VEODVrclN2UVVOZTVOd1RsOFJLVUR0dnhZVmVGb09kcw",
+      "domain": "news.google.com",
+      "categories": [
+        "grant"
       ],
       "rewardUsd": 0,
       "rewardBand": "UNPRICED",
@@ -31467,51 +31513,6 @@
       }
     },
     {
-      "id": "y2oxm0p4n1dkznflawxgv1nrdmxtmljgwgpfrujtltzyd2lsefrfq1jide1qu1hodvhhvdrht0ponnztsup3ejrssnjjq1ruetrfs29wy0r5cjntzfi-oc-5",
-      "title": "R54bn performance-based grant launched to support metro infrastructure delivery - Engineering News",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNFBja2kyNTNoQnUyY1l4TTRCUWYwYi1aSUZKbzJHc0RTT0JvM2t1NHZBa3M4aTdSR2Nua21tSGJvTmIyNW5DZ2k4aEFEX1BlVl9PeVY1RTY5dnd0Q2JrNFV0czdod1JVeDMzSGhBM3F3SnNDVmh5Y2oxM0p4N1dkZnFlaWxGV1NRdmxtMlJGWGpFRUJtLTZYd2lseFRfQ1JidE1QU1hodVhhVDRhT0poNnZtSUp3ejRsSnJJQ1RUeTRFS29WY0R5cjNtZFI",
-      "domain": "news.google.com",
-      "categories": [
-        "grant"
-      ],
-      "rewardUsd": 0,
-      "rewardBand": "UNPRICED",
-      "realizationScore": 31,
-      "intelligenceScore": 31,
-      "baseScore": 81.0,
-      "valueScore": 36.0,
-      "verification": "REACHABLE_DOMAIN_ALIGNED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": true,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "UNPRICED",
-      "priority": "VERIFIED",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
       "id": "nwkg0x2szr0npmkffeevvy2reww1abnlwmgcycnrfzhbjq0oxazkwsnc2n0n4wthiddr3zxnrbu9sy0liely3swwzay1tv2lddwk2aehvovg2tzftuq-oc-5",
       "title": "Buy crypto with rewards terms and conditions - OKX",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRGJBRWozTmdvTlNkLTd4anIwbjA0VWxZTHZFNGp5WWE3d3VUa3BxUUdnWkg0X2szR0NPMkFFeEVvY2REWW1abnlWMGcycnRfZHBJQ0oxazkwSnc2N0N4WThIdDR3ZXNRbU9sY0lIelY3SWwzay1tV2lDdWk2aEhVOVg2TzFTUQ",
@@ -31737,9 +31738,99 @@
       }
     },
     {
+      "id": "vu1rdgnennflzzjisjduvmpcnlflmnlmdvr6x0xpewpyahdstgxuvgw0z3jdnznwce1fbjfurjljn2x2ohvvtmj5chfmy2gydwhfuhbrede4n3vvtee-oc-5",
+      "title": "Copperwood Mine foes sue to block $50M grant for project near Lake Superior - Michigan Public",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcmhXVGRFN3pNS3lBV0xtR3pPRGtEOGZRNUlQN0pXa044Y2E2eFlVZzVnN3RpQ1BpM19QeXlydWtWMXcwMFVRODlKV2RDakpKWjlHVlIyQUFvd3VfNW1hX1g5RUZQWVM5X01RRk5Walg2dEFhVi1wcm5BVDNXVU1rdGNENnFLZzJiSjdUVmpCNlFLMnlmdVR6X0xPeWpyaHdsTGxUVGw0Z3JDNzNWcE1FbjFURjlJN2x2OHVVTmJ5cHFmY2gydWhfUHBReDE4N3VvTEE",
+      "domain": "news.google.com",
+      "categories": [
+        "grant"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 81.0,
+      "valueScore": 36.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
       "id": "s0jutzg4tzhnz2h2tli4ajbatjjid3lorehhb3vhzlrzsw50sui4ztgzmjniwlhlwev4m1k1se9ltwy5vkvluug2smdzqvbzsnlynwtycs1xogjly2c-oc-5",
       "title": "Solana’s inflation overhaul could cut staking issuance rewards by 22% over three years - CryptoSlate",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLVl3WWVKdWJaUnNVamVJblQySHVaemp4U1ZqaHYwRjBvWDY4eEx2aXlWd3ExLUlVRFBPSkx0QVVUczVzUEdiVzNXcjkyNk5hYWxiUkFwelhRS0JUTzg4TzhnZ2h2TlI4ajBaTjJid3loREhHb3VhZlRZSW50SUI4ZTgzMjNIWlhlWEV4M1k1SE9lTWY5VkVLUUg2SmdZQVBzSnlYNWtycS1XOGJLY2c",
+      "domain": "news.google.com",
+      "categories": [
+        "general"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 81.0,
+      "valueScore": 36.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
+      "id": "u9xsmnyv09za3rqwc03wnnttljuxzfclxnzzc1panhingtua3rsz0z6vk1xde42dmn4wko2x0nodwvhcgxvoelssdfgs2hvd3rguk5vefbiwf9yeep6-oc-5",
+      "title": "Solana Inflation Reform Proposal Seeks 22% Cut in Staking Rewards Over Three Years - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeDg5UzR2V2tVbS1PQ1VlWE1ZaFk1QzJlbkJlc25xVzdqelo0TWNpM2o4Mkc0THBSSzlDMHQxMFhaWXhHUUhtUm9jY18ybWItNGJ6NFhzMTE5VENEYy1DY0kyMnduVW0tS2xESFJtZ3V4VHhOY3BOM1FjZkt2VnJhUjVVcGM1QU9xSmNyV09za3RQWC03WnNtTlJuXzFCLXNzZC1PanhINGtUa3RSZ0Z6Vk1xdE42dmN4Wko2X0NodWVhcGxvOElSSDFGS2hvd3RGUk5VeFBIWF9YeEp6",
       "domain": "news.google.com",
       "categories": [
         "general"
@@ -32100,6 +32191,51 @@
       "id": "zvrfdw5dy2nutzgyy0dlm2hkogpdt1q0dtuwzdbfy0w4chppyvbgoxhlwujqvmnnzdctmni5dgvoauuwemz3dvhpc25vcetws0f3mjy4mlv6bxpbcke-oc-5",
       "title": "“A Ton of Opportunities for Undergraduate Students”: Bowdoin’s Jennifer Honeycutt on $19.4 Million NIH Grant - Bowdoin College",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcmJ3YXprRlVLZFJWc2xldFd1NXpvbDByTFc5OFF4ODlpTEdRRXpGR0k4V2tIZ2hrWmVUQXdVX1hEWS1uUHE2VEMzUjdBNkZMUVNSWXkzc2RiZ3F0U0xOVXhCMEVRekFyU0MxeVdtU1JJV2E3dzNDS2Y3NmNBdkxqVEJvd0k4cUl6ZVRFdW5DY2NuTzgyY0dlM2hKOGpDT1Q0dTUwZDBfY0w4cHppYVBGOXhLWUJQVmNNZDctMnI5dGVoaUUwemZ3dVhPc25VcEtwS0F3MjY4MlV6bXpBckE",
+      "domain": "news.google.com",
+      "categories": [
+        "grant"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 81.0,
+      "valueScore": 36.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
+      "id": "wve5bams2athgtdffyujccmdomflfnldurzr3rjlaodjpy2voay1zndjptvrnwkfrntnushvnykk1qvhhx0fyohjonu9nwv81b2hbagyxn0xfn3htqq-oc-5",
+      "title": "Innovafeed secures $11.8m USDA grant for insect-based fertilizer, fine tunes process at Decatur pilot plant - AgFunderNews",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZGREX05OWTVfSzNTZFJNdVFhOEk3WXBFX2UwY0owclZRYTctQnF3alVhZUVhTzJRaVhyVWhNaVBkVjRoTW0xcGt5U0JYRUkzRXRmR25WVE5Bams2aThGTDFfYUJCcmdOMFlFNldURzR3RjlaODJPY2Voay1zNDJPTVRnWkFRNTNUSHVNYkk1QVhhX0FyOHJONU9NWV81b2hBaGYxN0xfN3hTQQ",
       "domain": "news.google.com",
       "categories": [
         "grant"
@@ -33764,51 +33900,6 @@
       }
     },
     {
-      "id": "fzbwjnpeddzsuloefvvujrcmw9kuedndve0oedpltbqcgremfn1qxjludnjz2pcnezab1lxbzfhrlzgmlq4s0e1y0p0umloddvzmgx0wkrqdk1ocufn-oc-5",
-      "title": "This Crypto Wallet is Making Waves: Trade $TRUMP, Earn Rewards, and Secure Your Crypto with Plus Wallet - Analytics Insight",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOTlJPTkZJT25HZUVHUHV4TWx4cVpTSzh1NEJBODRwemZvaWdaQkx2TXpNNWVsbkIzVFpDS1lTMG9NcEIzaHF3ZmR6RW9MWW4wVVIzZVE1S05TaUpLMGFPTUVhdUNMWWdiQ0xsUlI1OE5tbkRrSEVRLWpfa3h3bHVQenowZExOWEJodlFGTjZEanhOdUZmem9BTHRXNHp1V24zbDhoY280WWlFdElrN1ZDT1FNcUJnTS1sQ0FyS1lwUmszU005QW0wVHR5RElQX2ZaYmRkUGJKWV9iRkFYX1ZDcGZfX1hoRGtoVWQtY214d09hel9WTkFnUtIBhgJBVV95cUxNRndTNHlBVlAycW9kSS1MLUJsYllrbjlaVDdFWDJvOUM1SDRkWWNpeThpdGhCNXV3Yms4TXBORWF6RHRORVlhZjZyV2VFdVE0MGduQU5fYXdqQ3dTSWptS2lETzVCbTdoUkcxdHJ4TWsxa1FkcTZTZVNXX25oM2JLTUNBdWt6bHQwWDJEOHcyUm82WEh3VmZ2UzRicjAzSlNnS0s1b1NuLWNfVXlTd0ZZZFZBWjNPeDdzSUloeFVVUjRCMW9KUEdNdVE0OEdpLTBQcGREMFN1QXJlUDNjZ2pCNEZab1lxbzFHRlZGMlQ4S0E1Y0p0UmlodDVZMGx0WkRqdk1OcUFn",
-      "domain": "news.google.com",
-      "categories": [
-        "general"
-      ],
-      "rewardUsd": 0,
-      "rewardBand": "UNPRICED",
-      "realizationScore": 31,
-      "intelligenceScore": 31,
-      "baseScore": 81.0,
-      "valueScore": 36.0,
-      "verification": "REACHABLE_DOMAIN_ALIGNED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": true,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "UNPRICED",
-      "priority": "VERIFIED",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
       "id": "kzkz6avn5q2xlaxjjdmm0cgtwavrvytrrynhycjdkwfhsd21mzgnrnv9oym40auwtm01owtvzbe5qnwxulvftatvss1i0qmfhes1bt1jyy3plyuhhvq-oc-5",
       "title": "Binance extends RLUSD campaign with 1M XRP rewards - Crypto News",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tdEJ1ZGt1WUVkUDIzRW9nN1RENE9wT2cxck9hZUFkZkZ6aVN5Q2xlaXJjdmM0cGtwaVRvYTRRYnhycjdkWFhsd21MZGNrNV9OYm40aUwtM01oWTVZbE5QNWxuLVFTaTVSS1I0QmFheS1BT1JyY3plYUhhVQ",
@@ -34709,51 +34800,6 @@
       }
     },
     {
-      "id": "dh3d3fynflktlvtvdd4ekjuoxroovb3qkhovm1cbetzb2dsakx3svbbuhlgwkj6zfm3ogmzbe5wbxj6qzuxtepjdm5jannmrv9dovu2etbat2xjwnr3-oc-5",
-      "title": "Irys Airdrop Draws Concern After One Entity Captures 20% of Supply - BeInCrypto",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpV2lGWDh3d3FYNFlKTlVtVDd4ekJUOXROOVB3QkhoVm1CbEtzb2dSakx3SVBBUHlGWkJ6ZFM3OGMzbE5wbXJ6QzUxTEpJdm5janNmRV9DOVU2eTBaT2xjWnR3",
-      "domain": "news.google.com",
-      "categories": [
-        "airdrop"
-      ],
-      "rewardUsd": 0,
-      "rewardBand": "UNPRICED",
-      "realizationScore": 31,
-      "intelligenceScore": 31,
-      "baseScore": 81.0,
-      "valueScore": 36.0,
-      "verification": "REACHABLE_DOMAIN_ALIGNED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": true,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "UNPRICED",
-      "priority": "VERIFIED",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
       "id": "dfrvvy1glujomew3tm4ymnhysw4tdmnzmznerfnwvfm0sk9dzejfcwnpekv2bxrkvzzms0dfcwfnzs1izflotuhxylpxzfpunkdzvxbnvujlb1dgc3c-oc-5",
       "title": "Immunefi bug-bounty platform raises $24 million in Series A - ForkLog",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWVpYamhmd3cxRThhVVlVcTRhMktGaThwWUlST0pWYjgtSXVwcV8yU25oYmdvdFRvVy1GLUJoMEw3Tm4yMnhYSW4tdmNzMzNERFNwVFM0Sk9DZEJFcWNPekV2bXRkVzZmS0dfcWFnZS1iZFloTUhXYlpXZFpUNkdzVXBNVUJLb1dGc3c",
@@ -35075,51 +35121,6 @@
       "domain": "news.google.com",
       "categories": [
         "quests"
-      ],
-      "rewardUsd": 0,
-      "rewardBand": "UNPRICED",
-      "realizationScore": 31,
-      "intelligenceScore": 31,
-      "baseScore": 81.0,
-      "valueScore": 36.0,
-      "verification": "REACHABLE_DOMAIN_ALIGNED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": true,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "UNPRICED",
-      "priority": "VERIFIED",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
-      "id": "f9wuxiyymlcyzroanhxd1ryq3zgn2r5nfdos1lls0dxbnzfrgxmbk5yzeriwjd1ukdkt1hqelo2nez1a0jwyndnu1pvnghwx0znahlkbnrnzlbtzzvr-oc-5",
-      "title": "Dudley Grant Memorial Basic School Benefits From Diaspora Day Of Service - Jamaica Information Service (JIS)",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa1dLb1VWQjVEU1RpcVZLbXVJOUR0cXVVR1lIQ1NhMlR6cjRLbi1xWFBuVVVfZWJFWl9zVEl4VkU2MF9wUXIyYmlCYzROanhXd1RyQ3ZGN2R5NFdOS1llS0dxbnZFRGxMbk5YZERIWjd1UkdkT1hqelo2NEZ1a0JWYndNU1pVNGhWX0ZNaHlkbnRNZlBTZzVr",
-      "domain": "news.google.com",
-      "categories": [
-        "grant"
       ],
       "rewardUsd": 0,
       "rewardBand": "UNPRICED",
@@ -36105,6 +36106,51 @@
       }
     },
     {
+      "id": "tytmw5seupluxzjcw1tcjdzber5vnvtcufqew95tl9smxzhyuy4uzrin3pywtrwmuxnsxffm201denfslnlz0jcsgrvq3mzvjj2qmtjwdnuu3byeutq-oc-5",
+      "title": "Tucson Fire battles blaze near Grant, Stone - KOLD",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZnhSNzlmU0RiT2NhQnJaTkgzSy0zWUI0ODVuU3U5QnBDNEliWm4wb1BmSTYtMW5seUpLUXZjcW1tcjdZbER5VnVtcUFqeW95Tl9SMXZHYUY4UzRiN3pyWTRWMUxNSXFFM201dENfSlNlZ0JCSGRvQ3MzVjJ2QmtjWDNuU3ByeUtQ",
+      "domain": "news.google.com",
+      "categories": [
+        "grant"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 81.0,
+      "valueScore": 36.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
       "id": "m04lulnrtrtrkncn0e4dvrmwvhouc1jrmjjs1bwbhiwnzk1b19fnzg5tgfwb0jfcej5c2vms094ovjhzhbryznbyje0mfn6zxnmmxkznufovtdteedj-oc-5",
       "title": "Fayette Electric Co-op Community Grant Supports Student Workforce Readiness - The Fayette County Record",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX0hjeER5Qm54d25zc21uLXowYmNFbGI2NkszOFktbzc3bl9vNzJkOXdWTmo3Qk43a2ZGbnIwSmRibXVRUzk0RkZrcEJaXzVlcTVFVHUyWjJzZ2hleVZ1dWNJQXpHYm04LUlnRTRtRkNCN0E4dVRmWVhOUC1JRmJjS1BWbHIwNzk1b19FNzg5TGFwb0JfcEJ5c2VMS094OVJHZHBrYzNBYjE0MFN6ZXNMMXkzNUFoVTdteEdJ",
@@ -37051,12 +37097,12 @@
       }
     },
     {
-      "id": "zouv6zgv3nlljsulzsmten084zvv5rkx2yws2agrjr2lxuxpouwlsm1ros0dnrmtwtfdidegtu1d5dw1xtg9atzhjuhhfsvj3lxiwbwzxluteyjr3dw-oc-5",
-      "title": "Can an LLC Business Get Grant Money? 5 Grants LLCs Can Apply for Now - GrantWatch",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kajYwdFBPU25SdnhIRldQcVVXLXRVZ1haUmM0bFcxdkFZOUV6ZGV3NllJSUlzSmtEN084ZVV5Rkx2YWs2aGRjR2lXUXpoUWlSM1RoS0dnRmtWTFdidEgtU1d5dW1xTG9aTzhjUHhFSVJ3LXIwbWZXLUtEYjR3dw",
+      "id": "xp4n2p6zxfkdzffrwq2x3jtwdhlv3r0vdvfrmpltwezm3zkenbvswnycwx5muk4sk56rmtjtxngdmxxb28wwhlpcvnty3bqwfbfd1bxewdwblpunvdb-oc-5",
+      "title": "IRS provides relief on crypto staking rewards to foreign investors - Accounting Today",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV3FDelBuNWpFU29rTHZhS2cwLUVDMVcxMVl4RWpWQTViU3RuelJoT0xVZHlTQ2RMZm80UFZINUd4Q09nTU1NRlNUeWdSS2RzcXp4N2p6ZXFKdzFfRWQ2X3JTWDhlV3R0VDVFRmplTWEzM3ZKenBVSWNycWx5MUk4Sk56RmtjTXNGdmxXb28wWHlpcVNTY3BQWFBFd1BxeWdwblpuNVdB",
       "domain": "news.google.com",
       "categories": [
-        "grant"
+        "general"
       ],
       "rewardUsd": 0,
       "rewardBand": "UNPRICED",
@@ -37096,9 +37142,9 @@
       }
     },
     {
-      "id": "vkv6vc1ib09mx285snlkt1zurvbbtfvnzwl4s3hxufz5smtxai1lvtl3cw5lxy1hseu2qldoze4tzxbyn1mxoudmawfqqu9nq2zdr29juhbovnhhq1k-oc-5",
-      "title": "Man Critically Wounded in Late-Night Shooting Near East 36th and Grant Avenue - Hoodline",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOME1UVHJ2MjJ6clduMmwxRDd1d21DclpNbUdQcUFTcm9WZDlkV2h2UHoxMXZ4TmlWVEtrbHRYWUpTcE5yeDJUSjBaUDE5ZzdoTGVMVExkVkV6VC1Ib09mX285SnlkT1ZuRVBBTFVnZWl4S3hXUFZ5Smtxai1lVTl3cW5lXy1hSEU2QldoZE4tZXByN1MxOUdmaWFQQU9nQ2ZDR29jUHBOVnhHQ1k",
+      "id": "zouv6zgv3nlljsulzsmten084zvv5rkx2yws2agrjr2lxuxpouwlsm1ros0dnrmtwtfdidegtu1d5dw1xtg9atzhjuhhfsvj3lxiwbwzxluteyjr3dw-oc-5",
+      "title": "Can an LLC Business Get Grant Money? 5 Grants LLCs Can Apply for Now - GrantWatch",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kajYwdFBPU25SdnhIRldQcVVXLXRVZ1haUmM0bFcxdkFZOUV6ZGV3NllJSUlzSmtEN084ZVV5Rkx2YWs2aGRjR2lXUXpoUWlSM1RoS0dnRmtWTFdidEgtU1d5dW1xTG9aTzhjUHhFSVJ3LXIwbWZXLUtEYjR3dw",
       "domain": "news.google.com",
       "categories": [
         "grant"
@@ -39391,6 +39437,51 @@
       }
     },
     {
+      "id": "eczr3c1yvvvaf80q2t6yup5vgp5dghhvwlpvhl4zjvtbzdvbvvmzmrxmjr1dtdxmutja3fuym14sm9nqwlsuwnzvk51mg1uvs1lbe1kazu0m0dsvvfr-oc-5",
+      "title": "V12 Says THORChain Silently Patched Its Critical Bug, Then Told Researchers the Bounty Is 'Permanently Retired' - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmJHRGgtdTJYeXJXXzQxZERMSVhlN3BvWmxZV2NoX3F6Ym5ZTFNCTkxLT1dYSzBwVGdGX01UODh4d2VkMFVZRVJfQlRNR1FDNV9MazNfMjNkNk1aRk9RazZkU25xX2J1eEczR3c1YVVvaF80Q2t6YUp5VGp5dGhhVWlPVHl4ZjVTbzdvbVVmZmRxMjR1dTdXMUtJa3FuYm14Sm9NQWlsUWNzVk51MG1UVS1lbE1KazU0M0dSVVFR",
+      "domain": "news.google.com",
+      "categories": [
+        "bounty"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 81.0,
+      "valueScore": 36.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
       "id": "0v5b1y3ce9kbny0evjjwhrhuk5taha4uutsuepxlxy3bfz1twvlshlwvkjwdgr3tgprnxp0txh0sezpmwpzrwkzznzrmvdemtrizjjtmf9zzs1nt3br-oc-5",
       "title": "Steak ’n Shake Unveils Bitcoin Reserve as BTC Burger Rewards Launch Nationwide - Bitcoin News",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNy12djQ2QVlhZTZKcS0wQW9rR0RZSElxRlVwR1JTVFd6UEZ4SVduRm91RlAzVVJ2TWxlcGlrNDkwZjcxaXFrTHYzOW5PVUJST0V5b1Y3cE9KbnY0eVJJWHRhUk5TaHA4UUtSUEpXLXY3bFZ1TWVlSHlwVkJwdGR3TGpRNXp0TXh0SEZPMWpZRWkzZnZRMVdEMTRiZjJTMF9zZS1nT3BR",
@@ -39591,51 +39682,6 @@
       "competitionScore": 0,
       "eligibility": {
         "signals": 3,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": true,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "UNPRICED",
-      "priority": "VERIFIED",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
-      "id": "putzycvjkvlnya1noagdxlw12szdzt0vccy1hme9tmfitedrrawntemjhqzhetxnlq1ltejlqs0rinfe1a092zzldtuvjrkfyykywekd6mdvfte1ysw-oc-5",
-      "title": "Fold Launches Bitcoin Rewards Credit Card in Partnership with Stripe and Visa - Tekedia",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUzdvT1ExaHM2ajdsYUtlWmphN1VmOHhwTU9meEZkYW1IOUN4a0J3TC1OZ193WGxDRTVaRjdPN1ZJSVlEcGdfM1BtLXk4RnlPUTZYcVJkVlNYa1NoaGdXLW12SzdzT0VCcy1HME9TMFIteDRraWNtemJhQzhETXNlQ1ltejlQS0RINFE1a092ZzlDTUVJRkFYYkYwekd6MDVFTE1ySw",
-      "domain": "news.google.com",
-      "categories": [
-        "general"
-      ],
-      "rewardUsd": 0,
-      "rewardBand": "UNPRICED",
-      "realizationScore": 31,
-      "intelligenceScore": 31,
-      "baseScore": 81.0,
-      "valueScore": 36.0,
-      "verification": "REACHABLE_DOMAIN_ALIGNED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
         "requiresManualCheck": true,
         "possibleKyc": false,
         "possibleGeographicRestriction": true,
@@ -39931,12 +39977,12 @@
       }
     },
     {
-      "id": "xsfy5emrnyw1rbudfcehqz1zubndooxpuq2vvqtryvudhzljaohzxsmf5wfa3qvbkouvoqtdurdhyb1zpyzz4smzsaezuculluflbrm9wbvl5ue9zdw-oc-5",
-      "title": "Hyperliquid Staking: Rewards, Risks, and HYPE Token Economics - CoinGabbar",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaG9paktkbGp6ZUxFYW1acmtmYU9XVEd0c2xlR0I1RThZNm1naUdCMkZScXlVYzEyT0ZTcEUxSFY5emRnYW1RbUdFcEhQZ1ZUbndOOXpuQ2VVQTRyVUdHZlJaOHZXSmF5WFA3QVBKOUVoQTdURDhyb1ZpYzZ4SmZsaEZucUlLUFlBRm9wbVl5UE9zdw",
+      "id": "s-news-google-com-rss-articles-cbmio0fvx3lxtfbsrljnwe1nztruc1jrq1kydtz5njetvxpqzlqxn1nddmnnmgniu05jx3lnntdjymi4nf9n-oc-5",
+      "title": "AI-Powered Bug Bounty Workflows Push Researcher Ajay Meena to 1 on DuckDuckGo’s 2026 HackerOne Leaderboard + Video - Howl.link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBsRlJnWE1NZTRuc1JrQ1kydTZ5NjEtVXpqZlQxN1NDdmNnMGNiU05jX3lnNTdJYmI4NF9N",
       "domain": "news.google.com",
       "categories": [
-        "general"
+        "bounty"
       ],
       "rewardUsd": 0,
       "rewardBand": "UNPRICED",
@@ -39948,7 +39994,7 @@
       "independentSources": 0,
       "deadlineUrgency": 10,
       "frictionScore": 0,
-      "competitionScore": 0,
+      "competitionScore": 8,
       "eligibility": {
         "signals": 2,
         "requiresManualCheck": true,
@@ -39976,9 +40022,9 @@
       }
     },
     {
-      "id": "rlvd0bf9aumi1otrqwwjkq1vhwnngaw0ym0t1azqtue5hcg5umdnuov9dvhjunhhiekzidk43blrhc2y0tjzyumzlowjpwjnbbhlor21jug1juxaxqw-oc-5",
-      "title": "KoinBX introduces Christmas ‘JingleBaskets’ offer with USDT rewards for new Crypto Basket users - Traders Union",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZDltQlFYSWtWbEV0WEtzM0dneWE1aU5JVzB3ci04czViN0RXdHUtUGI5MHA1ZkF3WUhxUktGWW9fMUlRLVd0bF9aUmI1OTRqWWJKQ1VhWnNGaW0yM0t1azQtUE5HcG5uMDNuOV9DVHJuNHhiekZIdk43blRhc2Y0TjZYUmZLOWJpWjNBbHlOR21jUG1jUXAxQw",
+      "id": "xsfy5emrnyw1rbudfcehqz1zubndooxpuq2vvqtryvudhzljaohzxsmf5wfa3qvbkouvoqtdurdhyb1zpyzz4smzsaezuculluflbrm9wbvl5ue9zdw-oc-5",
+      "title": "Hyperliquid Staking: Rewards, Risks, and HYPE Token Economics - CoinGabbar",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaG9paktkbGp6ZUxFYW1acmtmYU9XVEd0c2xlR0I1RThZNm1naUdCMkZScXlVYzEyT0ZTcEUxSFY5emRnYW1RbUdFcEhQZ1ZUbndOOXpuQ2VVQTRyVUdHZlJaOHZXSmF5WFA3QVBKOUVoQTdURDhyb1ZpYzZ4SmZsaEZucUlLUFlBRm9wbVl5UE9zdw",
       "domain": "news.google.com",
       "categories": [
         "general"
@@ -40381,9 +40427,9 @@
       }
     },
     {
-      "id": "whpvezotvu0nll0vzdgnmxaterjsm04cthzsdddy3lewnphsw1hdtljoc1dn3z6nxftcezzouryyjntwxdbaepvtnmzek4xangwcklxx3zwdvzndwww-oc-5",
-      "title": "National Treasury to decide on basic income grant policy by July - Moneyweb",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeHFtUFFSeU1NZGlyNTdNZl9RTS0xdnNER0w3dXA1bWpGMHJBTHZwc3VQaVhDQ2VxZjdnZVlMcTI5TUgzS1diREliUFpsT1lNNWh1VFA5c29xYWhPVEZoTVU0Nll0VzdGNmxaTERJSm04cThZSDdDY3lEWnpHSW1HdTljOC1DN3Z6NXFTcEZZOURyYjNtWXdBaEpVTnMzek4xangwcklxX3ZwdVZndWww",
+      "id": "gixchzxumnxqjetlxb6ulexwjznavv4rtlhb2hoszr0zw94vxzynxdhejhyvhj4x3b0suzpvluxz3uzbxvmrdvtskpxsvhrrnjlymruvw4tahk1nunh-oc-5",
+      "title": "Cambodia to grant Japan visitation rights to China-linked naval base - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZktETWFGaXREa3BWelRLQ1ZYUjYyRF9YZUVJY1R6TV9hUWZQSEZFWUp6emlld3hCcGtXeGxqdmhDM3hFLXVjQ0JnRUh0WkZ5V3pkazU1cFR5Sk0yNXFrY1ktRGIxcHZXUmNXQjEtLXB6UlExWjZNaVV4RTlHb2hoSzR0ZW94VXZyNXdhejhyVHJ4X3B0SUZPVlUxZ3UzbXVmRDVTSkpxSVhRRnJLYmRUVW4taHk1NUNh",
       "domain": "news.google.com",
       "categories": [
         "grant"
@@ -40609,51 +40655,6 @@
       "id": "cg50b05la2pmazljqkfooe1nu0rvaxg4wmvtwkzft0xhuktivgrznujyzm1wcxyyvfrswkr2tnc1wmyzbjjvsjjgltzzrhkzwtlxawvtmgjltunwugc-oc-5",
       "title": "Metaplanet Card Launch Delayed; Start Date for Bitcoin Rewards Card Undetermined - BigGo Finance",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDTGJCbTVDY0l4TTZRYkZ5NFJxYjkwdkFEcG50b05la2pMazlJQkFoOE1NU0RVaXg4WmVTWkZFT0xHUktiVGRzNUJYZm1wcXYyVFRSWkR2Tnc1WmYzbjJvSjJGLTZzRHkzWTlXaWVtMGJlTUNwUGc",
-      "domain": "news.google.com",
-      "categories": [
-        "general"
-      ],
-      "rewardUsd": 0,
-      "rewardBand": "UNPRICED",
-      "realizationScore": 31,
-      "intelligenceScore": 31,
-      "baseScore": 81.0,
-      "valueScore": 36.0,
-      "verification": "REACHABLE_DOMAIN_ALIGNED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": true,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "UNPRICED",
-      "priority": "VERIFIED",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
-      "id": "u9xsmnyv09za3rqwc03wnnttljuxzfclxnzzc1panhingtua3rsz0z6vk1xde42dmn4wko2x0nodwvhcgxvoelssdfgs2hvd3rguk5vefbiwf9yeep6-oc-5",
-      "title": "Solana Inflation Reform Proposal Seeks 22% Cut in Staking Rewards Over Three Years - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeDg5UzR2V2tVbS1PQ1VlWE1ZaFk1QzJlbkJlc25xVzdqelo0TWNpM2o4Mkc0THBSSzlDMHQxMFhaWXhHUUhtUm9jY18ybWItNGJ6NFhzMTE5VENEYy1DY0kyMnduVW0tS2xESFJtZ3V4VHhOY3BOM1FjZkt2VnJhUjVVcGM1QU9xSmNyV09za3RQWC03WnNtTlJuXzFCLXNzZC1PanhINGtUa3RSZ0Z6Vk1xdE42dmN4Wko2X0NodWVhcGxvOElSSDFGS2hvd3RGUk5VeFBIWF9YeEp6",
       "domain": "news.google.com",
       "categories": [
         "general"
@@ -40966,6 +40967,51 @@
       }
     },
     {
+      "id": "4tnjcbvdytvvxlupmsxf5ykpols1tnzd6ehr4wflosujivu9on3nxt2lmnvlzr2ftmdn2bzr4vi1rywfuwfvry01pmlnszuftqwjeuwu2wddvedhuzw-oc-5",
+      "title": "‘DK Rap’ composer Grant Kirkhope partnered with Substantial to make a weirdly good version of the song - Polygon.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcHBjU2lvaTh3Tmw4QnhEM2czTnlNOGtCVThrZXRKSUZJNzJ5V2djaGJlZnlJZHBCMWR4TnJCbVdYTVVxLUpMSXF5YkpoLS1tNzd6eHR4WFloSUJIVU9ON3NxT2lMNVlZR2FTMDN2bzR4Vi1RYWFuWFVrY01PMlNsZUFtQWJEUWU2WDdveDhUZw",
+      "domain": "news.google.com",
+      "categories": [
+        "grant"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 81.0,
+      "valueScore": 36.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
       "id": "r19dudl6yuj0v1vprwvmbun5zi1ta1vzdv9nmhfzyzgyyw0zdwlbbxrmsnpozlvrc0tauni4x3g0ew5smfraywrobvf5dflrlu5uzw55qmnfdtbuuee-oc-5",
       "title": "BUMS Airdrop Guide: How to Participate, Listing Date and TGE - CoinMarketCap",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVEZFV2pnOF81TjhOaUNYSFVSNUNfbGU3ZlZVdTVlWFJjaGFzektkNWdQWkx5Uk44VVdRWU5xcEVnVGZMX0hQejlnUklFR19DUDl6YUJ0V1VPRWVMbUN5Zi1ta1VzdV9NMHFzYzgyYW0zdWlBbXRMSnpOZlVrc0taUnI4X3g0eW5sMFRaYWRObVF5dFlRLU5UZW55QmNFdTBUUEE",
@@ -41149,6 +41195,51 @@
       "id": "edhwbuv2ukzxng1qvkrpvhzhmffithpfmzbyz2fwvlbjn3ezwhhgtfjiexbrt3nzu1lurmznvdf3sdfkv21hrkg2yjdpq3jxr0x4ywdrtmizvupxt0q-oc-5",
       "title": "Marion says orange discoloration, sheen in creek near Grant Wood Trail are harmless - KGAN",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYWVmblg2SnFEUktTdlItWTdYeE00Y2QzdFA1WjI0RFlSM014ZUQ0dUpkNnlfeWNUMlNMWDZGQ3lKS1lxVVpuQXdnTXZucnczVHJXeXBDWW9OQWFpc2kweDhwbUV2UkZXNG1qVkRpVHZHMFFITHpfMzByZ2FwVlBjN3EzWHhGTFJIeXBRT3NZU1lURmZNVDF3SDFkV21HRkg2YjdpQ3JXR0x4YWdrTmIzVUpXT0Q",
+      "domain": "news.google.com",
+      "categories": [
+        "grant"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 81.0,
+      "valueScore": 36.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
+      "id": "vluafprzjdcrlriwllqczfndgftm2lpa2txtmrud2xwzwtdmzlxm0dhrnfzzkpndhv1m24wnnbmutl4skfcmextdgc2telwsmhuyxlqrtbfvtvuzmvr-oc-5",
+      "title": "Grant Holmes’ spring gem for Braves provides cautious optimism that he was right - House That Hank Built",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM1FWV0pwU1piVERWR1V1emZueEFDNmdBOExkTkVNejdXbUd6enV2T0JXYUpqcW5zYmhBMXRhSUNCR3h2SkJhX0NnazBUSEhfWFgyMmoyYkkwYVluaFpRZjdCRlRIWllqczFndGFtM2lPa2tXTmRud2xWZWtDMzlXM0dHRnFZZkpNdHV1M24wNnBMUTl4SkFCMExtdGc2TElwSmhuYXlqRTBFVTVUZmVr",
       "domain": "news.google.com",
       "categories": [
         "grant"
@@ -41596,51 +41687,6 @@
       }
     },
     {
-      "id": "xdpnhnfrlzvawlfthjwtkzzdxphn3hmckp5vfzyn1ppekgwenetrerxy0jftjrmwhhqnxz6m3e2yvb6ddbdv1azeufxu3djdvl4betnrwtey0e0oevn-oc-5",
-      "title": "Lighter Crypto Farming Guide: How to Earn Points & Airdrops, Lighter Crypto TGE Date - Bitget",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLWFWaTA3a21aM3cwLTBmdzdQb2tOa0ptRmNJc1RZb1VhaFBfbDZaaEJBQXdPNHNfRlZvaWlFTHJwTkZzdXphN3hmckp5VFZyN1ppekgwenEtRERxY0JfTjRmWHhQNXZ6M3E2YVB6dDBDV1AzeUFXU3djdVl4bEtnRWtEY0E0OEVN",
-      "domain": "news.google.com",
-      "categories": [
-        "points"
-      ],
-      "rewardUsd": 0,
-      "rewardBand": "UNPRICED",
-      "realizationScore": 31,
-      "intelligenceScore": 31,
-      "baseScore": 81.0,
-      "valueScore": 36.0,
-      "verification": "REACHABLE_DOMAIN_ALIGNED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": true,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "UNPRICED",
-      "priority": "VERIFIED",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
       "id": "zmerkdvpvmmzpm1bbvtlfy3i0cmszetzeugvmxzfyx24yd1gztwxjn1pkndaxtfpartcxdk5ltm9stzbwzkvwdfvhnxdvaffqmllbls1scew3dvlmoa-oc-5",
       "title": "Is the MetaMask Airdrop Real? What to Expect and How to Be Eligible - Binance",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBCSXV4eHhZMERkdVpVMmZpM1BBVTlFY3I0cmszeTZEUGVMXzFYX24yd1gzTWxjN1pkNDAxTFpaRTcxdk5LTm9sTzBWZkVwdFVhNXdVaFFQMllBLS1scEw3dVlMOA",
@@ -41917,6 +41963,51 @@
       "domain": "news.google.com",
       "categories": [
         "grant"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 81.0,
+      "valueScore": 36.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
+      "id": "zbhh2djh1mdjsugytuw5ycy1eamjjnhbou09twjzuz2vatu9uqxhibnhkvwpzzhbiofhuzuvvwna2uwtvyzc5cxhqewnpntvvykm3qmfat3jtbmxicw-oc-5",
+      "title": "B3 Ethereum Gaming Chain Launching Token Airdrop on Base Next Week - Decrypt",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43S0ZfdE1yY00wbDVEVFhVUXVhWlNIN1gzc1dzbHh2djh1MDJSUGYtUW5Ycy1EamJJNHBOU09TWjZUZ2VaTU9uQXhIbnhKVWpzZHBiOFhuZUVVWnA2UWtVYzc5cXhqeWNPNTVvYkM3QmFaT3JtbmxIcw",
+      "domain": "news.google.com",
+      "categories": [
+        "airdrop"
       ],
       "rewardUsd": 0,
       "rewardBand": "UNPRICED",
@@ -42964,6 +43055,51 @@
       "independentSources": 0,
       "deadlineUrgency": 10,
       "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
+      "id": "jjnandhs2n2b3jueuh0offyt1jezk0xsmuwu3lzz205du1emkteefl0awzqdknwtgngufn4y3h2ow5nejbnmfp6r1ext0z0qlvwsunvb0h5btrjvkd4-oc-5",
+      "title": "Tucson Fire battles fire at abandoned gas station near Grant, Stone - KOLD",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR0dHWGFCNmFkcy1XQm5PalVLMzR0TGZGb2FPZjRnWmRYTW5TMTZjOEFGSVVwV0FGVGFfSGdpYmF3OEx3UVViRHNGaE1saHJLVlhOVHlyX2UybksxV3I4VzZ1bUxyT3hsUTBvSU9CVEhDWGRJeDhTNUYxQkFaMEFHd9IBlAFBVV95cUxOUDJudGk2SW5jZHNPalVVam9Jb2hWTUtEVE9mMnp6Q1JPRGUwRF8yNFhVbVJaZ3VZbXd1VEdjdjJnandHS2N2b3JueUh0OFFYT1JEZk0xSmUwU3lzZ205dU1EMktEeFl0aWZQdkNwTGNGUFN4Y3h2OW5NejBnMFp6R1ExT0Z0QlVWSUNvb0h5bTRjVkd4",
+      "domain": "news.google.com",
+      "categories": [
+        "grant"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 79.0,
+      "valueScore": 34.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 5,
       "competitionScore": 0,
       "eligibility": {
         "signals": 2,
@@ -46189,51 +46325,6 @@
       }
     },
     {
-      "id": "s2pleddwyu9qntnny3ngdg9kelhuuc1xwlroafg4edvxzxnvafu4qvjkbktuszktbthiyzruzwtxrhzfahfsctvhmm80uvbrcfnlbwfxrxvhwnfecue-oc-5",
-      "title": "Project Seed Launches the First Ambassador Program With Exclusive Benefits - The Daily Hodl",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVm1XN25BbVNjbEJ6QU5ZNWMxSWRnUXBEeXEwdm9TczJSNlVOX0hLTEJpdWt2dHF2Y09yWi0wLXFnV3hkY2VYVUwyVTcxOGsxT3NMckR2UEN4amdlUnZFekdRUUQtTnNIOEVkRWFMZmNXTkF6OHVpYW9qdzZWVkJQQnNVbENVNU1rSnZIbVBJZnJ1NVJlb19VeG1aZ1B0TV94ZmRSdlo2cXJJd2ot0gGyAUFVX3lxTE01TDRFZGJRZi1rVWQ4ajBWTlYycllVRUpTQTNhRWRrU081eWJ2T3FoR21zX0hwcDE1bzRSbFUwejJha0tZZTB5S0x5V3B4REpRalBYajhGZWtNak1HS2pleDdWYU9qNTNnY3NGdG9kelhuUC1xWlRoaFg4eDVXZXNVaFU4QVJKbktuSzktbThIYzRuZWtxRHZFaHFscTVHMm80UVBRcFNLbWFxRXVhWnFEcUE",
-      "domain": "news.google.com",
-      "categories": [
-        "general"
-      ],
-      "rewardUsd": 0,
-      "rewardBand": "UNPRICED",
-      "realizationScore": 31,
-      "intelligenceScore": 31,
-      "baseScore": 71.0,
-      "valueScore": 36.0,
-      "verification": "REACHABLE_DOMAIN_ALIGNED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": true,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "UNPRICED",
-      "priority": "VERIFIED",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
       "id": "1bpmggyafvwmustaurqeuo5bupiswezzwdwlwf6btnkdhnsa2kybu5uv1phcdn4vwdzanbsrfnivghiehvutmlbb1qxslfpd1dfawhom3jivwlma3d3-oc-5",
       "title": "Stellar Ambassador Program: November 2026 - Stellar",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT2RUWmNZRzVUTW9td2s5ekNiNzN1MWh3OWZMWXJNcXREYkthV1BpMGgyaFVWMUstaURqeUo5bUpISWEzZWdwLWF6bTNkdHNSa2kybU5UV1pHcDN4VWdzanBsRFNiVGhIeHVUTmlBb1QxSlFPd1dfaWhOM3JiVWlma3d3",
@@ -47539,6 +47630,51 @@
       }
     },
     {
+      "id": "lnnyutjdk5mz3flne5rnxbvwflqufnbagrscje1rgntum54tkzvuzzlmhdtt3hsejdorw9yrndzmtutwen3tzbsbwhstzjywwy2edr2b1nrmgdwukv4-oc-5",
+      "title": "Telegram Open Network pulls the plug on testnet, in final blow to doomed project - Modern Consensus.",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPd200ZUlKT3poYU5INGIyTW9VQllOZGVmODNoZHp6QVNOT3huUVcxUmlHZUUwWWtXdm1jNzBfX3BXUTRwQkpVZ1VVMGU2ZUdBLVY5WlN6U2FEWU9JVUxPekRqWGZVa0VhWVNGZ0pVamYyVHFoVlFoOVBmelNnYUtJdk5MZ3FLNE5rNXBVWFlqUFNBaGRscjE1RGNTUm54TkZvUzZlMHdtT3hSejdoRW9yRndZMTUtWEN3TzBSbWhsTzJyWWY2eDR2b1NrMGdwUkV4",
+      "domain": "news.google.com",
+      "categories": [
+        "testnet"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 64.0,
+      "valueScore": 36.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 2,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
       "id": "dvhakpwnervlw5zuwn4d0liculfvfvyeenlvvvamtfpsmh5smlbq0tjsvneutf0mupxqwtpdgwxsc1hbej3y21tnu5ycnexa3diztrexzd5szcxnm1b-oc-5",
       "title": "Bitget Empowers Students at AI Hackathon - Bitget",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVXhVbEZDR0EtTnduRDJPLTB1SFZSUkZRa1lwTXJPRUdxU285OUt2UmF0NVNKUUNadDVHakpwNERvLW5zUWN4d0lIcUlFVFVYeENLVVVaMTFPSmh5SmlBQ0tJSVNEUTF0MUpxQWtpdGwxSC1hbEJ3Y21TNU5ycnExa3diZTREXzd5SzcxNm1B",
@@ -48146,6 +48282,51 @@
       "deadlineUrgency": 10,
       "frictionScore": 0,
       "competitionScore": 8,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
+      "id": "hnox2pbyw1hyky4qwz3qlllafhkrmdxsklkbdn5uhg4xzj4sc1jyxytz0xgdmp4ujh4svvyy2ntnjljmvnmegq2rtfur1z5dulxyxrfq3vkzdnkzw9n-oc-5",
+      "title": "1win Invites Creators to Join Its Global Ambassador Network - Decrypt",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQck9CVVBJUTIzYWN2Wmk4VF83aWh5bEw0WDZuSDB5RDFmVGtKUHV6MU16NmJCU2J0NHNOX2pBYW1HYkY4QWZ3QllLaFhkRmdXSklkbDN5UHg4XzJ4SC1jYXYtZ0xGdmp4Ujh4SVVYY2NtNjlJMVNmeGQ2RTFUR1Z5dUlXYXRFQ3VkZDNkZW9n",
+      "domain": "news.google.com",
+      "categories": [
+        "general"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 64.0,
+      "valueScore": 36.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
       "eligibility": {
         "signals": 2,
         "requiresManualCheck": true,
@@ -48984,6 +49165,96 @@
       }
     },
     {
+      "id": "uhvsb0fmvunnbmrzb2lrvtcxdkdnmdmta0razvhacm02ng9rum1hnfrkcnr0ogtvaxzaetr4ntltlw4tnzewvvdcedzzv1rosxnwzhphbxq4skvcree-oc-5",
+      "title": "Introducing the Chainlink Block Magic Hackathon: Become an Onchain Wizard - Chainlink",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFSWNvVkMyejFfUzNtOFZWTFRpbFhTRTllUHVSb0FMVUNNbmRzb2lrVTcxdkdnMDMta0RaZVhacm02NG9RUm1hNFRKcnR0OGtvaXZaeTR4NTlTLW4tNzEwVVdCeDZZV1ROSXNWZHpHbXQ4SkVCREE",
+      "domain": "news.google.com",
+      "categories": [
+        "hackathon"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 64.0,
+      "valueScore": 36.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
+      "id": "yv29fzzdkcgvpnvd0yuljn09qmlu0z3gzt2fbee94skzkvs03svddazfwac0ya3zysefba0zxz3ittexwwjz4qwprdfk0v0fyzvrxvlvkr3ljuglvdw-oc-5",
+      "title": "Announcing the Winners of Convergence: A Chainlink Hackathon - Chainlink",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xdHNpMTRYV29fZzdKcGVPNVd0YUljN09QMlU0Z3gzT2FBeE94SkZKVS03SVdDazFwaC0ya3ZYSEFBa0ZXZ3ItTExWWjZ4QWprdFk0V0FyZVRXVlVKR3lJUGlvdw",
+      "domain": "news.google.com",
+      "categories": [
+        "hackathon"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 64.0,
+      "valueScore": 36.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
       "id": "te5cagnnsk5cylizdkhjz3phwfk1zfi4m0ffu1cyzmnjwkxhwkgytl9erfb1ufb4oee1bvrjvug3yxfxymrcx0v1ejdkrgw3wklhmhlonln3y3n4otg-oc-5",
       "title": "Tenable CEO Pavel Gurvich: A Chinese Open-Weight Model Won a HackerOne Contest — and That's the Easy Part - BigGo Finance",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CaGNNSk5CYlIzdkhjZ3phWFk1ZFI4M0FfU1cyZmNJWkxhWkgyTl9ERFB1UFB4OEE1bVRJVUg3YXFXYmRCX0V1ejdKRGw3WklhMHloNlN3Y3N4OTg",
@@ -49032,51 +49303,6 @@
       "id": "oq2festznm0mzdjrpcmlrynznuw9xq1fibvzlc3vid3dwwvr4ytkyx29ys0dqm0fyvtznqnc0emi3wjz5qlbwtkzxrwjxedbdn3barm9vqjrtzvhyzq-oc-5",
       "title": "Announcing the Chainlink Chromion Hackathon Winners - Chainlink",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdV9YWERGdHNwbGNMTlFVQ2lPX0hSSVRiN19SZXBVcWFFcVhOQ2FESTZnM0MzdjRPcmlRYnZNUW9xQ1FIbVZlc3VId3dWWVR4YTkyX29yS0dqM0FYVTZNQnc0emI3WjZ5QlBWTkZxRWJxeDBDN3BaRm9vQjRTZVhYZQ",
-      "domain": "news.google.com",
-      "categories": [
-        "hackathon"
-      ],
-      "rewardUsd": 0,
-      "rewardBand": "UNPRICED",
-      "realizationScore": 31,
-      "intelligenceScore": 31,
-      "baseScore": 64.0,
-      "valueScore": 36.0,
-      "verification": "REACHABLE_DOMAIN_ALIGNED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": true,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "UNPRICED",
-      "priority": "VERIFIED",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
-      "id": "gle-com-rss-articles-cbmiqkfvx3lxtfbvr1uzv2lvuf9drffqegxjotfzdzhprhdrvgzrvviyrg12lu9prgpeuthfundnemttzdzwtjbevwfydw-oc-5",
-      "title": "STARKScale - Starknet Winter Hackathon 2024 - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBVR1UzV2lvUF9DRFFQeGxjOTFZdzhpRHdrVGZRVVIyRG12LU9pRGpEUThFUndNemttZDZWTjBEVWFydw",
       "domain": "news.google.com",
       "categories": [
         "hackathon"
@@ -49797,6 +50023,51 @@
       "id": "vn2eetrythpzzlqze5pbmlmai13nxbyrudsthdrchhsnejjx3zqztress1id3jaadc2a1rjwljfmuplalleufhlogfttml5zlj5rhkxsc1ttffrac1b-oc-5",
       "title": "Ault Capital Group Unveils Ault Blockchain Public Testnet - The Block",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUWl1blpOS2l0VUlVc0V6c3BXX1c4UDJKSkMwUGp6dzUxUm9xUThoR2gwWEFOR2hOZTRsQVpaalhsd3VwbTQ3UVZEMDdGeTVpMVN2eEtrYThPZzlQZE5PbmlMai13NXBYRUdsTHdRcHhsNEJjX3ZQZTRESS1Id3JaaDc2a1RjWlJFMUpLallEUFhlOGFtTml5ZlJ5RHkxSC1tTFFRaC1B",
+      "domain": "news.google.com",
+      "categories": [
+        "testnet"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 61.0,
+      "valueScore": 36.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
+      "id": "s2rjbjfxzhhhbxh6udrges1fqvfsrun0zvo2shbnqu5qbky0t1bht1k0dki5etfhnwdmns1hunnubw45s3fls3y5te9cquvaeg5dbfqyzlbhdmpcutc-oc-5",
+      "title": "Stablecoin Blockchain Tempo Goes Live on Public Testnet with Multiple Partners - NFTgators",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWEQ0UHNYT0FwVEpXOC1JcDVHXzRlSGlNVEVDbjI3SU5ibHpaTVhtZDFTdW5FWE9NUzdjM1p5dHN0QkFzNWlMQ2V6aFBXWjV1VndKS2RjbjFXZHhHbXh6UDRGeS1FQVFSRUN0ZVo2SHBNQU5QbkY0T1BhT1k0dkI5eTFHNWdmNS1HUnNubW45S3FlS3Y5TE9CQUVaeG5DbFQyZlBHdmpCUTc",
       "domain": "news.google.com",
       "categories": [
         "testnet"
@@ -51014,6 +51285,52 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaFYyRFRJdldPQlNoRDhpTnRLRldhYkxLNGdwSld4cXIxR3pUMGJCbE1NSDVqSEpLeFlnSWsxS2NGZWdOMXhwc1pTVUVTZ1BNcUhvc1p4SVlfY2RyeFd2Ync4dHJmTzRCblY1MUptMjVRY2kzRFhmaDNpZV9Dajdta2RIWTdBOFB5",
       "domain": "news.google.com",
       "categories": [
+        "testnet"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 61.0,
+      "valueScore": 36.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
+      "id": "eznxzhuq0zqcdfgsktnwuozmxjgykllszjhmjm0mzzcx3dpdzhhbl9ccfhnchnucfphdtvjafjbwerivvliu25ac291sxnywldzaurirhuzrkr4nuq4-oc-5",
+      "title": "Ethereum’s Glamsterdam Upgrade Set for Hoodi Testnet Activation on December 15, 2026 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdkRqV1VoWXZSVlkxLVdYV0loVHlpM1d5azRiNm1KREJQblRIX29JSmxyZGRLUVRPQ05fSW5IcVNXMXY5VUhHZjJaN0hLMlFGZ1NIMVVhX0M0cERpZUNjcVRNdkhVQ0RXNWdlYkEyMXFaLTVYMHo2UVdCV2htaDJlOWRkemhFVGZDOEZnXzhuQ0ZQcDFGSktNWUozMXJGYklLSzJHMjM0MzZCX3dPdzhHbl9CcFhNcHNucFpHdTVjaFJBWERiVVlIU25ac291SXNYWldzaURIRHUzRkR4NUQ4",
+      "domain": "news.google.com",
+      "categories": [
+        "quests",
         "testnet"
       ],
       "rewardUsd": 0,
@@ -52449,6 +52766,51 @@
       }
     },
     {
+      "id": "reurpde5ss2vottjwogsxa25fqkq2q0xrmjr1ngffv2u5qkxiznvrbxrxwuy2u2hftk1uqklqwgrxc2jjbvb2u1hzvvjyeee2zvexnvdfvwpza3uzea-oc-5",
+      "title": "Dogecoin price stalls below $0.10 as DogeOS opens DeFi testnet - AMBCrypto",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM2tKcnBkVnl6c096ZEVYakZHTm1LNlJzZWRORGw5MGdhNEY3N3BFYVVwd1Jkb2lreURpdE5SS2VOTTJwOGsxa25FQkQ2Q0xrMjR1NGFfV2U5QkxiZnVrbXRXWUY2U2hFTk1UQklqWGRXc2JJbVB2U1hzVVJYeEE2ZVExNVdfVWpZa3UzeA",
+      "domain": "news.google.com",
+      "categories": [
+        "testnet"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 61.0,
+      "valueScore": 36.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
       "id": "wc25hx3dmc3dxnw1ld2p1rgfmcfrrc1lqm2xya0nkmjhsrefjyvf5eup5oun2edv6cuxyuhnqnhnlvhn2vzfku3roagdondbryv8tzgvkslh0ewhuqq-oc-5",
       "title": "Ethereum’s Glamsterdam Upgrade Hits Testnet October 6: Will It Influence ETH Price? - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQUM4N0FpWVA1Zkx1eHMyMk5TR3FYTW45aTNUVFptS19CcEowT2tTbkpHVDZqT2J0NkhmMk9NY0NDVWlpMUNzc0JWSk10S2JoUWZXMWdWc25HX3dmc3dXNW1Ld2p1RGFMcFRRc1lQM2xYa0NkMjhsREFJYVF5eUp5OUN2eDV6cUxYUHNQNHNlVHN2VzFKU3ROaGdoNDBRYV8tZGVkSlh0eWhuQQ",
@@ -53079,6 +53441,51 @@
       }
     },
     {
+      "id": "jlxhoogptx2d0sexzdwozcxrdouw4zup4c0nlmdrlotzpwg9svhjvogl3bxu5ndnfudbcque1b3pimnuwyjhwsti5rgfmtxoynuxxrwkxc2pzs2tfdw-oc-5",
+      "title": "Zcash Price Outlook Ahead of Post-Quantum Testnet Launch - CoinGape",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX2RXZFM0OXo4MV9xVzYwcWl1Q2RURGxmdW5CTlpIdHc2UUpwSnA2ZGtzVF9oQl9ja29JLXhOOGpTX2d0SExzdWozcXRDOUw4ZUp4c0NlMDRlOTZPWG9SVHJvOGl3bXU5NDNfUDBCQUE1b3piMnUwYjhWSTI5RGFmTXoyNUxxRWkxc2pZS2tFdw",
+      "domain": "news.google.com",
+      "categories": [
+        "testnet"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 61.0,
+      "valueScore": 36.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
       "id": "y3ljvm8wlw1lm0fxmhy5wld5qkxgewvwnhgyzmw5ohpmqv90shpdswqwavhiy0p5cnnfaxk2nujpdnzroupevgxemhdjmhluql81rjrpdmqyq3pjawm-oc-5",
       "title": "Zcash sets a 48-hour target for its post-quantum testnet - Crypto News",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Vd0dHWHlCZlVGY3lJVm8wLW1lM0FxMHY5Wld5QkxGeWVWNHgyZmw5OHpmQV90SHpDSWQwaVhIY0p5cnNfaXk2NUJpdnZROUpEVGxEMHdjMHluQl81RjRpdmQyQ3pjaWM",
@@ -53259,9 +53666,54 @@
       }
     },
     {
-      "id": "zzflbwxfc3dtadzls0gtr3fyrfm5bfi5nv9lq0zjdfbqtgloqwxvyjhuqwtrd29pcglwm1r1txdpzk5pdunadf9rvmvktfzymfnnzfrnrxlftfflsze-oc-5",
-      "title": "Ethereum Sets December 15 Date for Delayed Glamsterdam Testnet Upgrade - Decrypt",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTklENDJWTUVWSFpHOW1sSkxoaTNtY0hwZHc5OThGX2tYamRCb1NITmF1Rnc4ZEVUTnNiZVB4UjBDMUVBUTFqZzFLbWxFc3dtaDZLS0gtR3FyRFM5bFI5NV9lQ0ZJdFBQTGlOQWxVYjhuQWtRd29PcGlWM1R1TXdPZk5PdUNadF9RVmVkTFZyMFNnZFRnRXlfTFFLSzE",
+      "id": "zhis2hutwp3mevpbxltyzrotjfvdtjlcgdwuv9frva1mtc3wtcxv0c4ms1bvephqme0yxlwvuh1qxnkmzfrr25jmkfna0xtadutqvpzntrpzgxysejz-oc-5",
+      "title": "Can You Recognize the Subject of This Year’s Microscopic Photography Contest Winner? - Nautilus | Science Connected",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeGtLMjJCQlRqMHdPYm9YOGk1VXo1dVBTXzNOb3hBQ2piYkZKUW96ampCSHh0cktaWFFLVi1CdDNodnB5NjZnUnNxcU5CMXBtQTBKbWdlZzhiS2huTWp3MEVpbXltYzRoTjFVdTJLcGdwUV9fRVA1MTc3WTcxV0c4MS1BVEpHQmE0YXlwVUh1QXNKMzFrR25jMkFna0xtaDUtQVpZNTRPZGxySEJZ",
+      "domain": "news.google.com",
+      "categories": [
+        "hackathon"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 61.0,
+      "valueScore": 36.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 8,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
+      "id": "zuvfvjrax3otszf5qvm4m2jyogw1qwjuqmxkue9gvm1nqmvlcs1wthnpzwxiyk4xzwvssfvwekpuam9vv0utnefxsl9zs1dns3i0mhvstefqt0lotu0-oc-5",
+      "title": "Ethereum Sets Dec. 15 for Glamsterdam's Hoodi Testnet Fork - CoinMarketCap",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRlVHRkp1RjU4QThmLWE0ODdoNUpUdW1KYTVZcW92RjdsQUlQTHFVcWtFZUVfVjRaX3otSzF5QVM4M2JyOGw1QWJuQmxKUE9GVm1NQmVlcS1wTHNpZWxIYk4xZWVSSFVwekpuam9VV0UtNEFXSl9ZS1dnS3I0MHVsTEFqT0lOTU0",
       "domain": "news.google.com",
       "categories": [
         "testnet"
@@ -53529,9 +53981,144 @@
       }
     },
     {
+      "id": "2uuxwq3bnstvozdrcxzduvtrqqlz1zedpm2xqblfmuxrlsdnetkpidwvpq3htowk1dxmwouwwexhlbkzhve5xzurtuufibti1rjvmefh3befoatbzbw-oc-5",
+      "title": "Zcash Activated NU8 on Public Testnet - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMGM0U1JDYlBIVGRtcWxfcWdJTmdXRllVOTdSS29EZVdHWWwyZU5VUDRJdW5vN1NxZ3VvYk56T2lGTTdrVWY2UUxwQ3BnSTVoZDRCXzdUVTRqQlZ1ZEdPM2xQblFmUXRLSDNETkpIdWVpQ3hTOWk1dXMwOUwweXhLbkZhVE5xZURtUUFibTI1RjVMeFh3bEFOaTBZbw",
+      "domain": "news.google.com",
+      "categories": [
+        "testnet"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 61.0,
+      "valueScore": 36.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
       "id": "jlud3h4emfvrjd0tvnnbuvhbjlemvr3qwltchjxbg5ku29rm3bqbujkbujvve5lqlj6qnvxylowy29jlwrwrvzyazjcvwtmswvqtevlalyzovdzag5b-oc-5",
       "title": "MindWave Innovations Inc. USA Launches Public Testnet for - GlobeNewswire",
       "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPN2NIOEJHVnNZRGZrZ3NhdjRISDVMbzNrLW5SczFqUlRUamd6YlREd2ZSRUlYdnN1aDJ4TnpEUE1MYmxOdjNnNzhDcEpHNTI4TXJscW8zOFoyZTB0NzJZODlYVGlleHdwNDkyZ21KOUlucDI3b1ZUVExRbnBqVGlob2tZeWZvNFpUcWsyNGlYUVdFSXlMTnFHQ1M5ZElLQ253NDNEVVVtU2N3LWtMMmxjN3JQaDlMbnJXbXI5ZjlUd3h4emFvRjd0TVNnbUVHbjlEMVR3QWltcHJxbG5KU29rM3BqbUJkbUJvVE5LQlJ6QnVxYlowY29jLWRwRVZYazJCVWtmSWVqTEVLalYzOVdZaG5B",
+      "domain": "news.google.com",
+      "categories": [
+        "testnet"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 61.0,
+      "valueScore": 36.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
+      "id": "no2lwf0mc10xzhtdzbpdhzhagzgrmo3nvftq0dyudjim25rmgc5rxlfx2nooenvtxbeqtlmy0n5qwtlmnlmzvjgnkc5vvzfunqtbhk3lux1r08ynlfv-oc-5",
+      "title": "Zcash NU8 Upgrade Hits Testnet With First Post-Quantum Addresses - CoinMarketCap",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSWlteWsyWGpGUVN2NDJXMDVMSWhIdDlWc2ZCTzlxMFNMNmdaTE90WDBYbHFYdERoUVJNbk93Vno2LWF0MC10XzhtdzBpdHZhaGZGRmo3NVFTQ0dyUDJiM25rMGc5RXlfX2NoOENvTXBEQTlmY0N5QWtLMnlMZVJGNkc5VVZFUnQtbHk3LUx1R08yNlFv",
+      "domain": "news.google.com",
+      "categories": [
+        "testnet"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 61.0,
+      "valueScore": 36.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
+      "id": "whltukm5axzaluvreknhunrsouhlduttz0xzcznlukz6ufvlnkngc01vthjweehhtjrqyvfox2pyzlpwnlvswkrorvnrvffyqlu0c3dgadb6yk1hsfu-oc-5",
+      "title": "Ethereum PQAI Devnet-3 Testnet Launches With 65,000 Validators and WOOF Proof Propagation - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSmJoaTNVRzM1ZTc2Y1hsVTBJZ1FwVG1kSW5rajExa244U2Rpd3l3TWtXWUd5THVrc1FQMEZhUVYzMG5mZzJMQTN3c3hGbENLaXB0dnNCMDRMTDVHZl9uRVFLcVphQUZ6RFZQN3ZUWE1tVVdPWTlJUngyOG1hT18xSzR4dHlxNXdoYng0TWJyOHlIWHlTUkM5aXZaLUVrekNhUnRsOUhLdUtTZ0xzczNLUkZ6UFVlNkNGc01VTHJweEhHTjRQYVFOX2pyZlpWNlVsWkRORVNRVFFYQlU0c3dGaDB6Yk1hSFU",
       "domain": "news.google.com",
       "categories": [
         "testnet"
@@ -53667,6 +54254,96 @@
       "id": "uzjmek5vjb4yupaszrgx3kznnjwwxrrtxnvy25fqtnwbepwbuffcwvavdhpckp3vfpmt2j5szbqdu5tbhbxvvpoa2tywgzvmujqawjiruvjczhuwdbr-oc-5",
       "title": "BNB Chain Advances Quantum Security Roadmap, Targets January 2027 Testnet Rollout - Kriptofoni",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44dm83NERyRllZSHpwcEoyOTZ2cEFXWmowT2FsQUZjMEk5VjB4YUpaSzRGX3kzNnJWWXRrTXNVY25fQTNWbEpWbUFFcWVaVDhPckp3VFpMT2J5SzBQdU5tbHBXVVpOa2tyWGZVMUJQaWJIRUVjczhuWDBR",
+      "domain": "news.google.com",
+      "categories": [
+        "testnet"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 61.0,
+      "valueScore": 36.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
+      "id": "tlsudi5vvnjmndgs09ezlvux1vfmvk3owyyqldnwek4vhvdtmjtrxrlcxppcgneskzby0tptmt1dfdwskjjuflhdzvjmzj6wxbvwuvpy3h1rvb0nk50-oc-5",
+      "title": "BNB Chain targets post-quantum testnet rollout within 4 to 8 weeks - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VX1ZlVDNLMTRQb1hGQjljYWktSm1ILTlsUDI5VVNjMndGS09EZlVUX1VFMVk3OWYyQldnWEk4VHVDTmJtRXRLcXpPcGNESkZBY0tPTmt1dFdwSkJjUFlhdzVjMzJ6WXBvWUVPY3h1RVB0Nk50",
+      "domain": "news.google.com",
+      "categories": [
+        "testnet"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 61.0,
+      "valueScore": 36.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
+      "id": "tfa0ugnizelds1attzzisxnomwi3tgtqslnkuhlbvgv3ugluqutstzhxbuwyyvvfnupwt2o5a3p0vmnsbw51c2pqc1bfslvqtfcyqmdmwm4yywdvuxm-oc-5",
+      "title": "StarkWare Sets Starknet Layer-1 Testnet Within 45 Days - tokenpost.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0UGNIZElDS1AtTzZiSXNoMWI3TGtQSlNKUHlBVGV3UGluQUtSTzhxbUwyYVVFNUpwT2o5a3p0VmNSbW51c2pQc1BfSlVqTFcyQmdMWm4yYWdVUXM",
       "domain": "news.google.com",
       "categories": [
         "testnet"
@@ -54117,6 +54794,51 @@
       "id": "jbkrolxjyqjixcmhgvhbwcgjqn3p6tdu4yth5zdvlxzvrekvneevoetnps2hetdy0wu5cefb3vlrvt0rvc3etqmx4mkfjemflzws5rkk5x3llme9sdg-oc-5",
       "title": "RedStone says it is testing post-quantum signatures for BlackRock's BUIDL data on Ethereum testnet - Crypto Briefing",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNVdjMXBrYlRQcmxZdmtRa2JHZFZYcDhTZkFnYW5nZjVOOGNJbkRoLXJyQjIxcmhGVHBwcGJqN3p6TDU4YTh5ZDVLXzVRekVneEVOeTNpS2hETDY0WU5CeFB3VlRVT0Rvc3EtQmx4MkFjemFlZWs5Rkk5X3lLME9Sdg",
+      "domain": "news.google.com",
+      "categories": [
+        "testnet"
+      ],
+      "rewardUsd": 0,
+      "rewardBand": "UNPRICED",
+      "realizationScore": 31,
+      "intelligenceScore": 31,
+      "baseScore": 58.0,
+      "valueScore": 35.0,
+      "verification": "REACHABLE_DOMAIN_ALIGNED",
+      "independentSources": 0,
+      "deadlineUrgency": 10,
+      "frictionScore": 0,
+      "competitionScore": 0,
+      "eligibility": {
+        "signals": 2,
+        "requiresManualCheck": true,
+        "possibleKyc": false,
+        "possibleGeographicRestriction": true,
+        "possibleAgeRestriction": false
+      },
+      "eligibilityClarity": 20,
+      "securityGate": {
+        "passed": true,
+        "urlChecked": true,
+        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
+        "drainerPhishingScreen": true
+      },
+      "priorityBand": "UNPRICED",
+      "priority": "VERIFIED",
+      "nextAction": "OWNER_REVIEW",
+      "safety": {
+        "ownerApprovalRequired": true,
+        "autoClaim": false,
+        "autoSigning": false,
+        "autoTransfer": false,
+        "secretStorage": false,
+        "bypassControls": false
+      }
+    },
+    {
+      "id": "2nvm3kyvuthuzhhemkwtupcumtwbnhqntr1uurcsc13n044dmflz2xos0jhm0rumjq1rmdqnuxvzvf1dwy5ntvwzuz6efr3mi1oqurrbjffckzksffn-oc-5",
+      "title": "RedStone Brings Post-Quantum Signatures to BUIDL’s NAV Feed on Ethereum Testnet - Yahoo Tech",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbWlFYmtSLWJPNlozV3J6NmhVYmtBRU9HU193VWNkcjRIejVET1VLcUdpcENqT2YxdUdQUDNiSzhMUFI3X2NvM3kyVUthUzhHemkwTUpCUmtWbnhqNTR1UURCSC13N044dmFlZ2xOS0JHM0RuMjQ1RmdqNUxvZVF1dWY5NTVwZUZ6eFR3Mi1OQURRbjFfckZkSFFn",
       "domain": "news.google.com",
       "categories": [
         "testnet"
@@ -54733,456 +55455,6 @@
       },
       "priorityBand": "UNPRICED",
       "priority": "VERIFIED",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
-      "id": "uhvsb0fmvunnbmrzb2lrvtcxdkdnmdmta0razvhacm02ng9rum1hnfrkcnr0ogtvaxzaetr4ntltlw4tnzewvvdcedzzv1rosxnwzhphbxq4skvcree-oc-5",
-      "title": "Introducing the Chainlink Block Magic Hackathon: Become an Onchain Wizard - Chainlink",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFSWNvVkMyejFfUzNtOFZWTFRpbFhTRTllUHVSb0FMVUNNbmRzb2lrVTcxdkdnMDMta0RaZVhacm02NG9RUm1hNFRKcnR0OGtvaXZaeTR4NTlTLW4tNzEwVVdCeDZZV1ROSXNWZHpHbXQ4SkVCREE",
-      "domain": "news.google.com",
-      "categories": [
-        "hackathon"
-      ],
-      "rewardUsd": 0,
-      "rewardBand": "UNPRICED",
-      "realizationScore": 30,
-      "intelligenceScore": 30,
-      "baseScore": 54.0,
-      "valueScore": 36.0,
-      "verification": "UNVERIFIED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": false,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "UNPRICED",
-      "priority": "RESEARCH",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
-      "id": "yv29fzzdkcgvpnvd0yuljn09qmlu0z3gzt2fbee94skzkvs03svddazfwac0ya3zysefba0zxz3ittexwwjz4qwprdfk0v0fyzvrxvlvkr3ljuglvdw-oc-5",
-      "title": "Announcing the Winners of Convergence: A Chainlink Hackathon - Chainlink",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xdHNpMTRYV29fZzdKcGVPNVd0YUljN09QMlU0Z3gzT2FBeE94SkZKVS03SVdDazFwaC0ya3ZYSEFBa0ZXZ3ItTExWWjZ4QWprdFk0V0FyZVRXVlVKR3lJUGlvdw",
-      "domain": "news.google.com",
-      "categories": [
-        "hackathon"
-      ],
-      "rewardUsd": 0,
-      "rewardBand": "UNPRICED",
-      "realizationScore": 30,
-      "intelligenceScore": 30,
-      "baseScore": 54.0,
-      "valueScore": 36.0,
-      "verification": "UNVERIFIED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": false,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "UNPRICED",
-      "priority": "RESEARCH",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
-      "id": "jlxhoogptx2d0sexzdwozcxrdouw4zup4c0nlmdrlotzpwg9svhjvogl3bxu5ndnfudbcque1b3pimnuwyjhwsti5rgfmtxoynuxxrwkxc2pzs2tfdw-oc-5",
-      "title": "Zcash Price Outlook Ahead of Post-Quantum Testnet Launch - CoinGape",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX2RXZFM0OXo4MV9xVzYwcWl1Q2RURGxmdW5CTlpIdHc2UUpwSnA2ZGtzVF9oQl9ja29JLXhOOGpTX2d0SExzdWozcXRDOUw4ZUp4c0NlMDRlOTZPWG9SVHJvOGl3bXU5NDNfUDBCQUE1b3piMnUwYjhWSTI5RGFmTXoyNUxxRWkxc2pZS2tFdw",
-      "domain": "news.google.com",
-      "categories": [
-        "testnet"
-      ],
-      "rewardUsd": 0,
-      "rewardBand": "UNPRICED",
-      "realizationScore": 30,
-      "intelligenceScore": 30,
-      "baseScore": 51.0,
-      "valueScore": 36.0,
-      "verification": "UNVERIFIED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": false,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "UNPRICED",
-      "priority": "RESEARCH",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
-      "id": "zuvfvjrax3otszf5qvm4m2jyogw1qwjuqmxkue9gvm1nqmvlcs1wthnpzwxiyk4xzwvssfvwekpuam9vv0utnefxsl9zs1dns3i0mhvstefqt0lotu0-oc-5",
-      "title": "Ethereum Sets Dec. 15 for Glamsterdam's Hoodi Testnet Fork - CoinMarketCap",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRlVHRkp1RjU4QThmLWE0ODdoNUpUdW1KYTVZcW92RjdsQUlQTHFVcWtFZUVfVjRaX3otSzF5QVM4M2JyOGw1QWJuQmxKUE9GVm1NQmVlcS1wTHNpZWxIYk4xZWVSSFVwekpuam9VV0UtNEFXSl9ZS1dnS3I0MHVsTEFqT0lOTU0",
-      "domain": "news.google.com",
-      "categories": [
-        "testnet"
-      ],
-      "rewardUsd": 0,
-      "rewardBand": "UNPRICED",
-      "realizationScore": 30,
-      "intelligenceScore": 30,
-      "baseScore": 51.0,
-      "valueScore": 36.0,
-      "verification": "UNVERIFIED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": false,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "UNPRICED",
-      "priority": "RESEARCH",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
-      "id": "2uuxwq3bnstvozdrcxzduvtrqqlz1zedpm2xqblfmuxrlsdnetkpidwvpq3htowk1dxmwouwwexhlbkzhve5xzurtuufibti1rjvmefh3befoatbzbw-oc-5",
-      "title": "Zcash Activated NU8 on Public Testnet - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMGM0U1JDYlBIVGRtcWxfcWdJTmdXRllVOTdSS29EZVdHWWwyZU5VUDRJdW5vN1NxZ3VvYk56T2lGTTdrVWY2UUxwQ3BnSTVoZDRCXzdUVTRqQlZ1ZEdPM2xQblFmUXRLSDNETkpIdWVpQ3hTOWk1dXMwOUwweXhLbkZhVE5xZURtUUFibTI1RjVMeFh3bEFOaTBZbw",
-      "domain": "news.google.com",
-      "categories": [
-        "testnet"
-      ],
-      "rewardUsd": 0,
-      "rewardBand": "UNPRICED",
-      "realizationScore": 30,
-      "intelligenceScore": 30,
-      "baseScore": 51.0,
-      "valueScore": 36.0,
-      "verification": "UNVERIFIED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": false,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "UNPRICED",
-      "priority": "RESEARCH",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
-      "id": "no2lwf0mc10xzhtdzbpdhzhagzgrmo3nvftq0dyudjim25rmgc5rxlfx2nooenvtxbeqtlmy0n5qwtlmnlmzvjgnkc5vvzfunqtbhk3lux1r08ynlfv-oc-5",
-      "title": "Zcash NU8 Upgrade Hits Testnet With First Post-Quantum Addresses - CoinMarketCap",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSWlteWsyWGpGUVN2NDJXMDVMSWhIdDlWc2ZCTzlxMFNMNmdaTE90WDBYbHFYdERoUVJNbk93Vno2LWF0MC10XzhtdzBpdHZhaGZGRmo3NVFTQ0dyUDJiM25rMGc5RXlfX2NoOENvTXBEQTlmY0N5QWtLMnlMZVJGNkc5VVZFUnQtbHk3LUx1R08yNlFv",
-      "domain": "news.google.com",
-      "categories": [
-        "testnet"
-      ],
-      "rewardUsd": 0,
-      "rewardBand": "UNPRICED",
-      "realizationScore": 30,
-      "intelligenceScore": 30,
-      "baseScore": 51.0,
-      "valueScore": 36.0,
-      "verification": "UNVERIFIED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": false,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "UNPRICED",
-      "priority": "RESEARCH",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
-      "id": "whltukm5axzaluvreknhunrsouhlduttz0xzcznlukz6ufvlnkngc01vthjweehhtjrqyvfox2pyzlpwnlvswkrorvnrvffyqlu0c3dgadb6yk1hsfu-oc-5",
-      "title": "Ethereum PQAI Devnet-3 Testnet Launches With 65,000 Validators and WOOF Proof Propagation - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSmJoaTNVRzM1ZTc2Y1hsVTBJZ1FwVG1kSW5rajExa244U2Rpd3l3TWtXWUd5THVrc1FQMEZhUVYzMG5mZzJMQTN3c3hGbENLaXB0dnNCMDRMTDVHZl9uRVFLcVphQUZ6RFZQN3ZUWE1tVVdPWTlJUngyOG1hT18xSzR4dHlxNXdoYng0TWJyOHlIWHlTUkM5aXZaLUVrekNhUnRsOUhLdUtTZ0xzczNLUkZ6UFVlNkNGc01VTHJweEhHTjRQYVFOX2pyZlpWNlVsWkRORVNRVFFYQlU0c3dGaDB6Yk1hSFU",
-      "domain": "news.google.com",
-      "categories": [
-        "testnet"
-      ],
-      "rewardUsd": 0,
-      "rewardBand": "UNPRICED",
-      "realizationScore": 30,
-      "intelligenceScore": 30,
-      "baseScore": 51.0,
-      "valueScore": 36.0,
-      "verification": "UNVERIFIED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": false,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "UNPRICED",
-      "priority": "RESEARCH",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
-      "id": "tlsudi5vvnjmndgs09ezlvux1vfmvk3owyyqldnwek4vhvdtmjtrxrlcxppcgneskzby0tptmt1dfdwskjjuflhdzvjmzj6wxbvwuvpy3h1rvb0nk50-oc-5",
-      "title": "BNB Chain targets post-quantum testnet rollout within 4 to 8 weeks - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VX1ZlVDNLMTRQb1hGQjljYWktSm1ILTlsUDI5VVNjMndGS09EZlVUX1VFMVk3OWYyQldnWEk4VHVDTmJtRXRLcXpPcGNESkZBY0tPTmt1dFdwSkJjUFlhdzVjMzJ6WXBvWUVPY3h1RVB0Nk50",
-      "domain": "news.google.com",
-      "categories": [
-        "testnet"
-      ],
-      "rewardUsd": 0,
-      "rewardBand": "UNPRICED",
-      "realizationScore": 30,
-      "intelligenceScore": 30,
-      "baseScore": 51.0,
-      "valueScore": 36.0,
-      "verification": "UNVERIFIED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": false,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "UNPRICED",
-      "priority": "RESEARCH",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
-      "id": "tfa0ugnizelds1attzzisxnomwi3tgtqslnkuhlbvgv3ugluqutstzhxbuwyyvvfnupwt2o5a3p0vmnsbw51c2pqc1bfslvqtfcyqmdmwm4yywdvuxm-oc-5",
-      "title": "StarkWare Sets Starknet Layer-1 Testnet Within 45 Days - tokenpost.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0UGNIZElDS1AtTzZiSXNoMWI3TGtQSlNKUHlBVGV3UGluQUtSTzhxbUwyYVVFNUpwT2o5a3p0VmNSbW51c2pQc1BfSlVqTFcyQmdMWm4yYWdVUXM",
-      "domain": "news.google.com",
-      "categories": [
-        "testnet"
-      ],
-      "rewardUsd": 0,
-      "rewardBand": "UNPRICED",
-      "realizationScore": 30,
-      "intelligenceScore": 30,
-      "baseScore": 51.0,
-      "valueScore": 36.0,
-      "verification": "UNVERIFIED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 0,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": false,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "UNPRICED",
-      "priority": "RESEARCH",
-      "nextAction": "OWNER_REVIEW",
-      "safety": {
-        "ownerApprovalRequired": true,
-        "autoClaim": false,
-        "autoSigning": false,
-        "autoTransfer": false,
-        "secretStorage": false,
-        "bypassControls": false
-      }
-    },
-    {
-      "id": "zhis2hutwp3mevpbxltyzrotjfvdtjlcgdwuv9frva1mtc3wtcxv0c4ms1bvephqme0yxlwvuh1qxnkmzfrr25jmkfna0xtadutqvpzntrpzgxysejz-oc-5",
-      "title": "Can You Recognize the Subject of This Year’s Microscopic Photography Contest Winner? - Nautilus | Science Connected",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeGtLMjJCQlRqMHdPYm9YOGk1VXo1dVBTXzNOb3hBQ2piYkZKUW96ampCSHh0cktaWFFLVi1CdDNodnB5NjZnUnNxcU5CMXBtQTBKbWdlZzhiS2huTWp3MEVpbXltYzRoTjFVdTJLcGdwUV9fRVA1MTc3WTcxV0c4MS1BVEpHQmE0YXlwVUh1QXNKMzFrR25jMkFna0xtaDUtQVpZNTRPZGxySEJZ",
-      "domain": "news.google.com",
-      "categories": [
-        "hackathon"
-      ],
-      "rewardUsd": 0,
-      "rewardBand": "UNPRICED",
-      "realizationScore": 29,
-      "intelligenceScore": 29,
-      "baseScore": 51.0,
-      "valueScore": 36.0,
-      "verification": "UNVERIFIED",
-      "independentSources": 0,
-      "deadlineUrgency": 10,
-      "frictionScore": 0,
-      "competitionScore": 8,
-      "eligibility": {
-        "signals": 2,
-        "requiresManualCheck": true,
-        "possibleKyc": false,
-        "possibleGeographicRestriction": true,
-        "possibleAgeRestriction": false
-      },
-      "eligibilityClarity": 20,
-      "securityGate": {
-        "passed": false,
-        "urlChecked": true,
-        "contractAudit": "REQUIRED_WHEN_CONTRACT_EXISTS",
-        "drainerPhishingScreen": true
-      },
-      "priorityBand": "UNPRICED",
-      "priority": "RESEARCH",
       "nextAction": "OWNER_REVIEW",
       "safety": {
         "ownerApprovalRequired": true,
