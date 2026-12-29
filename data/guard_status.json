@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T11:40:28.495467+00:00",
+  "updatedAt": "2026-12-29T19:06:43.075570+00:00",
   "automation": {
     "discovery": true,
     "deduplication": true,
@@ -24,13 +24,13 @@
     "onchainTransferVerification": false
   },
   "counts": {
-    "opportunities": 1197,
+    "opportunities": 1224,
     "queue": 0,
     "autoReceiveQueue": 0,
     "receipts": 0,
     "adapters": 3,
-    "verificationChecked": 1197,
-    "verificationReachableAligned": 1191,
+    "verificationChecked": 1224,
+    "verificationReachableAligned": 1221,
     "incomePriority": 552,
     "verifiedTransfers": 0
   },
@@ -39,8 +39,7 @@
     "addressSource": "OWNER_CONFIG"
   },
   "blockers": [
-    "TEMP_TON_ADDRESS is not configured",
-    "MAIN_TON_ADDRESS is not configured for on-chain transfer verification"
+    "TEMP_TON_ADDRESS is not configured"
   ],
   "ownerApprovalBoundary": "Claims/signatures/KYC/CAPTCHA remain explicit owner actions"
 }
